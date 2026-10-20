@@ -1,0 +1,26 @@
+{
+  "provider": "typecast",
+  "voiceName": "은경",
+  "model": "ssfm-v30",
+  "language": "kor",
+  "source": "api-page",
+  "generated_by": "codex",
+  "output": {
+    "audio_format": "mp3",
+    "audio_tempo": 0.9,
+    "remove_silence_ms": 150
+  },
+  "clips": [
+    { "id": "takeout", "text": "포장" },
+    { "id": "open", "text": "영업 중" },
+    { "id": "self", "text": "셀프" },
+    { "id": "exit", "text": "출구" },
+    { "id": "transfer", "text": "환승" },
+    { "id": "pharmacy", "text": "약국" },
+    { "id": "entrance", "text": "입구" },
+    { "id": "unmanned", "text": "무인" },
+    { "id": "no-smoking", "text": "금연" },
+    { "id": "no-entry", "text": "출입 금지" },
+    { "id": "sold-out", "text": "매진" }
+  ]
+}

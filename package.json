@@ -1,0 +1,16 @@
+{
+  "name": "signkorean-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SignKorean HTML prototype with locally bundled Typecast pronunciation",
+  "scripts": {
+    "audio:generate": "node scripts/generate-typecast-audio.mjs",
+    "test": "node --test tests/*.test.js tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@neosapience/typecast-js": "0.4.15"
+  }
+}
