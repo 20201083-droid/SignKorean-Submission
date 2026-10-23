@@ -4,13 +4,25 @@
   "private": true,
   "description": "SignKorean HTML prototype with locally bundled Typecast pronunciation",
   "scripts": {
+    "build:web": "node scripts/build-web.mjs",
+    "android:sync": "npm run build:web && cap sync android",
+    "android:open": "cap open android",
+    "android:build": "pwsh -NoProfile -File scripts/android.ps1 build",
+    "android:run": "pwsh -NoProfile -File scripts/android.ps1 run",
     "audio:generate": "node scripts/generate-typecast-audio.mjs",
+    "audio:gemini": "node scripts/generate-gemini-audio.mjs",
     "test": "node --test tests/*.test.js tests/*.test.mjs"
   },
   "engines": {
     "node": ">=22"
   },
   "dependencies": {
+    "@breezystack/lamejs": "1.2.7",
+    "@capacitor/android": "8.5.3",
+    "@capacitor/core": "8.5.3",
     "@neosapience/typecast-js": "0.4.15"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.5.3"
   }
 }

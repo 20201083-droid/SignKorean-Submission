@@ -38,22 +38,23 @@ function harness(options = {}) {
   }
   const context = {
     document:{getElementById:id=>nodes[id]||element(), addEventListener(){}},
-    window:{Audio:AudioMock, SignKoreanAudio:{provider:'typecast', voiceName:'은경', source:'api-page', generated_by:'codex', clips:options.clips??clips}, addEventListener(name, handler){windowEvents[name]=handler;}},
+    window:{Audio:AudioMock, SignKoreanAudio:{provider:'typecast', voiceName:'은경', source:'api-page', generated_by:'codex', clips:options.clips??clips}, SignKoreanGeminiAudio:{provider:'gemini',voiceName:'Sulafat',clips:options.geminiClips??{}}, addEventListener(name, handler){windowEvents[name]=handler;}},
     navigator:{onLine:true},
     localStorage:{getItem:key=>store.get(key)||null, setItem:(key,value)=>store.set(key,value), removeItem:key=>store.delete(key)},
     performance:{now:()=>0}, setTimeout(fn, delay){if(delay<1000)fn(); return 1;}, clearTimeout(){}, console, Date
   };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'street-content.js'), 'utf8'), context, {filename:'street-content.js'});
   vm.runInNewContext(source, context, {filename:'app.js'});
   const click = (action, extra = {}) => events.click({target:{closest(){return {dataset:{action,...extra},classList:{contains(){return false;}}};}}, preventDefault(){}});
   for(let i=0;i<4;i++)click('onboard-next');
   click('reveal');
-  return {click, app, toast, audios, windowEvents, get listen(){return listen;}};
+  return {click, app, toast, audios, windowEvents, context, store, get listen(){return listen;}};
 }
 
 test('manifest is loaded before the app, without an API key in the browser', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  assert.match(html, /<script src="assets\/audio\/manifest\.js"><\/script>\s*<script src="app\.js">/);
-  assert.doesNotMatch(source, /speechSynthesis|SpeechSynthesisUtterance|X-API-KEY|TYPECAST_API_KEY/);
+  assert.match(html, /<script src="assets\/audio\/manifest\.js"><\/script>\s*<script src="assets\/audio\/gemini-manifest\.js"><\/script>\s*<script src="app\.js">/);
+  assert.doesNotMatch(source, /speechSynthesis|SpeechSynthesisUtterance|X-API-KEY|TYPECAST_API_KEY|GEMINI_API_KEY|generativelanguage.googleapis.com/);
 });
 
 test('downloaded audio loads, plays, buffers and ends with accessible button states', () => {
@@ -115,7 +116,7 @@ test('bookmark renders preserve playback; card changes, undo and pause stop it',
   h.click('save-current');
   assert.equal(first.pauseCalls, 0);
   assert.match(h.listen.innerHTML, /Stop/);
-  h.click('rate-known');
+  h.click('continue-review');
   assert.equal(first.pauseCalls, 1);
   h.click('reveal');
   h.click('speak', {id:'open'});
@@ -161,4 +162,38 @@ test('missing or invalid audio media reports a playback error', () => {
   assert.match(h.toast.innerHTML, /Couldn&#39;t play 은경 audio/);
   assert.match(h.listen.innerHTML, /Listen/);
   assert.equal(h.audios[0].pauseCalls, 1);
+});
+
+test('switching voices stops previous audio and plays only the selected local file', () => {
+  const h=harness({geminiClips:{takeout:{text:'포장',src:'assets/audio/gemini-flash/takeout.mp3'}}});
+  h.click('speak',{id:'takeout'});
+  const typecast=h.audios[0];
+  h.click('voice-settings');
+  assert.equal(typecast.pauseCalls,1);
+  assert.match(h.app.innerHTML,/voice-picker/);
+  assert.match(h.app.innerHTML,/Gemini Flash · Sulafat/);
+  h.click('set-voice',{value:'gemini'});
+  assert.equal(JSON.parse(h.store.get('signkorean-prototype-v1')).audioProvider,'gemini');
+  assert.match(h.listen.attributes['aria-label'],/Sulafat/);
+  h.click('speak',{id:'takeout'});
+  assert.equal(h.audios[1].src,'assets/audio/gemini-flash/takeout.mp3');
+  h.click('set-voice',{value:'typecast'});
+  assert.equal(h.audios[1].pauseCalls,1);
+  h.click('speak',{id:'takeout'});
+  assert.equal(h.audios[2].src,'assets/audio/eunkyeong/takeout.mp3');
+});
+
+test('unavailable Gemini stays unselected and never silently falls back on a missing clip', () => {
+  const h=harness();
+  h.click('voice-settings');
+  assert.match(h.app.innerHTML,/data-value="gemini"[^>]+disabled/);
+  h.click('set-voice',{value:'gemini'});
+  h.click('close-voice');
+  assert.match(h.listen.attributes['aria-label'],/은경/);
+  const partial=harness({geminiClips:{takeout:{text:'포장',src:'assets/audio/gemini-flash/takeout.mp3'}}});
+  partial.click('set-voice',{value:'gemini'});
+  partial.click('continue-review');
+  partial.click('speak',{id:'open'});
+  assert.equal(partial.audios.length,0);
+  assert.match(partial.toast.innerHTML,/Sulafat audio has not been downloaded/);
 });

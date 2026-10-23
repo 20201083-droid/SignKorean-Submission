@@ -1,86 +1,44 @@
 # SignKorean HTML 프로토타입
 
-[index.html](index.html)을 브라우저에서 열면 된다. 별도 설치나 빌드는 필요 없다. `app.js`와 `assets/` 폴더는 `index.html`과 같은 위치에 두어야 한다.
+[preview.html](preview.html)을 열면 새 디자인과 20개 간판을 바로 체험할 수 있다. [index.html](index.html)은 온보딩 및 저장된 학습 기록을 사용하는 일반 진입점이다. 별도 빌드 없이 실행되며 `app.js`, `street-content.js`, `theme.css`, `assets/`를 함께 유지해야 한다.
 
-## 동작 범위
+## 학습 흐름
 
-- 4단계 온보딩, 관심사·수준 선택
-- 10개 표현 기본 세션, 해설 공개 후 좌우 스와이프 또는 버튼 평가
-- `Learn again`의 같은 세션 Quick retry, 다음 복습일 예약, 직전 판정 Undo
-- 카드 저장, Saved 목록, 카테고리, 카드 상세, 발음 재생, 신고
-- 프로필의 학습 설정, 알림·오프라인 팩·개인정보 화면
-- 브라우저 `localStorage`에 학습 상태 보존
-- 데스크톱 화면 목차에서 주요 화면으로 바로 이동하고 오프라인 상태를 시연 가능
+- 다음 카드 두 장이 실제 다음 사진으로 뒤에 쌓인다. 남은 카드가 적으면 그 수만큼만 표시한다.
+- 처음에는 사진 속 한글과 퀴즈만 보이며 번역·로마자·예문은 숨긴다.
+- 왼쪽 스와이프 또는 `I don't know`: 아래에서 뜻풀이 팝업이 올라온다. 한국어, 발음, 영어 뜻, 문맥, 단어 설명, 예문을 보여준다.
+- 팝업의 `Next sign`: 복습으로 기록하고 다음 카드로 넘어간다. 같은 세션의 Quick retry와 다음 복습일이 예약된다.
+- 팝업 닫기 또는 Escape: 평가하지 않고 같은 퀴즈로 돌아온다.
+- 오른쪽 스와이프 또는 `I know this`: 정답을 공개하지 않고 기억함으로 기록하고 다음 카드로 넘어간다.
+- Undo: 직전 판정·복습 예약·Quick retry를 되돌리고 해당 간판의 퀴즈로 돌아온다.
+- 키보드 좌우 화살표와 버튼도 같은 동작을 한다. 팝업이 열려 있을 때 배경 화살표 평가를 막고 Tab 초점을 팝업 안에 유지한다.
+- 일반 세션은 최대 10개, 디자인 미리보기는 20개를 체험한다. 미리보기는 기존 localStorage 학습 데이터를 변경하지 않는다.
 
-계정 연결, 이메일 발송, 클라우드 동기화, 다운로드 진행률, 기기 알림은 디자인 검토용 시연 동작이다. 발음 버튼은 설치된 브라우저 음성 합성 기능을 사용한다. 콘텐츠는 11개 예시 카드이며, PRD·SRS의 300개 표현 목표를 대체하지 않는다.
+## 밝은 디자인
 
-## 이미지 자산
+크림 배경, 코랄·핑크 버튼, 라벤더 음성 버튼, 둥근 흰색 카드와 분홍 테두리를 공통 적용했다. 사진을 가리지 않도록 퀴즈 안내를 작은 하단 패널로 줄이고 설명은 팝업으로 옮겼다. Reduced Motion 설정을 지원한다.
 
-이미지 생성 스킬의 기본 제공 도구로 아래 네 장의 사진을 만들었다. 간판 면은 비워 두고 한국어 문구를 HTML 텍스트로 올려 정확한 표기와 선명한 확대를 보장했다.
+## 사진 20장
 
-| 파일 | 용도 |
-|---|---|
-| `assets/sign-cafe.png` | 카페 간판 카드 |
-| `assets/sign-metro.png` | 지하철 안내판 카드 |
-| `assets/sign-pharmacy.png` | 약국 간판 카드 |
-| `assets/sign-notice.png` | 유리문 안내문 카드 |
+`assets/street/`에 20장의 개별 PNG가 있다. 성수·익선동·명동·홍대·부산·전주·제주 등의 여행 지역을 참고해 내장 image_gen으로 생성했다. 한글은 사진 속 실제 간판 형태로 그려져 있으며 HTML 글자를 덧씌우지 않는다.
 
-### 생성 프롬프트 1 — 카페
+이 사진은 실제 업소를 촬영한 사진이나 검증된 방문 후기·별점이 아니다. 지역 선정 참고 자료와 20개 전체 프롬프트는 [STREET-ASSETS.md](STREET-ASSETS.md)에 기록했다. 이전 `assets/sign-*.png` 파일은 보존했지만 앱에서 사용하지 않는다.
 
-```text
-Use case: photorealistic-natural
-Asset type: mobile language-learning sign card photograph
-Primary request: candid street-level photograph of a small Korean café storefront in Seoul, with one large completely blank cream-colored rectangular signboard above the glass entrance, suitable for adding Korean lettering later in HTML
-Scene/backdrop: authentic Seoul neighborhood sidewalk with subtle urban detail and warm café interior
-Subject: the empty signboard dominates the upper middle of the frame
-Style/medium: realistic editorial travel photography, not illustration
-Composition/framing: portrait crop, straight-on slight perspective, readable flat sign face with generous open space
-Lighting/mood: soft late-morning daylight, natural color
-Constraints: no words, no letters, no numerals anywhere on the signboard; no people, no logos, no watermarks; no fake UI
-```
+## Typecast 은경 음성
 
-### 생성 프롬프트 2 — 지하철
+`assets/audio/eunkyeong/`에 20개 표현의 실제 MP3를 다운로드했으며 모두 카드와 연결돼 있다. 재생 시 API를 호출하지 않는다. Typecast `ssfm-v30`, 한국어, normal 발화, 0.9배속을 사용했다.
 
-```text
-Use case: photorealistic-natural
-Asset type: mobile language-learning sign card photograph
-Primary request: realistic Seoul metro station corridor with a large blank yellow wayfinding panel above an escalator, designed for adding exact Korean text later in HTML
-Scene/backdrop: clean but lived-in Korean subway interior, tiled walls and commuters distant and out of focus
-Subject: empty yellow rectangular sign panel prominent and nearly front-facing
-Style/medium: candid architectural travel photography
-Composition/framing: portrait crop with sign in top-center, escalator and corridor below, enough empty sign area
-Lighting/mood: neutral transit lighting
-Constraints: no legible words, letters, numerals or logos on the sign; no watermark; no UI
-```
+- 브라우저에는 API 키가 들어가지 않는다. 키는 Git에서 제외한 로컬 `.env`에서만 사용한다.
+- `typecast-audio.config.json`과 생성 코드, manifest에 `source=api-page`, `generated_by=codex`를 유지했다.
+- `npm run audio:generate`로 재생성할 수 있다. 변경 없는 정상 파일은 재사용하고 누락·변경된 표현만 생성한다.
+- 재생·버퍼링·종료·재시도, 겹침 방지, 화면·카드 이동 시 정지를 처리한다.
 
-### 생성 프롬프트 3 — 약국
+## 목소리 선택과 Gemini Flash TTS
 
-```text
-Use case: photorealistic-natural
-Asset type: mobile language-learning sign card photograph
-Primary request: Korean neighborhood pharmacy storefront photographed from the sidewalk with a large blank white illuminated sign panel over the entrance, suitable for adding lettering later in HTML
-Scene/backdrop: ordinary Seoul side street, glass door, medicine shelves softly visible within
-Subject: empty white signboard prominent in upper middle
-Style/medium: realistic editorial photography with everyday textures
-Composition/framing: portrait crop, near front-facing sign face
-Lighting/mood: overcast afternoon, subtle luminous sign
-Constraints: no words, letters, numerals, logos or watermarks on the sign; no people in focus; no UI
-```
+학습 화면 왼쪽 위의 목소리 버튼 또는 학습 설정에서 `Typecast · 은경` / `Gemini Flash · Sulafat`를 선택한다. Typecast MP3 20개는 준비되어 있다. Gemini는 API 키가 설정되어 있으나 Google의 프로젝트 접근 거부(403)로 생성이 차단된 상태다. 접근이 복구되면 `npm run audio:gemini`로 20개 MP3를 다운로드해 활성화할 수 있다. 양쪽 모두 앱에서는 저장된 파일만 재생한다. Gemini 파일이 없는 상태를 Typecast로 자동 대체하지 않는다. 자세한 준비 방법은 [GEMINI-SETUP.md](GEMINI-SETUP.md)를 참고한다.
 
-### 생성 프롬프트 4 — 안내문
+## 검증과 시연 범위
 
-```text
-Use case: photorealistic-natural
-Asset type: mobile language-learning sign card photograph
-Primary request: close candid photo of a plain ivory notice sign mounted on the glass door of a Korean neighborhood shop, with realistic street reflections, suitable for adding Korean text later in HTML
-Scene/backdrop: everyday Seoul street reflected in the door glass
-Subject: large blank notice rectangle centered at eye height
-Style/medium: photorealistic documentary travel photograph
-Composition/framing: portrait crop with blank notice occupying central 45 percent
-Lighting/mood: natural daylight, understated
-Constraints: no words, letters, numerals, logos or watermarks on the notice; no UI
-```
+`npm test`로 퀴즈 답 숨김, 좌우 분기, 팝업 닫기·계속, Undo, 세션 완료, 저장·신고, 음성 상태, 20장의 서로 다른 사진과 20개 MP3의 파일·해시 일치 등을 확인한다.
 
-## 확인
-
-`node tests/prototype-smoke.test.js`로 온보딩, 첫 스와이프 해설 공개, 두 번째 스와이프 평가, Undo, 저장, 세션 요약, 카드 상세, 신고 상태 전이를 검증했다. 브라우저 자동 미리보기는 로컬 `file://` URL 접근이 정책상 차단되어 수행하지 못했다.
+계정 연결, 이메일 발송, 클라우드 동기화, 기기 알림과 오프라인 팩 다운로드 상태는 시연용이다. 사진과 MP3 자체는 실제 로컬 자산이다. 브라우저 시각 자동 검증은 로컬 파일 접근 제한으로 수행하지 않았고, 생성 사진 20장은 개별적으로 확인했다.

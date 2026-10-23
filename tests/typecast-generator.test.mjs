@@ -198,7 +198,7 @@ test('non-MP3 responses never become playable files or manifest entries', async 
   for (const response of [
     { audioData: Buffer.from('{"error":"not audio"}'.repeat(20)), format: 'mp3' },
     { audioData: Buffer.from('<html>Error</html>'.repeat(20)), format: 'mp3' },
-    { audioData: mp3(), format: 'wav' },
+    { audioData: Buffer.from('RIFF0000WAVE'.repeat(20)), format: 'wav' },
     { audioData: Buffer.from('ID3'), format: 'mp3' },
   ]) {
     const root = await temporaryRoot(t);
@@ -210,6 +210,14 @@ test('non-MP3 responses never become playable files or manifest entries', async 
   assert.equal(isMp3(mp3()), true);
   assert.equal(isMp3(Buffer.concat([Buffer.from([0xff, 0xfb]), Buffer.alloc(120)])), true);
   assert.equal(isMp3(Buffer.alloc(200)), false);
+});
+
+test('MP3 bytes are accepted when the SDK mislabels an audio/mpeg response as wav', async t => {
+  const root = await temporaryRoot(t);
+  const client = fakeClient({ synthesize: async () => ({ audioData: mp3(), format: 'wav' }) });
+  const manifest = await generateAudio({ root, config: config(), client, log: silent });
+  assert.equal(Object.keys(manifest.clips).length, 3);
+  assert.equal(isMp3(await readFile(join(root, manifest.clips.takeout.src))), true);
 });
 
 test('safeError reports useful status messages without raw SDK secrets', () => {

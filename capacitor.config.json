@@ -1,0 +1,6 @@
+{
+  "appId": "com.signkorean.app",
+  "appName": "SignKorean",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#fcf8f5" }
+}

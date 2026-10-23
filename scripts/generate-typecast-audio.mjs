@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadEnvFile } from 'node:process';
+import { setTimeout as delay } from 'node:timers/promises';
 import { TypecastClient } from '@neosapience/typecast-js';
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -62,7 +63,15 @@ async function atomicWrite(path, content) {
   await mkdir(dirname(path), { recursive: true });
   const temporary = `${path}.${process.pid}.tmp`;
   await writeFile(temporary, content);
-  await rename(temporary, path);
+  // Windows scanners can hold a freshly replaced file briefly. Preserve the old
+  // file and retry the atomic rename rather than deleting the destination.
+  for (let attempt = 0; ; attempt++) {
+    try { await rename(temporary, path); break; }
+    catch (error) {
+      if (!['EPERM', 'EBUSY', 'EACCES'].includes(error.code) || attempt === 5) throw error;
+      await delay(50 * (attempt + 1));
+    }
+  }
 }
 
 async function readPrevious(root) {

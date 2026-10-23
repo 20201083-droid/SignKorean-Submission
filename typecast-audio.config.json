@@ -21,6 +21,15 @@
     { "id": "unmanned", "text": "무인" },
     { "id": "no-smoking", "text": "금연" },
     { "id": "no-entry", "text": "출입 금지" },
-    { "id": "sold-out", "text": "매진" }
+    { "id": "sold-out", "text": "매진" },
+    { "id": "bakery", "text": "베이커리" },
+    { "id": "hanbok", "text": "한복 대여" },
+    { "id": "souvenirs", "text": "기념품" },
+    { "id": "exchange", "text": "환전" },
+    { "id": "bindaetteok", "text": "빈대떡" },
+    { "id": "noodles", "text": "칼국수" },
+    { "id": "bibimbap", "text": "비빔밥" },
+    { "id": "black-pork", "text": "흑돼지" },
+    { "id": "teahouse", "text": "찻집" }
   ]
 }

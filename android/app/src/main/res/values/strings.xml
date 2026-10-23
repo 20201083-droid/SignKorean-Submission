@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SignKorean</string>
+    <string name="title_activity_main">SignKorean</string>
+    <string name="package_name">com.signkorean.app</string>
+    <string name="custom_url_scheme">com.signkorean.app</string>
+</resources>

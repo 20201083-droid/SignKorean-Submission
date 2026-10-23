@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f6f4ed">
+  <meta name="theme-color" content="#fcf8f5">
   <meta name="description" content="Interactive mobile design prototype for learning Korean through everyday signs.">
   <title>SignKorean — Interactive prototype</title>
   <style>
@@ -42,6 +42,7 @@
     @media(max-height:700px){.immersive-caption{max-height:40%;left:20px;right:20px}.immersive-caption .scene-caption{margin-bottom:8px}.immersive-caption .hangul{font-size:29px}.immersive-caption .meaning{font-size:23px;margin:8px 0}.immersive-caption .answer-note{font-size:11px;line-height:1.45}.immersive-caption.learn-prompt h2{font-size:29px}.immersive-caption.learn-prompt p{margin-top:8px}.immersive-photo.scene-notice .sign-lettering{top:29%}.context-link{padding-top:5px;min-height:44px}.learn-toolbar{margin-top:9px}}
     @media(prefers-reduced-motion:reduce){.immersive-card,.immersive-card.dragging,.immersive-card.go-left,.immersive-card.go-right{transform:none!important}.immersive-card .swipe-hint{transform:none}.immersive-caption{animation:none}}
   </style>
+  <link rel="stylesheet" href="theme.css">
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
@@ -65,10 +66,12 @@
       <div class="inspector-head">Prototype map · v0.1</div><h2>Explore the flow</h2>
       <p>Jump to a screen, or start at onboarding and follow the real interactions.</p>
       <nav class="screen-links" id="screen-links" aria-label="Prototype screens"></nav>
-      <div class="inspector-foot">Generated sign photographs with exact Korean wording rendered as HTML for legibility.<label><input type="checkbox" id="offline-demo"> Simulate offline state</label></div>
+      <div class="inspector-foot">20 AI-generated street scenes inspired by Korean travel districts. Includes downloaded Typecast 은경 audio.<label><input type="checkbox" id="offline-demo"> Simulate offline state</label></div>
     </aside>
   </div>
+  <script src="street-content.js"></script>
   <script src="assets/audio/manifest.js"></script>
+  <script src="assets/audio/gemini-manifest.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
