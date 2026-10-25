@@ -41,7 +41,7 @@ function harness(options = {}) {
     window:{Audio:AudioMock, SignKoreanAudio:{provider:'typecast', voiceName:'은경', source:'api-page', generated_by:'codex', clips:options.clips??clips}, SignKoreanGeminiAudio:{provider:'gemini',voiceName:'Sulafat',clips:options.geminiClips??{}}, addEventListener(name, handler){windowEvents[name]=handler;}},
     navigator:{onLine:true},
     localStorage:{getItem:key=>store.get(key)||null, setItem:(key,value)=>store.set(key,value), removeItem:key=>store.delete(key)},
-    performance:{now:()=>0}, setTimeout(fn, delay){if(delay<1000)fn(); return 1;}, clearTimeout(){}, console, Date
+    performance:{now:()=>0}, setTimeout(fn, delay){if(delay<1000)fn(); return 1;}, clearTimeout(){}, console, Date, URL
   };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'street-content.js'), 'utf8'), context, {filename:'street-content.js'});
   vm.runInNewContext(source, context, {filename:'app.js'});
@@ -196,4 +196,18 @@ test('unavailable Gemini stays unselected and never silently falls back on a mis
   partial.click('speak',{id:'open'});
   assert.equal(partial.audios.length,0);
   assert.match(partial.toast.innerHTML,/Sulafat audio has not been downloaded/);
+});
+
+test('new real-photo cards without dedicated clips never play a previous or similarly named recording', () => {
+  const h=harness();
+  h.click('speak',{id:'takeout'});
+  const original=h.audios[0];
+  for(const id of ['real-oliveyoung','real-daiso','real-coffee-shop','real-seoul-station','real-post-office']){
+    h.click('detail',{value:id});
+    assert.match(h.listen.attributes['aria-label'],/audio not downloaded|Audio unavailable/);
+    h.click('speak',{id});
+    assert.equal(h.audios.length,1,'no Audio object may be constructed for missing content');
+    assert.match(h.toast.innerHTML,/audio has not been downloaded|Audio unavailable/);
+  }
+  assert.equal(original.pauseCalls,1);
 });

@@ -1,0 +1,235 @@
+/* Phase 1: photo-first learning. Other screens retain their existing theme. */
+.photo-first {
+  --photo-ink: #20312c;
+  --photo-muted: #67736d;
+  --photo-accent: #285a4b;
+  display: grid;
+  grid-template-rows: 48px minmax(0, 1fr) 52px;
+  gap: 6px;
+  padding: env(safe-area-inset-top, 0px) 12px max(6px, env(safe-area-inset-bottom, 0px));
+  background: #faf9f6;
+  color: var(--photo-ink);
+  font-family: Inter, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+}
+.photo-header { position: relative; display: flex; align-items: center; gap: 8px; padding-bottom: 4px; min-width: 0; }
+.photo-heading { flex: 1; min-width: 0; }
+.photo-wordmark { display: block; color: var(--photo-ink); font-size: 14px; font-weight: 750; letter-spacing: -.045em; }
+.photo-position { margin: 2px 0 0; font-size: 11px; line-height: 1.3; font-weight: 500; color: var(--photo-muted); }
+.photo-header-tools { display: flex; gap: 2px; }
+.photo-first .icon-btn { width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--photo-ink); box-shadow: none; }
+.photo-first .icon-btn:hover { background: #eeeee8; }
+.photo-first .icon-btn.active { color: var(--photo-accent); background: #e7eee8; }
+.photo-first .icon-btn:active { transform: scale(.94); }
+.photo-first .learn-progress { position: absolute; inset: auto 4px 0; height: 2px; padding: 0; gap: 3px; border: 0; border-radius: 0; background: transparent; }
+.photo-first .learn-progress span { background: #e2e6df; border-radius: 2px; }
+.photo-first .learn-progress span.complete, .photo-first .learn-progress span.current { background: var(--photo-accent); box-shadow: none; }
+.photo-deck { position: relative; min-width: 0; min-height: 0; isolation: isolate; }
+.photo-first .immersive-card, .photo-first .swipe-underlay {
+  position: absolute; inset: 0 0 12px; width: auto; height: auto; margin: 0;
+  border: 1px solid #e7e6df; border-radius: 20px; background: #eae9e3; box-shadow: none;
+}
+.photo-first .immersive-card { transform-origin: 50% 85%; transition: transform .26s cubic-bezier(.2,.75,.25,1), opacity .26s; }
+.photo-first .immersive-card.dragging { transition: none; }
+.photo-first .immersive-card.go-left { transform: translateX(-125%) rotate(-12deg); opacity: 0; }
+.photo-first .immersive-card.go-right { transform: translateX(125%) rotate(12deg); opacity: 0; }
+.photo-first .deck-back.depth-1 { transform: translateY(6px) scale(.977) rotate(-1deg); border-color: #dcded5; }
+.photo-first .deck-back.depth-2 { transform: translateY(12px) scale(.95) rotate(1deg); border-color: #d2d7cc; }
+.photo-first .deck-tint { background: #f0f1e718; }
+.photo-first .swipe-underlay { background: #e8ece3; }
+.photo-first .immersive-photo { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; border-radius: 19px; background: #eae9e3; container-type: normal; }
+.photo-first .immersive-photo .sign-canvas { position: absolute; inset: 0; width: 100%; height: 100%; transform: none; }
+.photo-first .immersive-photo img { display: block; width: 100%; height: 100%; }
+/* Foreground stays uncropped; the photo may also be opened at its original size. */
+.photo-first .zoom-btn { display: none; }
+.photo-first .swipe-hint { top: 22px; bottom: auto; padding: 10px 14px; border: 1px solid currentColor; border-radius: 8px; background: #fffefaf5; font-size: 12px; letter-spacing: .06em; box-shadow: none; }
+.photo-first .swipe-hint.left { left: 16px; right: auto; color: #795332; }
+.photo-first .swipe-hint.right { right: 16px; left: auto; color: var(--photo-accent); }
+.photo-controls { display: flex; align-items: center; gap: 8px; min-width: 0; padding: 0 0 4px; }
+.photo-controls button { min-height: 48px; border: 1px solid #d6dcd4; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-size: 12px; font-weight: 650; text-shadow: none; box-shadow: none; cursor: pointer; transition: background .16s, transform .16s; }
+.photo-controls button:active:not(:disabled) { transform: scale(.96); }
+.photo-controls .photo-utility { flex: 0 0 44px; width: 44px; padding: 0; background: transparent; color: var(--photo-ink); }
+.photo-controls .photo-meaning { flex: 1; padding: 0 10px; background: #fff; color: var(--photo-ink); }
+.photo-controls .photo-known { flex: 1.1; padding: 0 10px; border-color: var(--photo-accent); background: var(--photo-accent); color: #fff; }
+.photo-controls .photo-known:hover { background: #1d483b; }
+.photo-controls .photo-utility:hover, .photo-controls .photo-meaning:hover { background: #edf0e9; }
+.photo-controls .photo-utility.speaking { color: #fff; background: var(--photo-accent); }
+.photo-controls .photo-utility:disabled { opacity: .32; cursor: not-allowed; }
+.photo-first button:focus-visible, .photo-first [tabindex]:focus-visible { outline: 3px solid #527d69; outline-offset: 3px; }
+.photo-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.card-entering > .swipe-card { animation: photo-arrive .26s ease-out; }
+@keyframes photo-arrive { from { opacity: .65; translate: 0 8px; } to { opacity: 1; translate: 0 0; } }
+
+/* Progressive disclosure: meaning first; context and examples on demand. */
+.meaning-wrap { background: #17271f55; backdrop-filter: none; }
+.meaning-sheet {
+  width: 100%; max-height: calc(92% - env(safe-area-inset-top, 0px)); overflow-y: auto;
+  padding: 12px 24px max(24px, env(safe-area-inset-bottom, 0px));
+  color: #20312c; background: #fffefb; border: 0; border-radius: 26px 26px 0 0;
+  box-shadow: none; animation: meaning-rise .28s cubic-bezier(.2,.8,.2,1);
+  overscroll-behavior: contain; scrollbar-gutter: stable;
+}
+.meaning-sheet .sheet-handle { width: 34px; height: 4px; background: #d6dbd2; margin: 0 auto 12px; }
+.meaning-sheet .sheet-heading { margin: 0 0 14px; min-height: 44px; }
+.meaning-eyebrow { font-size: 10px; font-weight: 650; letter-spacing: .12em; color: #69736a; }
+.meaning-sheet .icon-btn { width: 44px; height: 44px; color: #304036; border: 0; box-shadow: none; background: #f1f2ec; }
+.meaning-sheet .hangul { font-size: clamp(30px, 8vw, 42px); line-height: 1.25; letter-spacing: -.04em; color: #20312c; overflow-wrap: anywhere; }
+.meaning-sheet .meaning { margin: 10px 0 20px; font-size: 21px; line-height: 1.4; letter-spacing: -.025em; font-weight: 500; color: #526157; }
+.meaning-sheet .meaning-listen { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 1px solid #d6dcd4; background: #f0f3eb; color: #285a4b; border-radius: 999px; font-size: 14px; }
+.meaning-sheet .meaning-listen.speaking { color: #fff; background: #285a4b; }
+.meaning-sheet .answer-more { margin: 24px 0; border-top: 1px solid #e4e7df; border-bottom: 1px solid #e4e7df; }
+.answer-more summary { display: flex; align-items: center; justify-content: space-between; min-height: 52px; color: #46594b; font-size: 13px; font-weight: 600; cursor: pointer; list-style: none; }
+.answer-more summary::-webkit-details-marker { display: none; }
+.answer-more summary svg { transition: transform .2s; }
+.answer-more[open] summary svg { transform: rotate(90deg); }
+.meaning-sheet .answer-extra { padding: 0 0 18px; }
+.meaning-sheet .answer-extra p { color: #5c685f; font-size: 14px; line-height: 1.7; margin: 12px 0; }
+.meaning-sheet .answer-extra .roman { color: #537061; font-size: 14px; }
+.meaning-sheet .meaning-breakdown { padding: 0; border: 0; background: transparent; margin: 18px 0; }
+.meaning-sheet .meaning-breakdown h4 { font-size: 12px; color: #304b38; }
+.meaning-sheet .example-bubble { background: #f1f4ec; border: 0; border-radius: 14px; padding: 14px; }
+.meaning-sheet .example-bubble p { margin: 0 0 6px; }
+.meaning-sheet .example-bubble small { color: #647267; font-size: 13px; line-height: 1.6; }
+.meaning-sheet .btn.primary { min-height: 52px; background: #285a4b; border: 1px solid #285a4b; color: #fff; box-shadow: none; text-shadow: none; }
+.meaning-sheet .btn.primary:hover { background: #1d483b; }
+.meaning-sheet .btn:active { transform: scale(.985); box-shadow: none; }
+.meaning-sheet button:focus-visible, .meaning-sheet summary:focus-visible { outline: 3px solid #527d69; outline-offset: 3px; }
+.photo-menu-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 64px; padding: 12px 0; text-align: left; color: #304638; border: 0; border-top: 1px solid #e4e7df; background: transparent; }
+.photo-menu-row > span { flex: 1; font-size: 14px; }
+.photo-menu-row small { display: block; margin-top: 5px; color: #69766a; font-size: 12px; }
+@keyframes meaning-rise { from { opacity: .6; transform: translateY(100%); } to { opacity: 1; transform: translateY(0); } }
+@media (max-height: 700px) {
+  .photo-first { grid-template-rows: 44px minmax(0, 1fr) 52px; gap: 6px; padding-inline: 10px; }
+  .photo-controls button { min-height: 44px; }
+  .meaning-sheet { padding-inline: 20px; }
+}
+@media (max-width: 350px) {
+  .photo-first { padding-inline: 8px; }
+  .photo-controls { gap: 6px; }
+  .photo-controls button { font-size: 11px; gap: 4px; padding-inline: 7px; }
+  .photo-controls .photo-utility { padding: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .photo-first .immersive-card, .photo-first .card-entering > .swipe-card, .meaning-sheet { animation: none; transition: none; }
+  .photo-first .immersive-card.deck-back.depth-1 { transform: translateY(6px) scale(.977)!important; }
+  .photo-first .immersive-card.deck-back.depth-2 { transform: translateY(12px) scale(.95)!important; }
+  .answer-more summary svg, .photo-controls button { transition: none; }
+}
+
+/* K-City Discovery: blush chrome, plum details, a calm green "known" action. */
+.photo-first { --photo-ink:#40313a; --photo-muted:#8b7781; --photo-accent:#617f6e; background:#fcf8f3; }
+.photo-first .photo-wordmark { color:#674351; }
+.photo-first .photo-position { color:#986e80; }
+.photo-first .learn-progress span { background:#eedee2; }
+.photo-first .learn-progress span.complete, .photo-first .learn-progress span.current { background:#d68b9b; }
+.photo-first .icon-btn { color:#8e5e76; }
+.photo-first .icon-btn.active { color:#a35371; background:#f5e2e9; }
+.photo-first .icon-btn:hover { background:#f6e9ed; }
+.photo-first .immersive-card, .photo-first .swipe-underlay { border-color:#ead6da; background:#f1e9e3; border-radius:25px; }
+.photo-first .immersive-photo { border-radius:24px; background:#f1e9e3; }
+.photo-first .deck-back.depth-1 { border-color:#e4c9d3; }
+.photo-first .deck-back.depth-2 { border-color:#dbc8d7; }
+.photo-first .deck-tint { background:#f7dce918; }
+.photo-controls .photo-meaning { background:#fbecf1; border-color:#e6cbd6; color:#9a5574; }
+.photo-controls .photo-utility { border-color:#e7d8df; color:#8c657d; }
+.photo-controls .photo-utility:hover, .photo-controls .photo-meaning:hover { background:#f5e1e9; }
+.photo-controls .photo-known { background:#617f6e; border-color:#617f6e; }
+.photo-controls .photo-known:hover { background:#4c6a5b; }
+.photo-controls .photo-utility.speaking { background:#96738d; border-color:#96738d; color:#fff; }
+.meaning-wrap { background:#48303e59; }
+.meaning-sheet { background:#fffaf6; color:#47313c; border-radius:30px 30px 0 0; }
+.meaning-sheet .sheet-handle { background:#e3cbd6; }
+.meaning-eyebrow { color:#a56d87; }
+.meaning-sheet .icon-btn { background:#f6eaf0; color:#98708b; }
+.meaning-sheet .hangul { color:#46303c; }
+.meaning-sheet .meaning { color:#947081; font-size:22px; }
+.meaning-sheet .meaning-listen { background:#f3eaf4; border-color:#e2cee3; color:#8b6389; }
+.meaning-sheet .meaning-listen.speaking { background:#94728f; color:#fff; }
+.meaning-sheet .answer-more { border-color:#ecdde1; }
+.meaning-sheet .answer-more summary { color:#95627c; }
+.meaning-sheet .answer-extra p { color:#836c79; }
+.meaning-sheet .answer-extra .roman { color:#a86682; }
+.meaning-sheet .meaning-breakdown h4 { color:#9b6581; }
+.meaning-sheet .example-bubble { background:#f7eaf0; border-left:3px solid #dfafc3; border-radius:16px; padding:17px; }
+.meaning-sheet .example-bubble small { color:#947f8c; }
+.meaning-sheet .btn.primary { background:linear-gradient(110deg,#c75f73,#de897d); border-color:#cd7787; color:#fff; min-height:54px; font-size:15px; }
+.meaning-sheet .btn.primary:hover { background:#bf6174; }
+.photo-menu-row { color:#805a71; border-color:#ecdde1; }
+.photo-menu-row small { color:#a18696; }
+.photo-first button:focus-visible, .photo-first [tabindex]:focus-visible, .meaning-sheet button:focus-visible, .meaning-sheet summary:focus-visible { outline-color:#ab718f; }
+
+/* 2.0 polish: keep the original sign photograph readable. */
+.photo-first .immersive-photo .sign-canvas { z-index:1; }
+.photo-first .immersive-photo .sign-canvas img { object-fit:contain; }
+.photo-first .deck-back .immersive-photo { background:#eee3e1; }
+.meaning-sheet:not(.photo-menu) { display:flex; flex-direction:column; max-height:calc(94% - env(safe-area-inset-top,0px)); overflow:hidden; padding:10px 20px 0; }
+.meaning-sheet > .sheet-handle, .meaning-sheet > .sheet-heading { flex:none; }
+.meaning-sheet > .sheet-heading { margin-bottom:8px; }
+.meaning-content { overflow-y:auto; min-height:0; overscroll-behavior:contain; scrollbar-width:thin; padding:0 3px 4px; }
+.meaning-content .hangul { font-size:clamp(28px,8vw,38px); }
+.meaning-content .meaning { margin:8px 0 14px; color:#785363; line-height:1.35; }
+.meaning-content .meaning-listen { min-height:48px; padding-inline:20px; font-weight:650; }
+.meaning-content .answer-more { margin:16px 0 0; }
+.meaning-footer { flex:none; padding:12px 0 max(16px,env(safe-area-inset-bottom,0px)); border-top:1px solid #eddee1; background:#fffaf6; }
+.meaning-footer .btn { width:100%; }
+@media(max-height:620px) {
+  .meaning-sheet:not(.photo-menu) { max-height:calc(98% - env(safe-area-inset-top,0px)); padding-top:8px; }
+  .meaning-sheet > .sheet-handle { margin-bottom:4px; }
+  .meaning-sheet > .sheet-heading { margin-bottom:4px; }
+  .meaning-content .hangul { font-size:28px; }
+  .meaning-content .meaning { font-size:19px; margin:6px 0 12px; }
+  .meaning-footer { padding-top:10px; }
+}
+
+/* Card correction: match the 20 portrait originals instead of filling with bands. */
+.photo-first .photo-deck { container-type:size; overflow:hidden; overflow:clip; }
+.photo-first .immersive-card, .photo-first .swipe-underlay {
+  inset:0; margin:auto;
+  width:min(100cqw,calc((100cqh - 20px) * 2 / 3));
+  height:min(calc(100cqh - 20px),calc(100cqw * 3 / 2));
+  overflow:hidden; background:#fcf8f3;
+}
+.photo-first .immersive-photo { overflow:hidden; border-radius:inherit; background:#fcf8f3; }
+.photo-first .deck-back { background:#f1e3e9; }
+/* Show clean card edges at rest; reveal the actual next photographs while swiping. */
+.photo-first .deck-back .immersive-photo { visibility:hidden; }
+.photo-first .photo-deck:has(.swipe-card.dragging) .deck-back .immersive-photo,
+.photo-first .photo-deck:has(.swipe-card.go-left) .deck-back .immersive-photo,
+.photo-first .photo-deck:has(.swipe-card.go-right) .deck-back .immersive-photo { visibility:visible; }
+.photo-first .photo-controls { min-width:0; }
+.photo-first .photo-controls button { min-width:0; }
+.photo-first .photo-controls .photo-utility { flex-shrink:0; }
+.photo-first .photo-controls .photo-known { white-space:nowrap; }
+.meaning-content .hangul { margin:0; line-height:1.25; }
+.meaning-content .meaning { margin:6px 0 12px; line-height:1.4; text-transform:none; letter-spacing:-.015em; }
+.meaning-content .meaning-listen { min-height:48px; min-width:116px; justify-content:center; margin:0 0 4px; }
+.meaning-content .answer-more { border-bottom:0; margin-top:12px; }
+.meaning-content { padding-bottom:10px; }
+.meaning-footer { border-top:0; padding-top:14px; padding-bottom:calc(16px + env(safe-area-inset-bottom,0px)); }
+.meaning-footer .btn { min-height:52px; }
+.meaning-primary { flex:none; padding:0 3px; }
+.meaning-primary .hangul { font-size:clamp(28px,8vw,38px); margin:0; line-height:1.25; }
+.meaning-primary .meaning { margin:6px 0 12px; font-size:21px; color:#785363; line-height:1.4; text-transform:none; letter-spacing:-.015em; }
+.meaning-primary .meaning-listen { min-height:48px; min-width:116px; justify-content:center; margin:0 0 4px; font-weight:650; }
+.meaning-content { flex:0 1 auto; }
+@media(max-width:350px) {
+  .photo-first .photo-controls { gap:5px; }
+  .photo-first .photo-controls button { padding-inline:5px; font-size:11px; }
+  .photo-first .photo-controls .photo-utility { padding:0; }
+  .meaning-sheet:not(.photo-menu) { padding-inline:16px; }
+  .meaning-primary .hangul { font-size:28px; }
+  .meaning-primary .meaning { font-size:19px; margin-bottom:10px; }
+}
+/* Real source aspect ratios keep wide and tall signs intact without a forced crop. */
+.photo-first .real-photo-deck .immersive-card,
+.photo-first .real-photo-deck .swipe-underlay {
+  width:min(100cqw,calc((100cqh - 20px) * var(--photo-ratio)));
+  height:min(calc(100cqh - 20px),calc(100cqw / var(--photo-ratio)));
+}
+.meaning-content .photo-source-body p { margin:6px 0; font-size:12px; line-height:1.5; }
+.meaning-content .korean-brand-name { margin:0 0 10px; }
+.meaning-content .photo-source { margin-top:4px; }
+/* Wide originals stay uncropped; keep controls beside the photograph in the flow. */
+.photo-first.landscape-photo { grid-template-rows:48px auto 52px; align-content:start; gap:12px; padding-inline:6px; }
+.photo-first.landscape-photo .photo-deck { width:100%; height:auto; aspect-ratio:var(--photo-ratio); container-type:inline-size; }
+.photo-first.landscape-photo .immersive-card, .photo-first.landscape-photo .swipe-underlay { inset:0 0 12px; margin:0; width:100%; height:calc(100% - 12px); }
+.photo-first .real-photo .zoom-btn { display:grid; top:auto; bottom:10px; right:10px; }

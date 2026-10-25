@@ -43,6 +43,7 @@
     @media(prefers-reduced-motion:reduce){.immersive-card,.immersive-card.dragging,.immersive-card.go-left,.immersive-card.go-right{transform:none!important}.immersive-card .swipe-hint{transform:none}.immersive-caption{animation:none}}
   </style>
   <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="learn.css">
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
@@ -56,20 +57,21 @@
   </svg>
   <div class="workspace">
     <aside class="intro">
-      <span class="eyebrow">Interactive design prototype</span>
+      <span class="eyebrow">SignKorean · K-City Discovery</span>
       <h1>Learn the city,<br><em>one sign</em> at a time.</h1>
       <p>Short, visual Korean practice for people who can already sound out Hangul. Explore a real-feeling mobile flow, then swipe through the signs you will spot on the street.</p>
       <div class="kicker"><span class="keycap">←</span><span class="keycap">→</span> Swipe or use the buttons · Progress stays in this browser</div>
     </aside>
     <div class="device"><div id="app" class="app" aria-live="polite"></div><div id="toast-host"></div></div>
     <aside class="inspector">
-      <div class="inspector-head">Prototype map · v0.1</div><h2>Explore the flow</h2>
+      <div class="inspector-head">K-City Discovery · design preview</div><h2>Explore the flow</h2>
       <p>Jump to a screen, or start at onboarding and follow the real interactions.</p>
       <nav class="screen-links" id="screen-links" aria-label="Prototype screens"></nav>
       <div class="inspector-foot">20 AI-generated street scenes inspired by Korean travel districts. Includes downloaded Typecast 은경 audio.<label><input type="checkbox" id="offline-demo"> Simulate offline state</label></div>
     </aside>
   </div>
   <script src="street-content.js"></script>
+  <script src="i18n.js"></script>
   <script src="assets/audio/manifest.js"></script>
   <script src="assets/audio/gemini-manifest.js"></script>
   <script src="app.js"></script>

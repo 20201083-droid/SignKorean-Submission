@@ -8,16 +8,17 @@ const root = resolve(import.meta.dirname, '..');
 test('Android web bundle contains offline media but no development files or credentials', async () => {
   execFileSync(process.execPath, ['scripts/build-web.mjs'], { cwd: root });
   assert.deepEqual((await readdir(resolve(root, 'dist'))).sort(),
-    ['app.js', 'assets', 'index.html', 'street-content.js', 'theme.css']);
+    ['app.js', 'assets', 'i18n.js', 'index.html', 'learn.css', 'street-content.js', 'theme.css']);
   const photos = await readdir(resolve(root, 'dist/assets/street'));
   const clips = await readdir(resolve(root, 'dist/assets/audio/eunkyeong'));
-  assert.equal(photos.filter(name => name.endsWith('.png')).length, 20);
+  assert.equal(photos.filter(name => name.endsWith('.png')).length, 21);
+  assert.equal(photos.filter(name => name.endsWith('.jpg')).length, 5);
   assert.equal(clips.filter(name => name.endsWith('.mp3')).length, 20);
   const config = JSON.parse(await readFile(resolve(root, 'capacitor.config.json'), 'utf8'));
   assert.equal(config.webDir, 'dist');
   assert.equal(config.appId, 'com.signkorean.app');
   assert.equal(config.server, undefined, 'native app must load bundled files, not an external server');
-  for (const file of ['index.html', 'app.js', 'theme.css', 'street-content.js']) {
+  for (const file of ['index.html', 'app.js', 'theme.css', 'learn.css', 'street-content.js', 'i18n.js']) {
     assert.equal(await readFile(resolve(root, 'dist', file), 'utf8'),
       await readFile(resolve(root, file), 'utf8'));
   }
