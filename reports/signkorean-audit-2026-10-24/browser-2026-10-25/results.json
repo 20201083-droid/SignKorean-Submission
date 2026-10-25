@@ -1,0 +1,839 @@
+{
+  "date": "2026-10-25 Asia/Seoul",
+  "origin": "http://127.0.0.1:8765/",
+  "cssViewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 568
+    }
+  ],
+  "captureFormat": "Original browser JPEG; no edits/resizing. Pixel dimensions may differ from CSS viewport.",
+  "captureCount": 52,
+  "galleryCount": 40,
+  "counts": {
+    "PASS": 26,
+    "FAIL": 4,
+    "NOT TESTED": 5,
+    "PROTOTYPE": 5
+  },
+  "cases": [
+    {
+      "status": "PASS",
+      "screen": "브라우저",
+      "action": "로컬 HTTP 접속",
+      "actual": "실제 앱 실행. dist의 6개 웹 소스가 현재 원본과 해시 일치",
+      "proof": "50-home-loaded"
+    },
+    {
+      "status": "PASS",
+      "screen": "저장소",
+      "action": "새 HTTP origin에서 시작",
+      "actual": "첫 실행 온보딩 표시. 기존 file:// 탭/저장소 미조작",
+      "proof": "01-onboarding"
+    },
+    {
+      "status": "PASS",
+      "screen": "온보딩",
+      "action": "4단계 및 Start learning",
+      "actual": "실제 학습 1/10 진입. CTA에 맞는 의도된 동작으로 재판정",
+      "proof": "04-tutorial"
+    },
+    {
+      "status": "PASS",
+      "screen": "홈",
+      "action": "카테고리 선택 및 See all",
+      "actual": "6개 상황/3개 종류 화면 이동",
+      "proof": "16-categories"
+    },
+    {
+      "status": "PASS",
+      "screen": "수량",
+      "action": "Food total/ready",
+      "actual": "포장 known 1개 후 9 total / 8 ready로 구분",
+      "proof": "10-food-list"
+    },
+    {
+      "status": "PASS",
+      "screen": "수량",
+      "action": "Shopping 시작/완료",
+      "actual": "7개 전부 known 후 7/7, ready 0 표시",
+      "proof": "15-category-complete"
+    },
+    {
+      "status": "PASS",
+      "screen": "학습",
+      "action": "개별 카드 선택·세션 교체",
+      "actual": "선택 간판으로 시작. 교체 확인 노출",
+      "proof": "12-session-confirm"
+    },
+    {
+      "status": "PASS",
+      "screen": "학습",
+      "action": "첫 카드 뜻 숨김",
+      "actual": "사진과 조작 버튼만 표시. 별도 의미/번역 영역 없음",
+      "proof": "05-learning"
+    },
+    {
+      "status": "PASS",
+      "screen": "Meaning",
+      "action": "열기·닫기",
+      "actual": "열면 뜻 노출, 닫으면 1/10 그대로·Undo 비활성",
+      "proof": "06-meaning"
+    },
+    {
+      "status": "PASS",
+      "screen": "학습",
+      "action": "Next sign",
+      "actual": "1/10에서 2/10으로 실제 전환",
+      "proof": "07-context-expanded"
+    },
+    {
+      "status": "PASS",
+      "screen": "학습",
+      "action": "Undo",
+      "actual": "2/10에서 1/10 복원, Last choice undone 안내",
+      "proof": "05-learning"
+    },
+    {
+      "status": "PASS",
+      "screen": "학습",
+      "action": "I know this",
+      "actual": "팝업 없이 2/10 이동, 이후 결과 known 집계",
+      "proof": "15-category-complete"
+    },
+    {
+      "status": "PASS",
+      "screen": "Saved",
+      "action": "북마크 추가",
+      "actual": "영업 중 저장, 언어 전환/새로고침 후 1개 유지",
+      "proof": "29-saved"
+    },
+    {
+      "status": "PASS",
+      "screen": "Saved",
+      "action": "북마크 해제",
+      "actual": "0 saved 및 빈 목록으로 전환",
+      "proof": "35-saved-empty"
+    },
+    {
+      "status": "PASS",
+      "screen": "Meaning",
+      "action": "Context & example 펼침",
+      "actual": "실제 details 열림, 장소 및 문화 설명 표시",
+      "proof": "49-place-context-verified"
+    },
+    {
+      "status": "PASS",
+      "screen": "Meaning",
+      "action": "320×568 스크롤",
+      "actual": "End 키로 내부 스크롤. Next 버튼 y498~552로 화면 안 유지",
+      "proof": "20-small-meaning-expanded"
+    },
+    {
+      "status": "PASS",
+      "screen": "복습",
+      "action": "again 후 Needs practice",
+      "actual": "서울역이 복습 목록에 나타남",
+      "proof": "30-needs-practice"
+    },
+    {
+      "status": "PASS",
+      "screen": "학습 완료",
+      "action": "Shopping 끝까지 진행",
+      "actual": "7개 완료, known 7 / again 0, 결과 화면",
+      "proof": "15-category-complete"
+    },
+    {
+      "status": "PASS",
+      "screen": "사진",
+      "action": "실사 5개 로딩",
+      "actual": "5개 실제 카드 렌더링. 4개 complete/naturalWidth 확인, 서울역 캡처 확인",
+      "proof": "48-seoul-station-verified"
+    },
+    {
+      "status": "PASS",
+      "screen": "음성",
+      "action": "실사에 Listen",
+      "actual": "올리브영에서 음성 미제공 안내. 잘못된 다른 MP3 재생 없음",
+      "proof": "14-daiso-photo"
+    },
+    {
+      "status": "PASS",
+      "screen": "다국어",
+      "action": "en→ja→zh-Hans→en",
+      "actual": "학습/Meaning/설정 UI와 설명 즉시 변경",
+      "proof": "26-chinese-expanded"
+    },
+    {
+      "status": "PASS",
+      "screen": "다국어",
+      "action": "새로고침·기록 보존",
+      "actual": "중국어 유지, learned 9 및 북마크 1 유지. 온보딩 반복 없음",
+      "proof": "28-chinese-home"
+    },
+    {
+      "status": "PASS",
+      "screen": "Profile",
+      "action": "Profile 및 Preferences 이동",
+      "actual": "각 화면 실제 렌더링 및 언어 선택",
+      "proof": "52-profile-loaded"
+    },
+    {
+      "status": "PASS",
+      "screen": "CJK",
+      "action": "작은 화면 글꼴/줄바꿈 표본",
+      "actual": "일본어 설정·중국어 Meaning에서 글리프 정상, 해당 캡처에서 가로 넘침 없음",
+      "proof": "45-small-japanese-verified"
+    },
+    {
+      "status": "PASS",
+      "screen": "음성",
+      "action": "영업 중 Listen 직접 클릭",
+      "actual": "Loading/Stop 상태 후 Listen 복귀, 관찰된 콘솔 오류 없음. 청취 판정 제외",
+      "proof": "39-audio-playback"
+    },
+    {
+      "status": "PASS",
+      "screen": "출처",
+      "action": "Photo source & license 펼침",
+      "actual": "Narubaru7·원본 링크·CC BY-SA 4.0 표시",
+      "proof": "37-photo-license"
+    },
+    {
+      "status": "FAIL",
+      "screen": "사진",
+      "action": "가로형 사진의 여백·다이소 글자 크기",
+      "actual": "P2: 가로형 실사는 상하 빈 공간이 큼. daiso 로고가 작아 기본 카드의 판독성이 낮음",
+      "proof": "51-oliveyoung-verified"
+    },
+    {
+      "status": "FAIL",
+      "screen": "Saved",
+      "action": "320×568 빈 목록 버튼",
+      "actual": "P2: Start learning bottom=507, scroll bottom/nav top=498. 초기 위치에서 하단 약9px 잘림",
+      "proof": "41-small-saved"
+    },
+    {
+      "status": "FAIL",
+      "screen": "다국어",
+      "action": "음성 설정 보조 문구",
+      "actual": "P2: ja/zh에서도 20 / 25 signs · downloaded audio가 영어로 남음. 일부 발음 aria-label도 영어",
+      "proof": "32-preferences-chinese"
+    },
+    {
+      "status": "FAIL",
+      "screen": "완료",
+      "action": "클라우드 저장 안내",
+      "actual": "P2: Save your progress across devices. Sign in 문구에 데모 한정이 바로 표시되지 않음",
+      "proof": "15-category-complete"
+    },
+    {
+      "status": "NOT TESTED",
+      "screen": "기기",
+      "action": "실제 스피커 출력",
+      "actual": "실제 청취 장비 검증 안 함"
+    },
+    {
+      "status": "NOT TESTED",
+      "screen": "갤럭시",
+      "action": "실제 터치/스와이프·안전 영역·하드웨어 뒤로가기",
+      "actual": "adb 연결 기기 없음"
+    },
+    {
+      "status": "NOT TESTED",
+      "screen": "브라우저",
+      "action": "드래그 스와이프",
+      "actual": "이번 실브라우저 검수는 버튼 위주. 실제 드래그는 미실행"
+    },
+    {
+      "status": "NOT TESTED",
+      "screen": "음성",
+      "action": "Typecast 20개 모두 실제 디코딩/청취",
+      "actual": "브라우저 직접 Listen은 영업 중 1개만. 기존 파일 연결 검증은 이전 자동 테스트 근거"
+    },
+    {
+      "status": "NOT TESTED",
+      "screen": "콘텐츠",
+      "action": "25개 모두 모바일 육안 판독",
+      "actual": "실사5개와 일부 AI카드 표본만 검수. 전체 사진의 완전한 가독성 보증 아님"
+    },
+    {
+      "status": "PROTOTYPE",
+      "screen": "로그인",
+      "action": "실제 인증·클라우드 동기화",
+      "actual": "이전 소스 검수상 데모/로컬 상태. 이번 실브라우저에서 외부 서비스 완성을 확인한 것이 아님"
+    },
+    {
+      "status": "PROTOTYPE",
+      "screen": "다운로드",
+      "action": "파일 다운로드/삭제 관리",
+      "actual": "이전 소스 검수상 데모/로컬 상태. 이번 실브라우저에서 외부 서비스 완성을 확인한 것이 아님"
+    },
+    {
+      "status": "PROTOTYPE",
+      "screen": "알림",
+      "action": "예약된 OS 알림",
+      "actual": "이전 소스 검수상 데모/로컬 상태. 이번 실브라우저에서 외부 서비스 완성을 확인한 것이 아님"
+    },
+    {
+      "status": "PROTOTYPE",
+      "screen": "신고",
+      "action": "외부 서버 전송",
+      "actual": "이전 소스 검수상 데모/로컬 상태. 이번 실브라우저에서 외부 서비스 완성을 확인한 것이 아님"
+    },
+    {
+      "status": "PROTOTYPE",
+      "screen": "약관",
+      "action": "정식 법률 문서",
+      "actual": "이전 소스 검수상 데모/로컬 상태. 이번 실브라우저에서 외부 서비스 완성을 확인한 것이 아님"
+    }
+  ],
+  "captures": [
+    {
+      "file": "01-onboarding.jpg",
+      "width": 390,
+      "height": 679
+    },
+    {
+      "file": "02-reading-level.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "03-interests.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "04-tutorial.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "05-learning.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "06-meaning.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "07-context-expanded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "08-pause.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "09-home.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "10-food-list.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "11-shopping-list.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "12-session-confirm.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "13-oliveyoung-photo.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "14-daiso-photo.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "15-category-complete.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "16-categories.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "17-sign-types.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "18-seoul-station.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "19-place-explanation.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "20-small-meaning-expanded.jpg",
+      "width": 263,
+      "height": 568
+    },
+    {
+      "file": "21-small-learning.jpg",
+      "width": 320,
+      "height": 568
+    },
+    {
+      "file": "22-language-menu.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "23-japanese-menu.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "24-japanese-meaning.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "25-japanese-expanded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "26-chinese-expanded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "27-small-chinese.jpg",
+      "width": 263,
+      "height": 568
+    },
+    {
+      "file": "28-chinese-home.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "29-saved.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "30-needs-practice.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "31-profile.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "32-preferences-chinese.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "33-preferences-japanese.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "34-preferences-english.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "35-saved-empty.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "36-post-office.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "37-photo-license.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "38-coffee-shop.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "39-audio-playback.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "40-small-card-stable.jpg",
+      "width": 263,
+      "height": 568
+    },
+    {
+      "file": "41-small-saved.jpg",
+      "width": 320,
+      "height": 568
+    },
+    {
+      "file": "42-profile-english.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "43-preferences-final.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "44-small-japanese-preferences.jpg",
+      "width": 320,
+      "height": 568
+    },
+    {
+      "file": "45-small-japanese-verified.jpg",
+      "width": 320,
+      "height": 568
+    },
+    {
+      "file": "46-post-office-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "47-coffee-shop-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "48-seoul-station-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "49-place-context-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "50-home-loaded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "51-oliveyoung-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "file": "52-profile-loaded.jpg",
+      "width": 390,
+      "height": 843
+    }
+  ],
+  "gallery": [
+    {
+      "name": "01-onboarding",
+      "title": "첫 실행·언어 선택",
+      "file": "01-onboarding.jpg",
+      "width": 390,
+      "height": 679
+    },
+    {
+      "name": "02-reading-level",
+      "title": "온보딩: 읽기 수준",
+      "file": "02-reading-level.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "03-interests",
+      "title": "온보딩: 관심 분야",
+      "file": "03-interests.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "04-tutorial",
+      "title": "온보딩: Start learning",
+      "file": "04-tutorial.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "50-home-loaded",
+      "title": "Learn 홈: 이미지 로딩 완료",
+      "file": "50-home-loaded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "10-food-list",
+      "title": "Food: 9 total / 8 ready",
+      "file": "10-food-list.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "11-shopping-list",
+      "title": "Shopping: 7개 목록",
+      "file": "11-shopping-list.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "16-categories",
+      "title": "전체 상황별 탐색",
+      "file": "16-categories.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "17-sign-types",
+      "title": "종류별 탐색",
+      "file": "17-sign-types.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "05-learning",
+      "title": "사진 퀴즈: 정답 숨김",
+      "file": "05-learning.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "06-meaning",
+      "title": "Meaning 팝업",
+      "file": "06-meaning.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "07-context-expanded",
+      "title": "Context & example 펼침",
+      "file": "07-context-expanded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "12-session-confirm",
+      "title": "세션 교체 확인",
+      "file": "12-session-confirm.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "08-pause",
+      "title": "일시정지",
+      "file": "08-pause.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "51-oliveyoung-verified",
+      "title": "실사: OLIVE YOUNG",
+      "file": "51-oliveyoung-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "14-daiso-photo",
+      "title": "실사: daiso",
+      "file": "14-daiso-photo.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "48-seoul-station-verified",
+      "title": "실사: 서울역",
+      "file": "48-seoul-station-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "46-post-office-verified",
+      "title": "실사: 우체국",
+      "file": "46-post-office-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "47-coffee-shop-verified",
+      "title": "실사: 커피숍",
+      "file": "47-coffee-shop-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "49-place-context-verified",
+      "title": "장소 설명·문화 팁",
+      "file": "49-place-context-verified.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "37-photo-license",
+      "title": "사진 저작자·라이선스",
+      "file": "37-photo-license.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "15-category-complete",
+      "title": "Shopping 7개 완료",
+      "file": "15-category-complete.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "29-saved",
+      "title": "중국어 Saved: 북마크 유지",
+      "file": "29-saved.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "30-needs-practice",
+      "title": "Needs practice: 서울역 복습",
+      "file": "30-needs-practice.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "35-saved-empty",
+      "title": "북마크 해제·빈 목록",
+      "file": "35-saved-empty.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "52-profile-loaded",
+      "title": "Profile",
+      "file": "52-profile-loaded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "22-language-menu",
+      "title": "학습 중 언어 선택",
+      "file": "22-language-menu.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "24-japanese-meaning",
+      "title": "일본어 Meaning",
+      "file": "24-japanese-meaning.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "25-japanese-expanded",
+      "title": "일본어 설명",
+      "file": "25-japanese-expanded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "26-chinese-expanded",
+      "title": "중국어 설명",
+      "file": "26-chinese-expanded.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "28-chinese-home",
+      "title": "중국어 홈",
+      "file": "28-chinese-home.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "32-preferences-chinese",
+      "title": "중국어 학습 설정",
+      "file": "32-preferences-chinese.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "33-preferences-japanese",
+      "title": "일본어 학습 설정",
+      "file": "33-preferences-japanese.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "43-preferences-final",
+      "title": "영어 학습 설정",
+      "file": "43-preferences-final.jpg",
+      "width": 390,
+      "height": 843
+    },
+    {
+      "name": "20-small-meaning-expanded",
+      "title": "320×568 CSS: 설명 스크롤·Next 고정",
+      "file": "20-small-meaning-expanded.jpg",
+      "width": 263,
+      "height": 568
+    },
+    {
+      "name": "27-small-chinese",
+      "title": "320×568 CSS: 중국어 Meaning",
+      "file": "27-small-chinese.jpg",
+      "width": 263,
+      "height": 568
+    },
+    {
+      "name": "40-small-card-stable",
+      "title": "320×568 CSS: 학습 카드",
+      "file": "40-small-card-stable.jpg",
+      "width": 263,
+      "height": 568
+    },
+    {
+      "name": "41-small-saved",
+      "title": "320×568 CSS: Saved 버튼 일부 잘림",
+      "file": "41-small-saved.jpg",
+      "width": 320,
+      "height": 568
+    },
+    {
+      "name": "45-small-japanese-verified",
+      "title": "320×568 CSS: 일본어 설정",
+      "file": "45-small-japanese-verified.jpg",
+      "width": 320,
+      "height": 568
+    },
+    {
+      "name": "39-audio-playback",
+      "title": "Listen 호출 후 상태 전환",
+      "file": "39-audio-playback.jpg",
+      "width": 390,
+      "height": 843
+    }
+  ]
+}

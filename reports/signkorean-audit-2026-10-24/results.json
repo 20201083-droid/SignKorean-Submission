@@ -1,0 +1,478 @@
+{
+  "date": "2026-10-24 Asia/Seoul",
+  "counts": {
+    "PASS": 22,
+    "FAIL": 1,
+    "NOT TESTED": 7,
+    "PROTOTYPE": 5
+  },
+  "results": [
+    {
+      "screen": "온보딩",
+      "action": "다음 → 이전",
+      "expected": "2단계 후 1단계로 복귀",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "온보딩",
+      "action": "일본어 선택·저장",
+      "expected": "ja 저장, 즉시 번역",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "온보딩",
+      "action": "4단계 완료 → 홈",
+      "expected": "홈 화면으로 이동",
+      "actual": "onboardDone=true, session=10 cards, screen=learn: 홈 대신 즉시 학습 시작",
+      "status": "FAIL",
+      "method": "Node VM · isolated Map storage",
+      "severity": "P2"
+    },
+    {
+      "screen": "온보딩",
+      "action": "완료 후 재실행",
+      "expected": "온보딩 반복 없음",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "학습",
+      "action": "첫 카드",
+      "expected": "영어 뜻 숨김, 일반 세션 10개",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "학습",
+      "action": "왼쪽 스와이프",
+      "expected": "Meaning 표시, 평가 없이 index 유지",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "Meaning",
+      "action": "Context & example 펼침",
+      "expected": "네이티브 details가 열리고 설명 스크롤",
+      "actual": "details HTML과 텍스트 존재는 확인. 실제 브라우저 펼침·스크롤 미실행",
+      "status": "NOT TESTED",
+      "severity": "",
+      "method": "not executed"
+    },
+    {
+      "screen": "학습",
+      "action": "팝업 닫기",
+      "expected": "평가 없이 현재 카드로 복귀",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "학습",
+      "action": "Meaning → Next sign",
+      "expected": "again 기록·복습일·다음 카드",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "학습",
+      "action": "Undo",
+      "expected": "이전 카드·평가·복습일 복원",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "학습",
+      "action": "오른쪽 스와이프",
+      "expected": "known 기록·이동",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "Saved",
+      "action": "북마크 → Saved → 상세 → 해제",
+      "expected": "저장·상세·해제 반영",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "홈",
+      "action": "중단 → Resume",
+      "expected": "세션·인덱스 유지",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "학습",
+      "action": "마지막 카드까지 known으로 완료",
+      "expected": "결과 화면 및 10개 평가",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "홈",
+      "action": "See all",
+      "expected": "상황 6개·종류 3개",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "카테고리",
+      "action": "6개 상황 및 3개 종류를 시작",
+      "expected": "목록 수량과 학습 카드 소속 일치",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "카테고리",
+      "action": "개별 선택·세션 교체 확인",
+      "expected": "선택 카드로 시작, 이전 평가 유지",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "Saved",
+      "action": "again 평가 후 Needs practice",
+      "expected": "해당 카드가 복습 목록에 포함",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "다국어",
+      "action": "en/ja/zh-Hans 전환 및 재실행",
+      "expected": "언어 유지, 이벤트·북마크·복습 보존",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "설정",
+      "action": "읽기 수준·로마자·진동·관심 분야 변경",
+      "expected": "설정이 저장되고 재실행 후 유지",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "Profile",
+      "action": "설정·알림·다운로드·개인정보·도움말 이동",
+      "expected": "각 화면 전환 정상",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "발음",
+      "action": "실제 manifest의 20개 ID에 Listen 이벤트 실행",
+      "expected": "각 ID 전용 MP3 경로와 play 호출",
+      "actual": "20/20 matching paths; Audio API mocked (no actual decoding)",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "발음",
+      "action": "전용 음성이 없는 실사 5개 Listen",
+      "expected": "다른 음성 미호출·안내",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "로그인",
+      "action": "Google 데모 로그인 실행",
+      "expected": "데모 계정만 로컬 저장",
+      "actual": "assertions passed",
+      "status": "PASS",
+      "method": "Node VM · isolated Map storage",
+      "severity": ""
+    },
+    {
+      "screen": "로그인",
+      "action": "실제 인증·클라우드 동기화",
+      "expected": "실제 서비스 동작",
+      "actual": "계정 문자열만 로컬 저장. 인증 요청·서버 동기화 없음",
+      "status": "PROTOTYPE",
+      "severity": "",
+      "method": "VM action + source inspection"
+    },
+    {
+      "screen": "다운로드",
+      "action": "팩 다운로드·삭제",
+      "expected": "실제 서비스 동작",
+      "actual": "downloads 배열의 상태 변경. 번들 사진·음성을 실제 다운로드/삭제하지 않음",
+      "status": "PROTOTYPE",
+      "severity": "",
+      "method": "VM action + source inspection"
+    },
+    {
+      "screen": "알림",
+      "action": "예약 알림 발송",
+      "expected": "실제 서비스 동작",
+      "actual": "설정 상태 저장만 구현. OS 알림 요청·스케줄러 없음",
+      "status": "PROTOTYPE",
+      "severity": "",
+      "method": "VM action + source inspection"
+    },
+    {
+      "screen": "문제 신고",
+      "action": "외부 전송",
+      "expected": "실제 서비스 동작",
+      "actual": "reports 배열에만 저장. 실제 전송 없음",
+      "status": "PROTOTYPE",
+      "severity": "",
+      "method": "VM action + source inspection"
+    },
+    {
+      "screen": "개인정보",
+      "action": "약관·개인정보 정책",
+      "expected": "실제 서비스 동작",
+      "actual": "미완성 문서 안내 팝업",
+      "status": "PROTOTYPE",
+      "severity": "",
+      "method": "VM action + source inspection"
+    },
+    {
+      "screen": "전체 UI",
+      "action": "390×844 및 320×568 실제 레이아웃·스크린샷",
+      "expected": "실제 렌더링/장치 동작 확인",
+      "actual": "file:// 브라우저 도구 접근 제한; adb 연결 기기 없음",
+      "status": "NOT TESTED",
+      "severity": "",
+      "method": "not executed"
+    },
+    {
+      "screen": "다국어",
+      "action": "일본어·중국어 글꼴 및 줄바꿈 육안 검수",
+      "expected": "실제 렌더링/장치 동작 확인",
+      "actual": "file:// 브라우저 도구 접근 제한; adb 연결 기기 없음",
+      "status": "NOT TESTED",
+      "severity": "",
+      "method": "not executed"
+    },
+    {
+      "screen": "학습",
+      "action": "실제 터치 스와이프·애니메이션·하단 고정 버튼",
+      "expected": "실제 렌더링/장치 동작 확인",
+      "actual": "file:// 브라우저 도구 접근 제한; adb 연결 기기 없음",
+      "status": "NOT TESTED",
+      "severity": "",
+      "method": "not executed"
+    },
+    {
+      "screen": "사진",
+      "action": "모바일 25개 사진의 가독성·크롭·로딩",
+      "expected": "실제 렌더링/장치 동작 확인",
+      "actual": "file:// 브라우저 도구 접근 제한; adb 연결 기기 없음",
+      "status": "NOT TESTED",
+      "severity": "",
+      "method": "not executed"
+    },
+    {
+      "screen": "발음",
+      "action": "실제 브라우저 미디어 디코딩 및 스피커 청취",
+      "expected": "실제 렌더링/장치 동작 확인",
+      "actual": "file:// 브라우저 도구 접근 제한; adb 연결 기기 없음",
+      "status": "NOT TESTED",
+      "severity": "",
+      "method": "not executed"
+    },
+    {
+      "screen": "갤럭시",
+      "action": "설치·재실행·안전 영역·뒤로가기",
+      "expected": "실제 렌더링/장치 동작 확인",
+      "actual": "file:// 브라우저 도구 접근 제한; adb 연결 기기 없음",
+      "status": "NOT TESTED",
+      "severity": "",
+      "method": "not executed"
+    }
+  ],
+  "screens": [
+    {
+      "id": "onboarding-1",
+      "title": "온보딩 1",
+      "description": "언어 선택, 서비스 소개",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "onboarding-2",
+      "title": "온보딩 2",
+      "description": "읽기 수준 선택",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "onboarding-3",
+      "title": "온보딩 3",
+      "description": "관심 분야 선택",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "onboarding-4",
+      "title": "온보딩 4",
+      "description": "스와이프 연습",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "learn",
+      "title": "간판 학습",
+      "description": "사진 퀴즈·Meaning·Known·Undo·음성",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "meaning",
+      "title": "Meaning",
+      "description": "뜻·접힌 설명·하단 Next sign",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "saved",
+      "title": "Saved 목록",
+      "description": "북마크·복습 필터",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "detail",
+      "title": "간판 상세",
+      "description": "뜻·예문·출처",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "home",
+      "title": "Learn 홈",
+      "description": "이어하기·통계·대표 카테고리",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "summary",
+      "title": "학습 완료",
+      "description": "평가 합계·복습 안내",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "categories",
+      "title": "상황별 탐색",
+      "description": "6개 카테고리",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "types",
+      "title": "종류별 탐색",
+      "description": "일상·브랜드·장소 문화",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "category",
+      "title": "카테고리 목록",
+      "description": "총수·오늘 가능 수량·개별 사진 학습",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "conflict",
+      "title": "세션 교체 확인",
+      "description": "기존 기록 보존 안내",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "place-meaning",
+      "title": "실사 장소 설명",
+      "description": "서울역 설명·사진 저작자·라이선스",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "needs-practice",
+      "title": "Needs practice",
+      "description": "반복 학습이 필요한 간판",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "preferences-en",
+      "title": "학습 설정 en",
+      "description": "언어·관심 분야·로마자·음성 설정",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "preferences-ja",
+      "title": "학습 설정 ja",
+      "description": "언어·관심 분야·로마자·음성 설정",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "preferences-zh-Hans",
+      "title": "학습 설정 zh-Hans",
+      "description": "언어·관심 분야·로마자·음성 설정",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "profile",
+      "title": "Profile",
+      "description": "기기 내 기록·설정·게스트",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "notifications",
+      "title": "Notifications",
+      "description": "설정 화면: 실제 서비스 여부는 결과표 참고",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "downloads",
+      "title": "Offline downloads",
+      "description": "설정 화면: 실제 서비스 여부는 결과표 참고",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy &amp; data",
+      "description": "설정 화면: 실제 서비스 여부는 결과표 참고",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "help",
+      "title": "Help",
+      "description": "설정 화면: 실제 서비스 여부는 결과표 참고",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    },
+    {
+      "id": "login",
+      "title": "로그인 데모",
+      "description": "실제 인증·클라우드 동기화 없음",
+      "kind": "HTML snapshot; NOT a screenshot; browser rendering unverified"
+    }
+  ]
+}
