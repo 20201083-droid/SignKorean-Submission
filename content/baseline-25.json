@@ -1,0 +1,127 @@
+[
+  {
+    "id": "takeout",
+    "category": "food",
+    "image": "assets/street/takeout.png"
+  },
+  {
+    "id": "open",
+    "category": "food",
+    "image": "assets/street/open.png"
+  },
+  {
+    "id": "self",
+    "category": "food",
+    "image": "assets/street/self.png"
+  },
+  {
+    "id": "exit",
+    "category": "transport",
+    "image": "assets/street/exit.png"
+  },
+  {
+    "id": "transfer",
+    "category": "transport",
+    "image": "assets/street/transfer.png"
+  },
+  {
+    "id": "pharmacy",
+    "category": "places",
+    "image": "assets/street/pharmacy.png"
+  },
+  {
+    "id": "entrance",
+    "category": "stays",
+    "image": "assets/street/entrance.png"
+  },
+  {
+    "id": "unmanned",
+    "category": "shopping",
+    "image": "assets/street/unmanned.png"
+  },
+  {
+    "id": "no-smoking",
+    "category": "safety",
+    "image": "assets/street/no-smoking.png"
+  },
+  {
+    "id": "no-entry",
+    "category": "safety",
+    "image": "assets/street/no-entry.png"
+  },
+  {
+    "id": "sold-out",
+    "category": "shopping",
+    "image": "assets/street/sold-out.png"
+  },
+  {
+    "id": "bakery",
+    "category": "food",
+    "image": "assets/street/bakery.png"
+  },
+  {
+    "id": "hanbok",
+    "category": "shopping",
+    "image": "assets/street/hanbok.png"
+  },
+  {
+    "id": "souvenirs",
+    "category": "shopping",
+    "image": "assets/street/souvenirs.png"
+  },
+  {
+    "id": "exchange",
+    "category": "shopping",
+    "image": "assets/street/exchange.png"
+  },
+  {
+    "id": "bindaetteok",
+    "category": "food",
+    "image": "assets/street/bindaetteok.png"
+  },
+  {
+    "id": "noodles",
+    "category": "food",
+    "image": "assets/street/noodles.png"
+  },
+  {
+    "id": "bibimbap",
+    "category": "food",
+    "image": "assets/street/bibimbap.png"
+  },
+  {
+    "id": "black-pork",
+    "category": "food",
+    "image": "assets/street/black-pork.png"
+  },
+  {
+    "id": "teahouse",
+    "category": "places",
+    "image": "assets/street/teahouse.png"
+  },
+  {
+    "id": "real-oliveyoung",
+    "category": "shopping",
+    "image": "assets/street/real-oliveyoung.png"
+  },
+  {
+    "id": "real-daiso",
+    "category": "shopping",
+    "image": "assets/street/real-daiso.jpg"
+  },
+  {
+    "id": "real-coffee-shop",
+    "category": "food",
+    "image": "assets/street/real-coffee-shop.jpg"
+  },
+  {
+    "id": "real-seoul-station",
+    "category": "transport",
+    "image": "assets/street/real-seoul-station.jpg"
+  },
+  {
+    "id": "real-post-office",
+    "category": "places",
+    "image": "assets/street/real-post-office.jpg"
+  }
+]

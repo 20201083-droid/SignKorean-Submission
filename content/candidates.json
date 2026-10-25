@@ -1,0 +1,4993 @@
+{
+  "schemaVersion": 1,
+  "notes": "계획 후보는 앱에서 로드하지 않음. aiGenerationRequired=false는 실제 사진 우선 조달 계획이며 사진 확보 완료라는 뜻이 아님.",
+  "candidates": [
+    {
+      "id": "takeout",
+      "signText": "포장",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "takeout",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "open",
+      "signText": "영업 중",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "open",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "self",
+      "signText": "셀프",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "self",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "bakery",
+      "signText": "베이커리",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "bakery",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "bindaetteok",
+      "signText": "빈대떡",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "bindaetteok",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "noodles",
+      "signText": "칼국수",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "noodles",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "bibimbap",
+      "signText": "비빔밥",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "bibimbap",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "black-pork",
+      "signText": "흑돼지",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "black-pork",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "real-coffee-shop",
+      "signText": "커피숍",
+      "category": "food",
+      "subtopic": "기존·이용 안내",
+      "status": "registered",
+      "publishedId": "real-coffee-shop",
+      "proposedImageSource": "real_photo",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-010",
+      "signText": "김밥",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-011",
+      "signText": "분식",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-012",
+      "signText": "떡볶이",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-013",
+      "signText": "순대국",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-014",
+      "signText": "설렁탕",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-015",
+      "signText": "곰탕",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-016",
+      "signText": "삼계탕",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-017",
+      "signText": "감자탕",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-018",
+      "signText": "해장국",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-019",
+      "signText": "냉면",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-020",
+      "signText": "막국수",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-021",
+      "signText": "콩국수",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-022",
+      "signText": "국밥",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-023",
+      "signText": "보쌈",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-024",
+      "signText": "족발",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-025",
+      "signText": "삼겹살",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-026",
+      "signText": "갈비",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-027",
+      "signText": "불고기",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-028",
+      "signText": "생선구이",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-029",
+      "signText": "장어구이",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-030",
+      "signText": "회",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-031",
+      "signText": "해물탕",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-032",
+      "signText": "아귀찜",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-033",
+      "signText": "추어탕",
+      "category": "food",
+      "subtopic": "한식·전문 음식점",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-034",
+      "signText": "죽",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-035",
+      "signText": "만두",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-036",
+      "signText": "호떡",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-037",
+      "signText": "붕어빵",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-038",
+      "signText": "꽈배기",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-039",
+      "signText": "도넛",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-040",
+      "signText": "팥빙수",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-041",
+      "signText": "전통찻집",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-042",
+      "signText": "로스터리",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-043",
+      "signText": "디저트",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-044",
+      "signText": "아이스크림",
+      "category": "food",
+      "subtopic": "간식·음료",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-045",
+      "signText": "주문하는 곳",
+      "category": "food",
+      "subtopic": "주문·매장 이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-046",
+      "signText": "음식 받는 곳",
+      "category": "food",
+      "subtopic": "주문·매장 이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-047",
+      "signText": "반납대",
+      "category": "food",
+      "subtopic": "주문·매장 이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-048",
+      "signText": "대기 등록",
+      "category": "food",
+      "subtopic": "주문·매장 이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-049",
+      "signText": "예약석",
+      "category": "food",
+      "subtopic": "주문·매장 이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-food-050",
+      "signText": "외부 음식 반입 금지",
+      "category": "food",
+      "subtopic": "주문·매장 이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "exit",
+      "signText": "출구",
+      "category": "transport",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "exit",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "transfer",
+      "signText": "환승",
+      "category": "transport",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "transfer",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "real-seoul-station",
+      "signText": "서울역",
+      "category": "transport",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "real-seoul-station",
+      "proposedImageSource": "real_photo",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-004",
+      "signText": "지하철",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-005",
+      "signText": "승강장",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-006",
+      "signText": "개찰구",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-007",
+      "signText": "매표소",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-008",
+      "signText": "자동발매기",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-009",
+      "signText": "고객안내센터",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-010",
+      "signText": "충전기",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-011",
+      "signText": "교통카드 충전",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-012",
+      "signText": "우대권 발매",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-013",
+      "signText": "열차 타는 곳",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-014",
+      "signText": "하차 전용",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-015",
+      "signText": "급행",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-016",
+      "signText": "일반열차",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-017",
+      "signText": "종착역",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-018",
+      "signText": "운행 종료",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-019",
+      "signText": "열차 지연",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-020",
+      "signText": "환불 창구",
+      "category": "transport",
+      "subtopic": "지하철·철도",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-021",
+      "signText": "버스정류장",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-022",
+      "signText": "시외버스터미널",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-023",
+      "signText": "고속버스터미널",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-024",
+      "signText": "공항버스",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-025",
+      "signText": "택시 승강장",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-026",
+      "signText": "버스전용차로",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-027",
+      "signText": "중앙차로",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-028",
+      "signText": "임시 정류장",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-029",
+      "signText": "기점",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-030",
+      "signText": "종점",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-031",
+      "signText": "첫차",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-032",
+      "signText": "막차",
+      "category": "transport",
+      "subtopic": "버스·도로",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-033",
+      "signText": "국내선",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-034",
+      "signText": "국제선",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-035",
+      "signText": "출발",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-036",
+      "signText": "도착",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-037",
+      "signText": "탑승수속",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-038",
+      "signText": "탑승구",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-039",
+      "signText": "수하물 찾는 곳",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-040",
+      "signText": "수하물 보관",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-041",
+      "signText": "보안검색",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-042",
+      "signText": "출국심사",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-043",
+      "signText": "입국심사",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-044",
+      "signText": "세관",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-045",
+      "signText": "검역",
+      "category": "transport",
+      "subtopic": "공항·여행",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-046",
+      "signText": "자전거 보관소",
+      "category": "transport",
+      "subtopic": "교통 편의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-047",
+      "signText": "주차장",
+      "category": "transport",
+      "subtopic": "교통 편의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-048",
+      "signText": "환승주차장",
+      "category": "transport",
+      "subtopic": "교통 편의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-049",
+      "signText": "전기차 충전소",
+      "category": "transport",
+      "subtopic": "교통 편의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-transport-050",
+      "signText": "주차요금 정산기",
+      "category": "transport",
+      "subtopic": "교통 편의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "unmanned",
+      "signText": "무인",
+      "category": "shopping",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "unmanned",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "sold-out",
+      "signText": "매진",
+      "category": "shopping",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "sold-out",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "hanbok",
+      "signText": "한복 대여",
+      "category": "shopping",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "hanbok",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "souvenirs",
+      "signText": "기념품",
+      "category": "shopping",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "souvenirs",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "exchange",
+      "signText": "환전",
+      "category": "shopping",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "exchange",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "real-oliveyoung",
+      "signText": "OLIVE YOUNG",
+      "category": "shopping",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "real-oliveyoung",
+      "proposedImageSource": "real_photo",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "real-daiso",
+      "signText": "daiso",
+      "category": "shopping",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "real-daiso",
+      "proposedImageSource": "real_photo",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-008",
+      "signText": "백화점",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-009",
+      "signText": "아울렛",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-010",
+      "signText": "면세점",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-011",
+      "signText": "마트",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-012",
+      "signText": "슈퍼마켓",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-013",
+      "signText": "전통시장",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-014",
+      "signText": "문구점",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-015",
+      "signText": "서점",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-016",
+      "signText": "안경점",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-017",
+      "signText": "꽃집",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-018",
+      "signText": "옷가게",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-019",
+      "signText": "신발",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-020",
+      "signText": "가방",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-021",
+      "signText": "액세서리",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-022",
+      "signText": "화장품",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-023",
+      "signText": "중고매장",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-024",
+      "signText": "전자제품",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-025",
+      "signText": "휴대폰",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-026",
+      "signText": "무신사 스탠다드",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-027",
+      "signText": "아트박스",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-028",
+      "signText": "교보문고",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-029",
+      "signText": "알라딘 중고서점",
+      "category": "shopping",
+      "subtopic": "상점·브랜드",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-030",
+      "signText": "계산대",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-031",
+      "signText": "카드 결제",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-032",
+      "signText": "현금 결제",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-033",
+      "signText": "간편결제",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-034",
+      "signText": "상품권",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-035",
+      "signText": "면세 환급",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-036",
+      "signText": "교환",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-037",
+      "signText": "환불",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-038",
+      "signText": "영수증",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-039",
+      "signText": "현금영수증",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-040",
+      "signText": "부가세 포함",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-041",
+      "signText": "온누리상품권",
+      "category": "shopping",
+      "subtopic": "결제·환불",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-042",
+      "signText": "할인",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-043",
+      "signText": "세일",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-044",
+      "signText": "특가",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-045",
+      "signText": "신상품",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-046",
+      "signText": "품절",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-047",
+      "signText": "재입고",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-048",
+      "signText": "시착실",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-049",
+      "signText": "수선",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-shopping-050",
+      "signText": "가격표",
+      "category": "shopping",
+      "subtopic": "판매·운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "entrance",
+      "signText": "입구",
+      "category": "stays",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "entrance",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-002",
+      "signText": "호텔",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-003",
+      "signText": "모텔",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-004",
+      "signText": "게스트하우스",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-005",
+      "signText": "호스텔",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-006",
+      "signText": "여관",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-007",
+      "signText": "민박",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-008",
+      "signText": "펜션",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-009",
+      "signText": "리조트",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-010",
+      "signText": "한옥스테이",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-011",
+      "signText": "캠핑장",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-012",
+      "signText": "글램핑",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-013",
+      "signText": "숙박",
+      "category": "stays",
+      "subtopic": "숙박시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-014",
+      "signText": "프런트",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-015",
+      "signText": "체크인",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-016",
+      "signText": "체크아웃",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-017",
+      "signText": "객실",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-018",
+      "signText": "공실",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-019",
+      "signText": "만실",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-020",
+      "signText": "예약",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-021",
+      "signText": "대실",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-022",
+      "signText": "연박",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-023",
+      "signText": "숙박요금",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-024",
+      "signText": "조식",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-025",
+      "signText": "조식당",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-026",
+      "signText": "객실 청소",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-027",
+      "signText": "짐 보관",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-028",
+      "signText": "키 반납",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-029",
+      "signText": "보증금",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-030",
+      "signText": "연장 요금",
+      "category": "stays",
+      "subtopic": "객실·이용",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-031",
+      "signText": "로비",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-032",
+      "signText": "안내데스크",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-033",
+      "signText": "관리사무소",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-034",
+      "signText": "경비실",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-035",
+      "signText": "엘리베이터",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-036",
+      "signText": "계단",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-037",
+      "signText": "옥상",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-038",
+      "signText": "지하",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-039",
+      "signText": "회의실",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-040",
+      "signText": "연회장",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-041",
+      "signText": "세탁실",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-042",
+      "signText": "건조실",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-043",
+      "signText": "공용 주방",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-044",
+      "signText": "샤워실",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-045",
+      "signText": "수유실",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-046",
+      "signText": "정수기",
+      "category": "stays",
+      "subtopic": "건물시설",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-047",
+      "signText": "이용시간",
+      "category": "stays",
+      "subtopic": "시설 운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-048",
+      "signText": "점검 중",
+      "category": "stays",
+      "subtopic": "시설 운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-049",
+      "signText": "고장",
+      "category": "stays",
+      "subtopic": "시설 운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-050",
+      "signText": "직원 호출",
+      "category": "stays",
+      "subtopic": "시설 운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-stays-051",
+      "signText": "벨을 눌러주세요",
+      "category": "stays",
+      "subtopic": "시설 운영",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "pharmacy",
+      "signText": "약국",
+      "category": "places",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "pharmacy",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "teahouse",
+      "signText": "찻집",
+      "category": "places",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "teahouse",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "real-post-office",
+      "signText": "우체국",
+      "category": "places",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "real-post-office",
+      "proposedImageSource": "real_photo",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-004",
+      "signText": "병원",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-005",
+      "signText": "의원",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-006",
+      "signText": "내과",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-007",
+      "signText": "소아청소년과",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-008",
+      "signText": "이비인후과",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-009",
+      "signText": "안과",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-010",
+      "signText": "치과",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-011",
+      "signText": "피부과",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-012",
+      "signText": "정형외과",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-013",
+      "signText": "한의원",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-014",
+      "signText": "보건소",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-015",
+      "signText": "응급실",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-016",
+      "signText": "접수",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-017",
+      "signText": "진료실",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-018",
+      "signText": "처방전",
+      "category": "places",
+      "subtopic": "의료·건강",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-019",
+      "signText": "도서관",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-020",
+      "signText": "박물관",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-021",
+      "signText": "미술관",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-022",
+      "signText": "공연장",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-023",
+      "signText": "영화관",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-024",
+      "signText": "주민센터",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-025",
+      "signText": "행정복지센터",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-026",
+      "signText": "경찰서",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-027",
+      "signText": "지구대",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-028",
+      "signText": "소방서",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-029",
+      "signText": "관광안내소",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-030",
+      "signText": "매표 안내",
+      "category": "places",
+      "subtopic": "공공·문화",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-031",
+      "signText": "편의점",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-032",
+      "signText": "세탁소",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-033",
+      "signText": "코인세탁",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-034",
+      "signText": "미용실",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-035",
+      "signText": "이발소",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-036",
+      "signText": "목욕탕",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-037",
+      "signText": "찜질방",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-038",
+      "signText": "사우나",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-039",
+      "signText": "PC방",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-040",
+      "signText": "노래방",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-041",
+      "signText": "코인노래방",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-042",
+      "signText": "사진관",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-043",
+      "signText": "인생네컷",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-044",
+      "signText": "공방",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-045",
+      "signText": "도자기 체험",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-046",
+      "signText": "한식 체험",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-047",
+      "signText": "자전거 대여",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-048",
+      "signText": "물품보관함",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-049",
+      "signText": "공중전화",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-places-050",
+      "signText": "화장실",
+      "category": "places",
+      "subtopic": "생활·체험",
+      "status": "registered",
+      "publishedId": "real-restroom",
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "사진 판독 및 세 언어 설명 검토 완료; 모바일 전체 사진의 글자는 작을 수 있어 확대 권장"
+    },
+    {
+      "id": "no-smoking",
+      "signText": "금연",
+      "category": "safety",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "no-smoking",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "no-entry",
+      "signText": "출입 금지",
+      "category": "safety",
+      "subtopic": "기존",
+      "status": "registered",
+      "publishedId": "no-entry",
+      "proposedImageSource": "ai_generated",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-003",
+      "signText": "관계자 외 출입 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-004",
+      "signText": "촬영 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-005",
+      "signText": "음식물 반입 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-006",
+      "signText": "반려동물 출입 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-007",
+      "signText": "음주 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-008",
+      "signText": "취사 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-009",
+      "signText": "무단 투기 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-010",
+      "signText": "주차 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-011",
+      "signText": "정차 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-012",
+      "signText": "통행 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-013",
+      "signText": "진입 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-014",
+      "signText": "일방통행",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-015",
+      "signText": "보행자 전용",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-016",
+      "signText": "자전거 통행 금지",
+      "category": "safety",
+      "subtopic": "출입·공공 규칙",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-017",
+      "signText": "미끄럼 주의",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-018",
+      "signText": "머리 조심",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-019",
+      "signText": "손 끼임 주의",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-020",
+      "signText": "추락 주의",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-021",
+      "signText": "낙하물 주의",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-022",
+      "signText": "고압전기",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-023",
+      "signText": "감전 주의",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-024",
+      "signText": "화상 주의",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-025",
+      "signText": "공사 중",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-026",
+      "signText": "위험",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-027",
+      "signText": "안전모 착용",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-028",
+      "signText": "안전선 밖으로",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-029",
+      "signText": "접근 금지",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-030",
+      "signText": "문에 기대지 마세요",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-031",
+      "signText": "뛰지 마세요",
+      "category": "safety",
+      "subtopic": "시설 주의",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-032",
+      "signText": "비상구",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-033",
+      "signText": "비상계단",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-034",
+      "signText": "소화기",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-035",
+      "signText": "소화전",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-036",
+      "signText": "화재경보기",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-037",
+      "signText": "비상벨",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-038",
+      "signText": "비상전화",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-039",
+      "signText": "대피로",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-040",
+      "signText": "피난 안내도",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-041",
+      "signText": "방화문",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-042",
+      "signText": "자동심장충격기",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-043",
+      "signText": "구급함",
+      "category": "safety",
+      "subtopic": "화재·비상",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-044",
+      "signText": "횡단보도",
+      "category": "safety",
+      "subtopic": "생활·도로 안전",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-045",
+      "signText": "어린이 보호구역",
+      "category": "safety",
+      "subtopic": "생활·도로 안전",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-046",
+      "signText": "서행",
+      "category": "safety",
+      "subtopic": "생활·도로 안전",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-047",
+      "signText": "결빙 주의",
+      "category": "safety",
+      "subtopic": "생활·도로 안전",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-048",
+      "signText": "홍수 위험",
+      "category": "safety",
+      "subtopic": "생활·도로 안전",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-049",
+      "signText": "이륜차 통행 금지",
+      "category": "safety",
+      "subtopic": "생활·도로 안전",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    },
+    {
+      "id": "plan-safety-050",
+      "signText": "출입문을 닫아주세요",
+      "category": "safety",
+      "subtopic": "생활·도로 안전",
+      "status": "candidate",
+      "publishedId": null,
+      "proposedImageSource": "real_photo_preferred",
+      "aiGenerationRequired": false,
+      "registrationBlockers": [
+        "사진 확보 및 글자 판독",
+        "저작자·라이선스·변경 이력 확인",
+        "en/ja/zh-Hans 설명 검수",
+        "장소 맥락 검증"
+      ],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+    }
+  ]
+}

@@ -2,6 +2,10 @@ import { mkdir, copyFile, cp, readdir, readFile, stat } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { createHash } from 'node:crypto';
+import {loadCatalog,validateCards,validateCandidates} from './validate-content.mjs';
+const reviewedCards=await loadCatalog();
+await validateCards(reviewedCards);
+await validateCandidates(reviewedCards);
 
 // Explicit allowlist: API keys, .env, development scripts and node_modules
 // must never be included in the native application bundle.
