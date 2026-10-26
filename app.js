@@ -180,8 +180,8 @@
       el.classList.toggle("speaking",active);
       el.setAttribute("aria-busy",String(loading));
       el.setAttribute("aria-pressed",String(active));
-      el.setAttribute("aria-label",`${available?(active?"Stop":"Listen to"):"Audio unavailable for"} ${byId[id]?.ko||"Korean pronunciation"} · ${voice.name}${available?"":" · audio not downloaded"}`);
-      el.title=available?voice.label:`${voice.label} audio has not been downloaded yet`;
+      el.setAttribute("aria-label",text(`${available?(active?"Stop":"Listen to"):"Audio unavailable for"} ${byId[id]?.ko||"Korean pronunciation"} · ${voice.name}${available?"":" · audio not downloaded"}`));
+      el.title=available?voice.label:text(`${voice.label} audio has not been downloaded for this sign yet.`);
     });
   }
   function stopAudio(){

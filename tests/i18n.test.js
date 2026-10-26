@@ -40,7 +40,7 @@ test('all 26 cards have translations for each existing teaching field, retaining
  for(const raw of h.ctx.window.SignKoreanStreet){
   const base={...starters.find(c=>c.id===raw.id),...raw};
   const tr=h.ctx.window.SignKoreanTranslations[raw.id];assert.ok(tr,raw.id);
-  for(const lang of ['ja','zh-Hans']){
+  for(const lang of ['ja','zh-Hans','ko']){
    for(const [legacy,key] of Object.entries(fields)){
     if(base[legacy]||base.translations?.en?.[key])assert.ok(tr[lang]?.[key]?.trim(),raw.id+':'+lang+':'+key);
    }
@@ -58,6 +58,8 @@ test('language changes during Meaning preserve session, ratings, Undo, bookmarks
  const h=harness({seed:{onboardDone:true,saved:['takeout'],events:[],due:{}}});
  h.click('category','food');h.click('study-card','takeout');h.click('reveal');
  const before=h.data().session;
+ h.click('set-language','ko');assert.match(h.app.innerHTML,/음식을 매장에서 먹지 않고 가져가는 것/);
+ assert.deepEqual(h.data().session,before);assert.equal(h.data().events.length,0);
  h.click('set-language','ja');assert.match(h.app.innerHTML,/持ち帰り/);assert.match(h.app.innerHTML,/どんな意味/);
  assert.deepEqual(h.data().session,before);assert.equal(h.data().events.length,0);
  h.click('set-language','zh-Hans');assert.match(h.app.innerHTML,/外带/);
@@ -69,7 +71,7 @@ test('language changes during Meaning preserve session, ratings, Undo, bookmarks
  h.click('set-language','zh-Hans');assert.match(h.app.innerHTML,/首尔站/);assert.match(h.app.innerHTML,/韩国生活文化小贴士/);
 });
 test('every card renders its selected-language meaning and optional teaching sections without revealing answers first',()=>{
- for(const language of ['ja','zh-Hans']){
+ for(const language of ['ja','zh-Hans','ko']){
   const h=harness({seed:{onboardDone:true,language}});
   for(const card of h.ctx.window.SignKoreanStreet){
    h.click('category',card.category||({takeout:'food',open:'food',self:'food',exit:'transport',transfer:'transport',pharmacy:'places',entrance:'stays',unmanned:'shopping','no-smoking':'safety','no-entry':'safety','sold-out':'shopping'})[card.id]);
@@ -85,4 +87,21 @@ test('every card renders its selected-language meaning and optional teaching sec
    h.click('answer-close');h.click('leave-session');
   }
  }
+});
+
+test('Korean is opt-in, persists across reload and preserves ratings, reviews and bookmarks in all four languages',()=>{
+ const seed={onboardDone:true,saved:['takeout'],events:[{id:'open',rating:'known',at:'2026-10-26T00:00:00Z'}],due:{open:'2099-01-01'},streaks:{open:2}};
+ const h=harness({seed});
+ assert.match(h.app.innerHTML,/Start exploring/);
+ h.click('preferences');h.click('set-language','ko');
+ assert.match(h.app.innerHTML,/학습 설정/);assert.equal(h.data().onboardDone,true);
+ const re=harness({seed:h.data()});assert.match(re.app.innerHTML,/탐험 시작/);
+ for(const lang of ['en','ja','zh-Hans','ko']){
+  re.click('set-language',lang);
+  for(const key of ['saved','events','due','streaks'])assert.deepEqual(re.data()[key],seed[key]);
+ }
+ const fresh=harness();fresh.click('set-language','ko');assert.match(fresh.app.innerHTML,/주변의 간판을 읽어 보세요/);
+ const dictionary=h.ctx.window.SignKoreanUI;
+ for(const [key,value]of Object.entries(dictionary))assert.ok(value.ko?.trim(),'Korean UI: '+key);
+ assert.equal(h.ctx.window.SignKoreanText('20 / 26 signs','ko'),'26개 중 20개 음성');
 });

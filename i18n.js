@@ -1232,12 +1232,37 @@ window.SignKoreanUI = {
     "zh-Hans": "报告已记录在此原型中。"
   }
 };
-window.SignKoreanLanguages = {en:"English",ja:"日本語","zh-Hans":"简体中文"};
+window.SignKoreanLanguages = {en:"English",ja:"日本語","zh-Hans":"简体中文",ko:"한국어"};
 window.SignKoreanText = (message, locale="en") => {
   if(locale==="en")return message;
   const translated=(window.SignKoreanUI[message]||window.SignKoreanUI[message.replace(/&amp;/g,"&")])?.[locale];
   if(translated)return translated;
   const j=locale==="ja";
+  if(locale==="ko"){
+    const patterns=[
+      [/^Download states are simulated\. All (\d+) sign photos and (\d+) Typecast clips are bundled\. Some new signs do not have audio yet\.$/,m=>`다운로드 상태는 데모예요. 간판 사진 ${m[1]}개와 Typecast 음성 ${m[2]}개가 앱에 포함되어 있어요. 일부 새 간판은 아직 음성이 없어요.`],
+      [/^Listen to (.+) · (.+)$/,m=>`${m[1]} 발음 듣기 · ${m[2]}`],
+      [/^Stop (.+) · (.+)$/,m=>`${m[1]} 발음 정지 · ${m[2]}`],
+      [/^Audio unavailable for (.+) · (.+) · audio not downloaded$/,m=>`${m[1]} 음성 미제공 · ${m[2]}`],
+      [/^(\d+) \/ (\d+) signs$/,m=>`${m[2]}개 중 ${m[1]}개 음성`],
+      [/^(\d+) of (\d+)$/,m=>`${m[2]}개 중 ${m[1]}개`],
+      [/^(\d+) total signs$/,m=>`전체 간판 ${m[1]}개`],
+      [/^Study (\d+) ready signs$/,m=>`간판 ${m[1]}개 학습하기`],
+      [/^(\d+) signs · about 3 min$/,m=>`간판 ${m[1]}개 · 약 3분`],
+      [/^(\d+)\/(\d+) signs learned$/,m=>`${m[2]}개 중 ${m[1]}개 학습`],
+      [/^(\d+) saved discoveries$/,m=>`저장한 간판 ${m[1]}개`],
+      [/^You read (\d+) signs? today\.$/,m=>`오늘 간판 ${m[1]}개를 읽었어요.`],
+      [/^(\d+) signs? to review tomorrow$/,m=>`내일 복습할 간판 ${m[1]}개`],
+      [/^Quick retry (\d+) of (\d+)$/,m=>`다시 연습 ${m[1]} / ${m[2]}`],
+      [/^(\d+) card views including quick retries$/,m=>`다시 연습을 포함해 ${m[1]}회 확인`],
+      [/^(.+) audio has not been downloaded for this sign yet\.$/,()=>"이 간판의 전용 음성이 아직 없습니다."],
+      [/^Couldn't (play|load) .+audio.*$/,()=>"음성을 재생할 수 없습니다. 저장된 파일을 확인하고 다시 시도해 주세요."],
+      [/^Voice selected: (.+)$/,m=>`선택한 음성: ${m[1]}`]
+    ];
+    for(const [p,f] of patterns){const m=message.match(p);if(m)return f(m);}
+    if(message.includes(" · "))return message.split(" · ").map(p=>window.SignKoreanText(p,locale)).join(" · ");
+    return message;
+  }
   const patterns=[
     [/^(\d+) \/ (\d+) signs$/,m=>j?`${m[1]} / ${m[2]}件の音声`:`${m[1]} / ${m[2]}个招牌音频`],
     [/^(\d+) of (\d+)$/,m=>j?`${m[1]} / ${m[2]}`:`${m[1]} / ${m[2]}`],
@@ -1506,3 +1531,357 @@ Object.assign(window.SignKoreanUI, {
  "Sign-in is a demo. Your learning stays on this device.":{ja:"ログインはデモです。学習記録はこの端末に保存されます。","zh-Hans":"登录仅为演示，学习记录保存在本设备。"}
 });
 window.SignKoreanTranslations['real-restroom'] = Object.fromEntries(['ja','zh-Hans'].map(locale=>[locale,window.SignKoreanStreet.find(card=>card.id==='real-restroom').translations[locale]]));
+
+// Korean resources extend the existing dictionary; no network translation or new storage.
+{
+const ui = `Language|언어
+Learn|학습
+Saved|저장
+Profile|프로필
+Learning preferences|학습 설정
+Continue|계속
+Skip|건너뛰기
+Start learning|학습 시작
+Ready to read|간판으로 만나는
+the city?|한국의 거리
+Ready to read<br>the city?|간판으로 만나는 한국의 거리
+A little Korean, everywhere|거리 곳곳에서 만나는 한국어
+Read the signs around you.|주변의 간판을 읽어 보세요.
+Learn the Korean you will actually spot in cafés, stations, shops, and everyday streets.|카페, 역, 상점과 거리에서 실제로 만나는 한국어를 배워 보세요.
+Your starting point|나의 시작점
+How much Korean can you read?|한국어를 얼마나 읽을 수 있나요?
+No pressure. We'll find a comfortable place to begin.|부담 없이, 나에게 맞는 수준에서 시작해요.
+I can sound out Hangul|한글을 소리 내어 읽을 수 있어요
+I know common words|자주 쓰는 단어를 알아요
+I can read short phrases|짧은 문장을 읽을 수 있어요
+Make it yours|나에게 맞는 학습
+What do you want to spot first?|어떤 간판부터 만나 볼까요?
+Pick one or more. You can change this later.|하나 이상 선택하세요. 나중에 변경할 수 있어요.
+One quick practice|짧게 연습해 볼까요?
+Take a look, then choose.|간판을 보고 선택해 보세요.
+Read the sign. Swipe left for help, or right if you know it. You can also use the buttons.|뜻이 궁금하면 왼쪽으로, 알고 있다면 오른쪽으로 넘기세요. 버튼으로도 조작할 수 있어요.
+What do you think this sign means?|이 간판은 무슨 뜻일까요?
+← I don’t know|← 뜻 보기
+I know this →|알고 있어요 →
+← Learn again|← 다시 학습
+Nice! In a real session, this choice shapes your review.|좋아요! 실제 학습에서는 이 선택에 따라 복습 일정이 정해져요.
+출구 means Exit. Swipe or choose below.|출구는 밖으로 나가는 곳이에요. 넘기거나 아래 버튼을 선택하세요.
+Explore by situation|상황별 간판 탐색
+By situation|상황별
+By sign type|종류별
+Food & cafés|음식점과 카페
+Food|음식
+Transport|교통
+Shopping & payment|쇼핑과 결제
+Shopping|쇼핑
+Stays & buildings|숙박과 건물
+Stays|숙박
+Everyday places|일상 속 장소
+Places|장소
+Safety & notices|안전과 안내
+Safety|안전
+Menus, takeout, ordering|메뉴, 포장, 주문
+Exits, transfers, platforms|출구, 환승, 승강장
+Stores, prices, payment|매장, 가격, 결제
+Entrances and shared spaces|입구와 공용 공간
+Pharmacies and services|약국과 생활 서비스
+Rules and warnings|규칙과 주의 사항
+Everyday signs|일상 안내 간판
+Shops &amp; brands|상점과 브랜드
+Shops & brands|상점과 브랜드
+Places &amp; culture|장소와 한국 문화
+Places & culture|장소와 한국 문화
+Everyday words and notices.|일상에서 만나는 표현과 안내
+Brand names and the types of shops behind them.|브랜드 이름과 매장의 업종
+Places, services and life in Korea.|한국의 장소, 서비스와 생활
+Meaning|뜻 보기
+I know this|알고 있어요
+Listen|발음 듣기
+Audio unavailable|음성 미제공
+Loading…|불러오는 중…
+Stop|정지
+Undo|되돌리기
+Next sign|다음 간판
+THE SIGN SAYS|간판에 적힌 표현
+SHOW MEANING|뜻 보기
+I KNOW THIS|알고 있어요
+Context &amp; example|설명과 예문
+Context & example|설명과 예문
+What does it mean?|무슨 뜻인가요?
+What kind of place is this?|어떤 장소인가요?
+Korean culture tip|한국 생활문화 팁
+In real life|실제 이용 상황
+Korean brand name:|한국어 브랜드명:
+More options|더 보기
+Pronunciation voice|발음 음성
+Report a problem|문제 신고
+Sign details|간판 상세 정보
+Where you'll see it|어디서 볼 수 있나요?
+Word by word|표현 풀이
+Good to know|알아 두면 좋아요
+Try saying it|이렇게 말해 보세요
+Photo source &amp; license|사진 출처와 이용 허락
+Original photo|원본 사진
+Real photograph|실제 촬영 사진
+Real photo|실제 사진
+AI scene|AI 생성 이미지
+AI-generated scene · not a verified business photo.|AI 생성 이미지 · 실제 업소를 확인한 사진이 아닙니다.
+Signs to revisit|복습할 간판
+New discoveries|새로 배울 간판
+Signs discovered|학습한 간판
+Days exploring|학습한 날
+Resume session|이어서 학습
+Start exploring|탐험 시작
+Explore categories|카테고리 탐색
+See all|전체 보기
+Little steps, real progress|조금씩 쌓이는 배움
+Find a little meaning in every street.|거리 곳곳에서 작은 의미를 발견해 보세요.
+A LITTLE KOREAN. A NEW DISCOVERY.|한국어 한마디, 새로운 발견
+AI-generated · Korea-inspired|한국 거리에서 영감을 받은 AI 이미지
+YOUR JOURNEY CONTINUES|계속되는 나의 여행
+YOUR NEXT LITTLE ADVENTURE|다음 작은 모험
+A few more signs,|간판을 조금 더 읽으며
+a little more Korea.|한국과 가까워져요.
+One street.|하나의 거리,
+A new perspective.|새로운 시선.
+Pick up right where you left off.|멈췄던 곳에서 이어서 시작하세요.
+Little signs for every part of your day.|하루의 다양한 순간에 만나는 간판
+Ready to study|학습 가능
+Not due · practice anytime|복습일 전 · 언제든 연습 가능
+Ready today includes new signs and reviews due. Other signs stay in your collection and can be practiced anytime.|오늘 학습에는 새 간판과 복습할 간판이 포함돼요. 다른 간판도 목록에서 언제든 연습할 수 있어요.
+total signs|전체 간판
+ready today|오늘 학습 가능
+No signs here yet|아직 간판이 없어요
+No verified content yet|아직 검증된 콘텐츠가 없어요
+Verified photos and learning content will appear here when ready.|사진과 학습 내용 검증이 끝나면 이곳에 표시돼요.
+All caught up here|이곳의 학습을 모두 마쳤어요
+No content to study|학습할 콘텐츠가 없어요
+Session complete|학습 완료
+Nice work!|잘했어요!
+Signs seen|확인한 간판
+Learn again|다시 학습
+You're all caught up for today|오늘 학습을 모두 마쳤어요
+Signs you saw|오늘 만난 간판
+Back to Learn|학습 홈으로
+Review saved signs|저장한 간판 복습
+Undo last rating|마지막 평가 되돌리기
+Saved signs|저장한 간판
+Bookmarked|북마크
+Needs practice|연습이 필요해요
+All categories|전체 카테고리
+No saved signs yet|아직 저장한 간판이 없어요
+Nothing needs extra practice right now|지금은 추가로 연습할 간판이 없어요
+Tap the bookmark on any sign to keep it here.|간판의 북마크 버튼을 누르면 이곳에 저장돼요.
+Keep learning to build your review list.|학습을 이어 가면 복습할 간판이 쌓여요.
+YOUR LITTLE PIECES OF KOREA|나만의 작은 한국 모음
+A sign you loved. A word to keep.|마음에 든 간판과 기억하고 싶은 표현
+Settings|설정
+Korean reading level|한국어 읽기 수준
+Interests|관심 분야
+Choose at least one. Changes shape your next session.|하나 이상 선택하세요. 다음 학습부터 반영돼요.
+Reading aids|읽기 도움
+Show romanization|로마자 표기 표시
+Show Korean pronunciation in Latin letters|한국어 발음을 로마자로 표시해요
+Haptic feedback|진동 피드백
+A gentle tap when you rate a sign|간판을 평가할 때 가볍게 진동해요
+Your journey, your way.|나에게 맞는 한국 여행
+A few small choices to make Korea feel closer.|작은 설정으로 한국과 더 가까워져요.
+YOUR KOREA JOURNAL|나의 한국 탐험 기록
+LEARNING AS A GUEST|게스트로 학습 중
+Your little Korea journal.|나만의 작은 한국 기록
+Practice stays on this device. Sign-in is a demo.|학습 기록은 이 기기에 저장돼요. 로그인은 데모입니다.
+Signs learned|학습한 간판
+Days practiced|학습 일수
+Reviews due|복습할 간판
+Notifications|알림
+Offline downloads|오프라인 다운로드
+Privacy &amp; data|개인정보와 데이터
+Privacy & data|개인정보와 데이터
+Help|도움말
+Sign in|로그인
+This prototype keeps your practice in this browser. Account sign-in and cloud sync are simulated.|학습 기록은 이 브라우저에 저장돼요. 로그인과 클라우드 동기화는 시연용입니다.
+Pause your session?|학습을 잠시 멈출까요?
+Your completed choices are saved. Come back whenever you like.|완료한 선택은 저장돼요. 언제든 다시 이어서 학습하세요.
+Keep learning|계속 학습
+Save and leave|저장하고 나가기
+Cancel|취소
+Done|완료
+Close|닫기
+Back|뒤로
+Start a new session?|새 학습을 시작할까요?
+Completed choices stay saved. Unfinished cards in your current session will be replaced.|완료한 학습 기록은 유지돼요. 아직 보지 않은 현재 학습 카드는 교체됩니다.
+Keep current|현재 학습 유지
+Start new|새로 시작
+Choose the voice used for downloaded pronunciation.|저장된 발음 파일의 음성을 선택하세요.
+Choose your voice|음성 선택
+Not downloaded yet|아직 다운로드되지 않았어요
+Listen to the same signs in your favorite voice.|원하는 목소리로 간판 발음을 들어 보세요.
+Saved audio files · no live generation|저장된 음성 파일 · 실시간 생성 아님
+Offline. Your progress is saved on this device.|오프라인 상태예요. 학습 기록은 이 기기에 저장돼요.
+This voice hasn't been downloaded yet.|이 음성은 아직 다운로드되지 않았어요.
+Audio playback isn't available in this browser.|이 브라우저에서는 음성을 재생할 수 없어요.
+Playback was blocked. Tap Listen to try again.|재생이 차단됐어요. 발음 듣기를 눌러 다시 시도하세요.
+Clear learning data?|학습 데이터를 삭제할까요?
+Your practice history, saved signs, and preferences will be removed from this browser. This cannot be undone.|이 브라우저의 학습 기록, 저장한 간판과 설정이 삭제돼요. 되돌릴 수 없습니다.
+Clear data|데이터 삭제
+Type DELETE to confirm|확인하려면 DELETE 입력
+Thanks for helping us improve.|개선에 도움을 주셔서 감사합니다.
+Your report has been recorded in this prototype.|신고 내용은 이 시제품에만 기록됐어요.
+Real photographs and AI-generated scenes. Photo sources are available in each sign’s details.|실제 사진과 AI 생성 이미지가 포함돼요. 각 간판의 상세 정보에서 출처를 확인할 수 있어요.
+Offline pack|오프라인 묶음
+Available offline|오프라인 이용 가능
+Included learning photos|포함된 학습 사진
+Download state is a prototype setting.|다운로드 상태는 시제품의 데모 설정입니다.
+Download|다운로드
+Remove|삭제
+Remove offline pack?|오프라인 묶음을 삭제할까요?
+Your learning progress will stay saved.|학습 진행 기록은 유지돼요.
+Remove pack|묶음 삭제
+Undo last choice|마지막 선택 되돌리기
+Save sign|간판 저장
+Unsave sign|간판 저장 해제
+Remove saved sign|저장한 간판 삭제
+Pause session|학습 일시 정지
+Close meaning and return to this quiz|뜻을 닫고 현재 카드로 돌아가기
+I don't know — show meaning|모르겠어요 — 뜻 보기
+Open enlarged sign photo|간판 사진 크게 보기
+Enlarge sign photo|간판 사진 확대
+Close image|사진 닫기
+Signs completed|학습 완료한 간판
+Korean sign quiz. Swipe left if you don't know it to see the meaning, or right if you know it.|한국어 간판 퀴즈예요. 모르면 왼쪽으로 넘겨 뜻을 확인하고, 알면 오른쪽으로 넘기세요.
+Close options|옵션 닫기
+Photo date:|촬영일:
+Saved on this device · demo sync|이 기기에 저장 · 동기화는 데모
+YOUR ACCOUNT|내 계정
+At least one category is needed.|카테고리를 하나 이상 선택하세요.
+Saved for later.|간판을 저장했어요.
+Removed from saved signs.|간판 저장을 해제했어요.
+Nothing to undo yet.|되돌릴 선택이 아직 없어요.
+No signs are due right now.|지금 복습할 간판이 없어요.
+No signs available for this session.|이번 학습에 사용할 간판이 없어요.
+Connect to download this category.|이 카테고리를 다운로드하려면 연결이 필요해요.
+Available offline in this prototype.|이 시제품에서 오프라인으로 이용할 수 있어요.
+Offline pack removed.|오프라인 묶음을 삭제했어요.
+Type DELETE to confirm.|확인하려면 DELETE를 입력하세요.
+Prototype data cleared.|시제품 데이터를 삭제했어요.
+Privacy policy preview|개인정보 처리방침 미리보기
+Terms preview|이용약관 미리보기
+Prototype document|시제품 문서
+Final legal text will be prepared before product launch. This preview does not collect analytics or contact a server.|정식 약관은 출시 전에 준비할 예정이에요. 이 미리보기는 분석 정보를 수집하거나 서버에 연결하지 않아요.
+Clear this device's learning data|이 기기의 학습 데이터 삭제
+Clear prototype data|시제품 데이터 삭제
+Your choices|나의 선택
+About your data|데이터 안내
+Practice, bookmarks, and preferences in this prototype are stored only in this browser's local storage.|이 시제품의 학습 기록, 북마크와 설정은 현재 브라우저의 로컬 저장소에만 보관돼요.
+Usage analytics|사용 통계
+Optional interaction data|선택적인 사용 정보
+This removes your practice history, bookmarks, and preferences from this browser.|이 브라우저의 학습 기록, 북마크와 설정을 삭제해요.
+How swiping works|스와이프 사용법
+Offline learning|오프라인 학습
+Need help?|도움이 필요하신가요?
+A gentle reminder|가벼운 학습 알림
+Remind me to review|복습 알림
+Local reminder time|이 기기의 알림 시간
+Get a reminder when signs are due. Never more than once a day.|복습일에 하루 한 번 이하로 알려주는 알림 설정이에요.
+Notification permission and scheduled alerts are represented here for design review. This HTML prototype does not send device notifications.|알림 권한과 예약은 디자인 확인용 데모예요. 이 HTML 시제품은 실제 기기 알림을 보내지 않아요.
+Finish a session to see your summary.|학습을 완료하면 결과를 볼 수 있어요.
+No signs are ready here yet.|아직 학습할 간판이 없어요.
+Last choice undone.|마지막 선택을 되돌렸어요.
+Choose at least one interest.|관심 분야를 하나 이상 선택하세요.
+Choose a problem type first.|먼저 문제 유형을 선택하세요.
+Read the Korean sign and recall its meaning. Swipe left for|한국어 간판을 읽고 뜻을 떠올려 보세요. 왼쪽으로 넘겨
+I don’t know|뜻 보기
+to open the meaning, pronunciation and example. Tap|를 선택하면 뜻, 발음과 예문을 확인할 수 있어요.
+when you are ready; it will be scheduled for review. Swipe right for|을 누르면 다음 카드로 이동하고 복습이 예약돼요. 알고 있다면 오른쪽으로 넘겨
+to continue immediately. The buttons do the same thing. Undo restores your last choice.|를 선택하세요. 버튼도 같은 역할을 하며, 되돌리기로 마지막 선택을 취소할 수 있어요.
+The starter signs and photos are included in this prototype. The offline toggle on desktop lets you preview the app's offline message and download states.|기본 간판과 사진은 시제품에 포함돼요. 데스크톱의 오프라인 전환은 안내와 다운로드 상태 확인용입니다.
+This is a product design prototype. Report a problem from any sign card to test the in-app reporting flow.|제품 디자인 시제품입니다. 간판에서 문제 신고 흐름을 시험할 수 있으며, 서버로 전송되지는 않아요.
+downloaded audio|저장된 음성
+Your progress is saved on this device. Sign-in and cloud sync are demos.|학습 기록은 이 기기에 저장돼요. 로그인과 클라우드 동기화는 데모입니다.
+Your progress stays here.|학습 기록은 이 기기에 남아요.
+Sign-in is a demo. Your learning stays on this device.|로그인은 데모입니다. 학습 기록은 이 기기에 저장돼요.
+Main navigation|주요 메뉴
+Explore signs by|간판 탐색 기준
+→ takeout|→ 음식을 가져가기
+Learning controls|학습 조작
+Listen to pronunciation|한국어 발음 듣기
+Close voice selection|음성 선택 닫기
+Keep useful signs close when you're on the move.|이동 중에도 유용한 간판을 가까이 두세요.
+Starter pack|기본 묶음
+Included · 10 signs|포함됨 · 간판 10개
+Included|포함됨
+Not downloaded|다운로드되지 않음
+about 2 MB|약 2 MB
+Optional account|선택적인 데모 계정
+Continue with Apple|Apple로 계속 (데모)
+Continue with Google|Google로 계속 (데모)
+Continue with email|이메일로 계속 (데모)
+Prototype preview: these buttons simulate the sign-in flow. No account is created.|시제품 미리보기: 로그인 흐름을 시연하는 버튼이며 실제 계정은 생성되지 않아요.
+Email sign-in · prototype|이메일 로그인 · 시제품
+Use your email.|이메일을 입력하세요.
+We'll show the email-link step so you can review the flow.|실제 메일 발송 없이 이메일 링크 단계를 시연해요.
+Email address|이메일 주소
+Email link · prototype|이메일 링크 · 시제품
+Check your email.|이메일 링크 단계 (데모)
+A sign-in link would be sent to|정식 서비스에서는 다음 주소로 링크를 보내는 단계예요:
+. For this preview, continue with the demo link below.|. 이 미리보기에서는 아래 데모 링크로 계속하세요.
+Use another email|다른 이메일 사용
+Send sign-in link|로그인 링크 시연
+Use demo link|데모 링크 사용
+Your progress is saved.|학습 기록이 저장되어 있어요.
+Your local practice has been connected to a demo profile. Cloud sync is not active in this HTML preview.|기기의 학습 기록을 데모 프로필에 연결했어요. 실제 클라우드 동기화는 작동하지 않아요.
+Maybe later|나중에
+Enter a valid email address.|올바른 이메일 주소를 입력하세요.
+Help us improve|개선에 도움을 주세요
+What's wrong with this sign?|이 간판에 어떤 문제가 있나요?
+Meaning or explanation|뜻 또는 설명
+Pronunciation|발음
+Image|이미지
+Other|기타
+Add details (optional)|자세한 내용 (선택)
+/500 characters|/500자
+Send report|신고 내용 기록
+Explore this sign or tell us about a problem.|간판의 정보를 보거나 문제를 알려 주세요.
+View full details|상세 정보 보기
+Report saved. We'll send it when you're online.|신고가 기기에 기록됐어요. 이 시제품에서는 서버로 전송되지 않아요.`;
+for(const row of ui.split('\n')){const [key,ko]=row.split('|');window.SignKoreanUI[key]={...window.SignKoreanUI[key],ko};}
+}
+{
+// id | meaning | context | gloss | note | example | optional place type/description/culture
+const rows=`takeout|음식을 매장에서 먹지 않고 가져가는 것|음식점이나 카페에서 주문한 음식을 가져갈 수 있다는 안내예요.|음식을 싸서 가져간다는 뜻으로 쓰여요.|포장 가능이라고 적혀 있으면 가져가는 주문을 할 수 있어요.|포장해 주세요.
+open|매장이 현재 운영 중이라는 안내|음식점이나 상점이 손님을 받고 있다는 뜻이에요.|영업은 가게 운영, 중은 진행 중인 상태를 뜻해요.|나중에 방문한다면 별도로 영업시간을 확인하세요.|지금 영업 중이에요.
+self|손님이 일부 서비스를 직접 이용하는 방식|음식점에서 물이나 수저를 직접 가져가야 할 때 볼 수 있어요.|영어 self에서 온 표현으로 직접 한다는 뜻이에요.|주변의 셀프 코너 안내를 확인하세요.|물은 셀프입니다.
+exit|역이나 건물에서 밖으로 나가는 곳|지하철역이나 건물에서 나갈 때 따라가는 안내예요.|출은 나감, 구는 드나드는 곳을 뜻해요.|지하철 출구에는 번호가 함께 적히는 경우가 많아요.|2번 출구로 가세요.
+transfer|다른 노선이나 교통수단으로 갈아타는 것|지하철이나 버스를 갈아탈 때 따라가는 안내예요.|환은 바꿈, 승은 탈것을 타는 일을 뜻해요.|노선 색상과 목적지를 함께 확인하세요.|여기에서 환승하세요.
+pharmacy|약을 구입하고 약사에게 상담하는 곳|약이 필요할 때 찾는 장소예요.|약을 취급하는 장소를 나타내는 표현이에요.|일부 약은 처방전이 필요하므로 약사에게 문의하세요.|가까운 약국이 어디예요?|약국|약을 구입하거나 약사에게 복용 방법을 물어볼 수 있는 곳이에요.
+entrance|건물이나 공간으로 들어가는 곳|안으로 들어갈 수 있는 통로를 표시해요.|입은 들어감, 구는 드나드는 곳을 뜻해요.|입구와 출구가 구분되어 있으면 안내 방향을 따르세요.|입구는 저쪽이에요.
+unmanned|상주 직원 없이 이용하는 운영 방식|기계로 주문하거나 결제하는 상점에서 볼 수 있어요.|무인은 사람이 상주하지 않는다는 뜻이에요.|이용 방법과 결제 안내를 먼저 읽으세요.|여기는 무인 매장이에요.
+no-smoking|이곳에서 담배를 피우면 안 된다는 안내|건물이나 공공장소의 흡연 제한 표시예요.|금은 금지, 연은 담배를 피우는 일을 뜻해요.|흡연할 곳이 필요하면 지정된 흡연 구역을 확인하세요.|여기는 금연 구역이에요.
+no-entry|해당 구역에 들어가면 안 된다는 안내|직원 전용 구역이나 위험한 곳에서 볼 수 있어요.|출입은 드나듦, 금지는 허용하지 않음을 뜻해요.|표시된 제한 구역에는 들어가지 마세요.|여기는 출입 금지입니다.
+sold-out|준비된 상품이나 표가 모두 팔린 상태|티켓이나 상품을 더 이상 구매할 수 없다는 안내예요.|팔 물건이 모두 소진되었다는 뜻이에요.|음식점에서는 재료 소진이라는 표현도 볼 수 있어요.|오늘 표는 매진됐어요.
+bakery|빵과 제과류를 판매하는 가게|빵을 사거나 제과류를 고를 수 있는 장소를 나타내요.|영어 bakery를 한글로 적은 표현이에요.|좌석이나 음료 판매 여부는 매장마다 달라요.|빵을 사고 싶어요.|빵집|빵과 제과류를 판매하는 장소예요.
+hanbok|한복을 빌려 입을 수 있다는 안내|일정 시간 동안 한복을 빌려 입는 가게를 나타내요.|한복은 한국 전통 의상, 대여는 빌려주는 것을 뜻해요.|이용 시간과 반납 조건을 확인하세요.|한복을 빌리고 싶어요.|한복 대여점|한국 전통 의상인 한복을 빌려 입을 수 있는 곳이에요.|한복은 한국의 전통 의상이에요. 대여는 구매가 아니라 빌리는 것을 뜻해요.
+souvenirs|여행이나 방문을 기억하기 위한 물건|여행 중 선물이나 추억으로 남길 물건을 판매하는 안내예요.|기념할 만한 물건이라는 뜻이에요.|가격과 포장 여부를 확인하고 고르세요.|기념품을 찾고 있어요.
+exchange|다른 나라의 돈으로 바꾸는 서비스|여행 중 돈을 바꾸고 싶을 때 찾는 안내예요.|환은 바꿈, 전은 돈을 뜻해요.|환율, 수수료와 필요한 신분증을 확인하세요.|환전하고 싶어요.|환전 서비스|한 통화를 다른 통화로 바꾸는 서비스를 제공해요.
+bindaetteok|녹두를 갈아 부친 한국 음식|시장이나 음식점 간판에서는 빈대떡을 판매한다는 뜻으로 쓰일 수 있어요.|녹두 반죽에 재료를 넣어 부친 음식 이름이에요.|재료와 주문 수량은 가게에서 확인하세요.|빈대떡 하나 주세요.
+noodles|밀가루 반죽을 썰어 만든 면 요리|음식점 간판에서는 칼국수를 판매하는 곳을 나타낼 수 있어요.|칼로 썬 면을 사용하는 음식 이름이에요.|국물과 재료는 가게마다 달라요.|칼국수 하나 주세요.|칼국수를 판매하는 음식점|칼국수를 메뉴로 판매하는 음식점의 간판에 쓰일 수 있어요.
+bibimbap|밥에 여러 재료를 넣고 비벼 먹는 음식|간판에서는 비빔밥을 판매하는 한국 음식점을 나타낼 수 있어요.|비비다와 밥이 합쳐진 음식 이름이에요.|고추장과 재료는 기호나 메뉴에 따라 달라요.|비빔밥 하나 주세요.|비빔밥을 판매하는 음식점|밥과 여러 재료를 함께 비벼 먹는 비빔밥을 판매하는 곳이에요.
+black-pork|흑돼지 고기를 가리키는 표현|음식점 간판에서는 흑돼지 요리를 판매한다는 뜻으로 쓰일 수 있어요.|흑은 검다는 뜻으로, 돼지 종류를 나타내요.|간판만으로 원산지나 조리 방식을 단정할 수는 없어요.|흑돼지 메뉴가 있나요?|흑돼지 요리를 안내하는 음식점|흑돼지 고기를 사용한 요리를 판매할 수 있는 곳이에요. 메뉴는 별도로 확인하세요.
+teahouse|차를 마실 수 있는 가게|차를 주문하고 마시는 장소를 나타내는 간판이에요.|차와 집이 합쳐져 차를 파는 곳을 뜻해요.|차 종류와 이용 방식은 가게마다 달라요.|차 한 잔 주세요.|찻집|차와 음료를 판매하며 손님이 마실 수 있는 곳이에요.
+real-oliveyoung|한국의 뷰티·헬스 매장 브랜드|사진에는 OLIVE YOUNG라고 적혀 있어요. 한국어 브랜드명은 올리브영이에요.|브랜드명이며 일반 명사처럼 직역하지 않아요.|이 사진은 과거 모습으로 현재 영업 정보나 재고를 보장하지 않아요.|스킨케어 제품은 어디에 있나요?|뷰티·헬스 매장|화장품, 스킨케어와 건강·생활 관련 제품을 구매할 수 있는 매장이에요.
+real-daiso|생활용품을 판매하는 매장 브랜드|사진의 daiso는 브랜드 표기예요. 한국어 이름은 다이소예요.|브랜드명과 생활용품점이라는 업종을 구분해 이해하세요.|사진만으로 현재 가격, 재고나 영업 여부를 알 수는 없어요.|여행용품은 어디에 있나요?|생활용품점|집이나 일상에서 사용하는 다양한 생활용품을 판매하는 곳이에요.
+real-coffee-shop|커피와 음료를 판매하는 가게|사진의 커피숍은 커피를 마시거나 주문할 수 있는 가게를 나타내요.|영어 coffee shop을 한글로 적은 표현이에요.|사진에 없는 메뉴나 영업 정보는 현장에서 확인하세요.|커피 한 잔 주세요.|커피숍|커피와 음료를 판매하는 장소예요. 제공 메뉴는 매장마다 달라요.
+real-seoul-station|서울에 있는 주요 철도역의 이름|표와 출발 안내를 확인해 탈 기차를 찾는 장소예요.|서울이라는 지명과 역이라는 시설 이름이 합쳐진 표현이에요.|과거 촬영 사진이므로 현재 열차 시간은 별도로 확인하세요.|서울역은 어디예요?|철도역|기차를 타거나 다른 교통수단으로 이동할 때 이용하는 역이에요.|목적지와 출발 시각, 승강장을 확인하고 이동하세요.
+real-post-office|우편물을 보내는 공공 서비스 시설|편지나 소포를 보내고 우편 서비스를 이용할 때 찾는 곳이에요.|우체국은 우편 업무를 하는 기관을 뜻해요.|보낼 곳에 따른 서비스와 요금을 문의하세요. 사진은 현재 영업시간을 보장하지 않아요.|이 소포를 보내고 싶어요.|우체국|편지와 소포를 보내는 우편 서비스를 이용할 수 있는 곳이에요.
+real-restroom|화장실을 이용할 수 있는 장소 안내|화장실이 필요할 때 글자와 안내 그림을 찾아보세요.|이 표시는 화장실 입구를 나타내요.|원래 간판에는 다른 언어도 함께 적혀 있어요. 과거 사진이므로 현재 시설 이용 여부는 별도 확인이 필요해요.||공용 화장실|용변을 보거나 손을 씻을 수 있는 시설의 입구를 안내해요.`;
+const fields=['meaning','context','gloss','note','example','placeType','placeDescription','cultureTip'];
+for(const row of rows.split('\n')){
+  const [id,...values]=row.split('|');
+  window.SignKoreanTranslations[id].ko=Object.fromEntries(fields.flatMap((key,i)=>values[i]?[[key,values[i]]]:[]));
+}
+for(const id of ['real-oliveyoung','real-daiso']){
+ const tr=window.SignKoreanTranslations[id];
+ const original=window.SignKoreanStreet.find(c=>c.id===id).translations.en.brandName;
+ tr.ko.brandName=`${original} · ${tr.ko.meaning}`;
+}
+}

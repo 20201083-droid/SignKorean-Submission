@@ -202,7 +202,7 @@ test('new real-photo cards without dedicated clips never play a previous or simi
   const h=harness();
   h.click('speak',{id:'takeout'});
   const original=h.audios[0];
-  for(const id of ['real-oliveyoung','real-daiso','real-coffee-shop','real-seoul-station','real-post-office']){
+  for(const id of ['real-oliveyoung','real-daiso','real-coffee-shop','real-seoul-station','real-post-office','real-restroom']){
     h.click('detail',{value:id});
     assert.match(h.listen.attributes['aria-label'],/audio not downloaded|Audio unavailable/);
     h.click('speak',{id});
