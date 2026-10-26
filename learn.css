@@ -233,3 +233,10 @@
 .photo-first.landscape-photo .photo-deck { width:100%; height:auto; aspect-ratio:var(--photo-ratio); container-type:inline-size; }
 .photo-first.landscape-photo .immersive-card, .photo-first.landscape-photo .swipe-underlay { inset:0 0 12px; margin:0; width:100%; height:calc(100% - 12px); }
 .photo-first .real-photo .zoom-btn { display:grid; top:auto; bottom:10px; right:10px; }
+/* Keep both modern env() and Capacitor's compatibility insets. */
+.photo-first { padding-top:var(--app-top-inset); padding-bottom:calc(12px + var(--app-bottom-inset)); grid-template-rows:48px minmax(0,1fr) 52px; }
+.photo-first .photo-controls button { min-height:48px; }
+.photo-first .photo-controls .photo-utility { flex-basis:48px; width:48px; }
+.meaning-footer { padding-bottom:calc(16px + var(--app-bottom-inset)); }
+.meaning-sheet.photo-menu { padding-bottom:calc(24px + var(--app-bottom-inset)); }
+.meaning-sheet:not(.photo-menu) { max-height:calc(94% - var(--app-top-inset)); }

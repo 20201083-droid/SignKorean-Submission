@@ -560,3 +560,10 @@ html, body { background:var(--paper); }
  .city-saved .empty p { margin:4px auto 8px; }
  .city-saved .empty .btn { flex-shrink:0; }
 }
+/* Capacitor injects --safe-area-inset-* on WebViews without native env support.
+   Older WebViews are already inset natively; their injected value is zero.
+   max (not addition) avoids reserving the system bar twice. */
+:root { --app-bottom-inset:max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px)); --app-top-inset:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px)); }
+.bottom-tabs { height:auto; min-height:calc(66px + var(--app-bottom-inset)); padding:5px 12px calc(12px + var(--app-bottom-inset)); }
+.bottom-tabs .tab { min-height:48px; min-width:48px; }
+.fixed-actions { padding-bottom:calc(20px + var(--app-bottom-inset)); }
