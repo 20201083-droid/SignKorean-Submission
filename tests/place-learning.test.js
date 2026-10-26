@@ -55,14 +55,14 @@ test('category list hides meanings, separates total from ready counts and opens 
   const history=['takeout','open'].map(id=>({id,rating:'known',retry:false,at:new Date().toISOString()}));
   const h=harness({seed:{onboardDone:true,events:history,due:{takeout:'2099-01-01',open:'2099-01-01'},saved:['takeout']}});
   h.click('category','food');
-  assert.match(h.app.innerHTML,/<strong>9<\/strong> total signs/);
-  assert.match(h.app.innerHTML,/<strong>7<\/strong> ready today/);
-  assert.match(h.app.innerHTML,/Study 7 ready signs/);
+  assert.match(h.app.innerHTML,/<strong>30<\/strong> total signs/);
+  assert.match(h.app.innerHTML,/<strong>28<\/strong> ready today/);
+  assert.match(h.app.innerHTML,/Study 10 ready signs/);
   assert.doesNotMatch(h.app.innerHTML,/Takeout \/ to go|Open for business|Knife-cut noodle soup|Restaurant serving/);
   assert.doesNotMatch(h.app.innerHTML,/data-action="detail"/);
   h.click('study-card','open');
   assert.equal(h.data().session.items[0].id,'open');
-  assert.ok(h.data().session.targetIds.every(id=>['takeout','open','self','bakery','bindaetteok','noodles','bibimbap','black-pork','real-coffee-shop'].includes(id)));
+  assert.ok(h.data().session.targetIds.every(id=>id.startsWith('lesson-food-')||['takeout','open','self','bakery','bindaetteok','noodles','bibimbap','black-pork','real-coffee-shop'].includes(id)));
   assert.doesNotMatch(h.app.innerHTML,/Open for business/);
   assert.equal(h.data().events.length,2);assert.deepEqual(h.data().saved,['takeout']);
   h.click('reveal');assert.match(h.app.innerHTML,/What does it mean\?/);assert.match(h.app.innerHTML,/In real life/);
@@ -140,7 +140,8 @@ test('real Korean place signs join their own situation and place groups without 
   }
   const h=harness({seed:{onboardDone:true}});
   h.click('category','type:place_culture');
-  assert.match(h.app.innerHTML,/<strong>12<\/strong> total signs/);
+  const places=h.ctx.window.SignKoreanStreet.filter(c=>c.signType==='place_culture').length;
+  assert.ok(h.app.innerHTML.includes(`<strong>${places}</strong> total signs`));
   assert.match(h.app.innerHTML,/Study 10 ready signs/);
 });
 
@@ -195,7 +196,7 @@ test('real-photo attribution and license links are accessible from Meaning, card
 });
 test('300-card in-memory scale fixture keeps ten-card sessions and lazy category thumbnails',()=>{
  const h=harness({seed:{onboardDone:true,saved:['takeout']},mutate(w){const base=w.SignKoreanStreet[0];for(let i=0;i<300;i++)w.SignKoreanStreet.push({...base,id:'scale-'+i,ko:'검수용'+i,category:'food'});}});
- h.click('category','food');assert.match(h.app.innerHTML,/<strong>309<\/strong> total signs/);
+ h.click('category','food');assert.match(h.app.innerHTML,/<strong>330<\/strong> total signs/);
  assert.match(h.app.innerHTML,/loading="lazy"/);assert.doesNotMatch(h.app.innerHTML,/loading="eager"/);
  h.click('start-category');assert.equal(h.data().session.targetIds.length,10);assert.deepEqual(h.data().saved,['takeout']);
 });

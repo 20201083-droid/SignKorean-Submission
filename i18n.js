@@ -1885,3 +1885,11 @@ for(const id of ['real-oliveyoung','real-daiso']){
  tr.ko.brandName=`${original} · ${tr.ko.meaning}`;
 }
 }
+// Locally compiled lessons already carry four-language resources.
+for(const card of window.SignKoreanStreet.filter(c=>c.imageSourceType==='learning_recreation')){
+ window.SignKoreanTranslations[card.id]=card.translations;
+}
+Object.assign(window.SignKoreanUI,{
+ "Learning recreation":{en:"Learning recreation",ko:"학습용 재현 이미지",ja:"学習用の再現画像","zh-Hans":"学习用复原图"},
+ "Learning recreation · not a photograph of a real business.":{ko:"학습용 재현 이미지 · 실제 업체를 촬영한 사진이 아닙니다.",ja:"学習用の再現画像です。実在の店舗の写真ではありません。","zh-Hans":"学习用复原图，并非真实商家的照片。"}
+});

@@ -29,14 +29,14 @@ test('new and existing users select a language without restarting onboarding or 
  const relaunched=harness({seed:old.data()});assert.match(relaunched.app.innerHTML,/开始探索/);
  const legacy=harness({seed:{...seed,language:undefined}});assert.match(legacy.app.innerHTML,/Start exploring/);
 });
-test('all 26 cards have translations for each existing teaching field, retaining English and media metadata',()=>{
+test('all published cards have translations for each existing teaching field, retaining English and media metadata',()=>{
  const h=harness({seed:{onboardDone:true}});
  const src=fs.readFileSync(path.join(root,'app.js'),'utf8');
  // Capture starter metadata without duplicating its contents in the test.
  const start=src.indexOf('  const starterCards = ')+23,end=src.indexOf('\n  ];',start)+4;
  const starters=vm.runInNewContext(src.slice(start,end));
  const fields={en:'meaning',context:'context',gloss:'gloss',note:'note',exampleEn:'example',placeTypeEn:'placeType',placeDescriptionEn:'placeDescription',cultureTipEn:'cultureTip'};
- assert.equal(h.ctx.window.SignKoreanStreet.length,26);
+ assert.ok(h.ctx.window.SignKoreanStreet.length>=26);
  for(const raw of h.ctx.window.SignKoreanStreet){
   const base={...starters.find(c=>c.id===raw.id),...raw};
   const tr=h.ctx.window.SignKoreanTranslations[raw.id];assert.ok(tr,raw.id);

@@ -16,7 +16,7 @@ runInNewContext(await readFile(resolve(root,'street-content.js'),'utf8'),catalog
 const registered = new Set(catalog.window.SignKoreanImageAssets || []);
 for (const card of catalog.window.SignKoreanStreet) {
   if (card.contentStatus === 'draft') continue;
-  if (!registered.has(card.image) || !/^assets\/street\/[a-z0-9-]+\.(png|jpg|jpeg|webp)$/.test(card.image)) {
+  if (!registered.has(card.image) || !/^assets\/street\/[a-z0-9-]+\.(png|jpg|jpeg|webp|svg)$/.test(card.image)) {
     throw new Error(`Unregistered image for ${card.id}`);
   }
   if (!(await stat(resolve(root,card.image))).isFile()) throw new Error(`Missing image for ${card.id}`);

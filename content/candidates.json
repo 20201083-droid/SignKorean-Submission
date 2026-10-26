@@ -115,255 +115,195 @@
       "signText": "김밥",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-010",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-011",
       "signText": "분식",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-011",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-012",
       "signText": "떡볶이",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-012",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-013",
       "signText": "순대국",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-013",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-014",
       "signText": "설렁탕",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-014",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-015",
       "signText": "곰탕",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-015",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-016",
       "signText": "삼계탕",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-016",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-017",
       "signText": "감자탕",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-017",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-018",
       "signText": "해장국",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-018",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-019",
       "signText": "냉면",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-019",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-020",
       "signText": "막국수",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-020",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-021",
       "signText": "콩국수",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-021",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-022",
       "signText": "국밥",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-022",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-023",
       "signText": "보쌈",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-023",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-024",
       "signText": "족발",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-024",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-025",
@@ -710,102 +650,78 @@
       "signText": "주문하는 곳",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-045",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-046",
       "signText": "음식 받는 곳",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-046",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-047",
       "signText": "반납대",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-047",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-048",
       "signText": "대기 등록",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-048",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-049",
       "signText": "예약석",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-049",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-food-050",
       "signText": "외부 음식 반입 금지",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-food-050",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "exit",
@@ -848,102 +764,78 @@
       "signText": "지하철",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-004",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-005",
       "signText": "승강장",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-005",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-006",
       "signText": "개찰구",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-006",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-007",
       "signText": "매표소",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-007",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-008",
       "signText": "자동발매기",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-008",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-009",
       "signText": "고객안내센터",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-009",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-010",
@@ -967,17 +859,13 @@
       "signText": "교통카드 충전",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-011",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-012",
@@ -1001,119 +889,91 @@
       "signText": "열차 타는 곳",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-013",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-014",
       "signText": "하차 전용",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-014",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-015",
       "signText": "급행",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-015",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-016",
       "signText": "일반열차",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-016",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-017",
       "signText": "종착역",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-017",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-018",
       "signText": "운행 종료",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-018",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-019",
       "signText": "열차 지연",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-019",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-020",
@@ -1137,85 +997,65 @@
       "signText": "버스정류장",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-021",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-022",
       "signText": "시외버스터미널",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-022",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-023",
       "signText": "고속버스터미널",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-023",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-024",
       "signText": "공항버스",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-024",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-025",
       "signText": "택시 승강장",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-025",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-026",
@@ -1256,17 +1096,13 @@
       "signText": "임시 정류장",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-028",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-029",
@@ -1307,68 +1143,52 @@
       "signText": "첫차",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-031",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-032",
       "signText": "막차",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-032",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-033",
       "signText": "국내선",
       "category": "transport",
       "subtopic": "공항·여행",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-033",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-034",
       "signText": "국제선",
       "category": "transport",
       "subtopic": "공항·여행",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-034",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-035",
@@ -1426,34 +1246,26 @@
       "signText": "탑승구",
       "category": "transport",
       "subtopic": "공항·여행",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-038",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-039",
       "signText": "수하물 찾는 곳",
       "category": "transport",
       "subtopic": "공항·여행",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-039",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-040",
@@ -1579,17 +1391,13 @@
       "signText": "주차장",
       "category": "transport",
       "subtopic": "교통 편의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-transport-047",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-transport-048",

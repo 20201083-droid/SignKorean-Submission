@@ -13,7 +13,7 @@ export async function loadCatalog(){
  const starters=runInNewContext(src.slice(start,src.indexOf('\n  ];',start)+4));
  return ctx.window.SignKoreanStreet.filter(c=>c.contentStatus!=='draft').map(c=>{
   const base={...starters.find(s=>s.id===c.id),...c};
-  return {...base,translations:{...base.translations,...Object.fromEntries(['ja','zh-Hans'].map(l=>[l,{...base.translations?.[l],...ctx.window.SignKoreanTranslations?.[c.id]?.[l]}]))}};
+  return {...base,translations:{...base.translations,...Object.fromEntries(['ja','zh-Hans','ko'].map(l=>[l,{...base.translations?.[l],...ctx.window.SignKoreanTranslations?.[c.id]?.[l]}]))}};
  });
 }
 export async function validateCards(cards){
@@ -27,24 +27,29 @@ export async function validateCards(cards){
   if(!categories.includes(c.category))fail(c,'invalid category');
   if(!['everyday_sign','place_culture','brand_store'].includes(c.signType))fail(c,'invalid sign type');
   const key=normalize(c.ko||c.signText||'');if(!key||texts.has(key))fail(c,'duplicate learning text');texts.add(key);
-  const file=resolve(root,c.image||'');if(!/^assets\/street\/[a-z0-9-]+\.(png|jpe?g|webp)$/.test(c.image||'')||!file.startsWith(root+sep))fail(c,'unsafe image path');
+  const file=resolve(root,c.image||'');if(!/^assets\/street\/[a-z0-9-]+\.(png|jpe?g|webp|svg)$/.test(c.image||'')||!file.startsWith(root+sep))fail(c,'unsafe image path');
   if(!(await stat(file)).isFile())fail(c,'missing image');
   const hash=createHash('sha256').update(await readFile(file)).digest('hex');
   if(photos.has(hash)&&(!c.review?.distinctTarget||!c.review?.textMatch))fail(c,'same photo reused without distinct-target review');photos.set(hash,c.id);
   if(c.imageSourceType==='real_photo'&&(!c.rightsVerified||!c.imageCredit||!c.imageLicenseUrl||!c.imageSourceUrl?.startsWith('https://')||hash!==c.imageSha256))fail(c,'photo provenance/hash');
   for(const [field,old] of Object.entries(fields)){
    const en=c.translations?.en?.[field]||c[old];if(!en)continue;
-   for(const l of ['ja','zh-Hans'])if(!c.translations?.[l]?.[field]?.trim())fail(c,'missing '+l+' '+field);
+   for(const l of ['ja','zh-Hans','ko'])if(!c.translations?.[l]?.[field]?.trim())fail(c,'missing '+l+' '+field);
   }
   if(!legacy.has(c.id)){
    if(!c.signText||!c.review?.textMatch||!c.review?.legible||!c.review?.placeContext)fail(c,'editorial evidence required');
-   for(const l of ['en','ja','zh-Hans']){
+   for(const l of ['en','ja','zh-Hans','ko']){
     if(!c.translations?.[l]?.meaning||!c.translations?.[l]?.context)fail(c,'new content translations incomplete');
     if(c.signType!=='everyday_sign'&&(!c.translations?.[l]?.placeType||!c.translations?.[l]?.placeDescription))fail(c,'place description missing '+l);
    }
    if(!c.audioPath&&c.audioStatus!=='unavailable')fail(c,'explicit audio state required');
   }else{const b=legacy.get(c.id);if(c.category!==b.category||c.image!==b.image)fail(c,'legacy identity changed');}
   if(c.audioPath){if(!/^assets\/audio\/[a-z0-9/-]+\.mp3$/.test(c.audioPath))fail(c,'unsafe audio path');if(audio.clips[c.id]?.src!==c.audioPath||audio.clips[c.id]?.text!==c.ko)fail(c,'audio must match ID and Korean text');await stat(resolve(root,c.audioPath));}
+  if(c.imageSourceType==='learning_recreation'){
+   if(!c.image.endsWith('.svg')||hash!==c.imageSha256||!c.imageCredit||!c.imageLicenseUrl||!c.imageSourceDocument||c.ttsText!==c.signText)fail(c,'recreation provenance');
+   const svg=await readFile(file,'utf8');
+   if(/<script|<foreignObject|https?:|href=|onload=/i.test(svg.replace('http://www.w3.org/2000/svg',''))||!svg.includes('>'+c.signText+'</text>'))fail(c,'unsafe or mismatched SVG');
+  }
  }
  for(const id of legacy.keys())if(!ids.has(id))throw Error('Missing original ID: '+id);
  for(const[id,clip]of Object.entries(audio.clips)){const c=cards.find(c=>c.id===id);if(!c||clip.text!==c.ko)throw Error('Audio text mismatch '+id);const b=await readFile(resolve(root,clip.src));if(createHash('sha256').update(b).digest('hex')!==clip.sha256)throw Error('Audio hash mismatch '+id);}

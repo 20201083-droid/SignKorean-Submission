@@ -14,7 +14,7 @@ test('20 original generated street scenes and matching downloaded 은경 clips r
   const config = JSON.parse(fs.readFileSync(path.join(root,'typecast-audio.config.json'),'utf8'));
   const manifest = JSON.parse(fs.readFileSync(path.join(root,'assets/audio/manifest.json'),'utf8'));
   assert.equal(cards.length,20);
-  assert.equal(catalog.length,26);
+  assert.ok(catalog.length>=26);
   assert.equal(new Set(cards.map(c=>c.id)).size,20);
   assert.equal(new Set(cards.map(c=>c.image)).size,20);
   assert.equal(Object.keys(manifest.clips).length,20);
@@ -52,8 +52,8 @@ test('six real photographs have matching verified provenance and unchanged local
     'real-restroom':['화장실','화장실','ko','places','place_culture']
   };
   assert.equal(photos.length,6);
-  assert.equal(new Set(catalog.map(card=>card.id)).size,26);
-  assert.equal(new Set(catalog.map(card=>card.image)).size,26);
+  assert.equal(new Set(catalog.map(card=>card.id)).size,catalog.length);
+  assert.equal(new Set(catalog.map(card=>card.image)).size,catalog.length);
   const hashes = new Set();
   for(const card of photos){
     assert.deepEqual([card.signText,card.ko,card.signLanguage,card.category,card.signType],expected[card.id]);
