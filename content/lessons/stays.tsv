@@ -1,0 +1,29 @@
+호텔|Hotel|ホテル|酒店|객실을 예약하고 숙박할 수 있는 시설이에요.|A place where guests can book rooms and stay overnight.|客室を予約して宿泊できる施設です。|可预订客房并过夜住宿的设施。|place
+모텔|Motel|モーテル|汽车旅馆|숙박시설의 한 종류예요. 이용 시간과 요금 조건을 확인하세요.|A type of lodging; check stay duration and pricing terms.|宿泊施設の一種です。利用時間や料金条件を確認しましょう。|住宿设施的一种，请确认入住时长和费用条件。|place
+게스트하우스|Guesthouse|ゲストハウス|民宿旅舍|여행객이 숙박하는 시설이에요. 객실과 공용 시설 구성은 숙소마다 달라요.|Lodging for travelers; rooms and shared facilities vary by property.|旅行者向けの宿です。客室や共用設備は施設ごとに異なります。|面向旅行者的住宿场所，客房与公共设施因店而异。|place
+호스텔|Hostel|ホステル|青年旅舍|여행객을 위한 숙박시설이에요. 공용실인지 개인실인지 확인하세요.|Traveler accommodation; check whether your booking is shared or private.|旅行者向けの宿泊施設です。相部屋か個室かを確認しましょう。|旅行者住宿设施，请确认所订房间为多人间还是单间。|place
+여관|Inn|旅館|旅馆|숙박할 객실을 제공하는 곳이에요. 시설과 예약 조건을 확인하세요.|An inn offering rooms; check facilities and booking conditions.|宿泊する部屋を提供する宿です。設備や予約条件を確認しましょう。|提供住宿客房的旅馆，请确认设施和预订条件。|place
+민박|Minbak lodging|民泊|民宿|민박으로 운영되는 숙소를 나타내요. 이용 규칙을 미리 확인하세요.|Accommodation labeled as minbak; check the property's rules in advance.|民泊として営業する宿です。利用規則を事前に確認しましょう。|以民宿形式运营的住宿场所，请提前确认使用规则。|place
+펜션|Pension-style lodging|ペンション|度假民宿|펜션이라는 이름으로 운영되는 숙박시설이에요. 취사 가능 여부는 확인하세요.|Accommodation called a pension; ask whether cooking is permitted.|ペンションと呼ばれる宿です。調理できるかは確認しましょう。|称为度假民宿的住宿设施，能否做饭请事先询问。|place
+리조트|Resort|リゾート|度假村|숙박과 휴양을 위한 시설이에요. 포함된 편의시설을 확인하세요.|A place for stays and recreation; check which facilities are included.|宿泊や休養のための施設です。利用できる設備を確認しましょう。|住宿与休闲设施，请确认包含哪些配套设施。|place
+한옥스테이|Hanok stay|韓屋ステイ|韩屋住宿|한국 전통 가옥 형태의 공간에서 숙박하는 시설이에요.|Accommodation in a space styled as a traditional Korean house.|韓国の伝統家屋の形式を生かした空間に泊まる施設です。|在韩式传统房屋风格空间内住宿的设施。|place
+캠핑장|Campsite|キャンプ場|露营地|텐트 등으로 야영하는 장소예요. 예약과 화기 사용 규칙을 확인하세요.|A place to camp; check reservations and rules on fires.|テントなどで宿泊する場所です。予約や火気のルールを確認しましょう。|搭帐篷等露营的场所，请确认预约和用火规定。|place
+글램핑|Glamping|グランピング|精致露营|시설이 갖춰진 캠핑형 숙박을 안내해요. 제공되는 물품을 확인하세요.|Camping-style accommodation with facilities; check what is provided.|設備のあるキャンプ型宿泊です。用意されている物を確認しましょう。|配有设施的露营式住宿，请确认提供哪些物品。|place
+숙박|Overnight stay|宿泊|住宿|밤을 보내는 숙소 이용을 뜻해요. 이용 날짜와 요금을 확인하세요.|Staying overnight; check the dates and accommodation price.|夜を過ごす宿の利用です。日付や料金を確認しましょう。|指过夜住宿，请核对日期和房费。|notice
+프런트|Front desk|フロント|前台|숙소의 입실 절차나 문의를 담당하는 창구예요.|The desk for check-in and questions at accommodation.|宿でのチェックインや問い合わせを扱う窓口です。|住宿设施中办理入住或咨询的柜台。|place
+체크인|Check-in|チェックイン|办理入住|숙소에 도착해 입실 절차를 진행하는 일이에요.|The arrival procedure before entering your booked room.|宿に到着して客室に入るための手続きです。|到达住宿地后进入预订客房前的手续。|notice
+체크아웃|Check-out|チェックアウト|办理退房|숙박을 마치고 객실을 반납하는 절차예요.|The departure procedure when ending your stay.|宿泊を終え、部屋を返す際の手続きです。|结束住宿并交还客房时办理的手续。|notice
+객실|Guest room|客室|客房|손님이 머무는 방을 뜻해요. 예약한 방 번호를 확인하세요.|A room for guests; check your assigned room number.|宿泊客が使う部屋です。指定の部屋番号を確認しましょう。|供住客使用的房间，请核对分配的房号。|place
+공실|Vacant room|空室|空房|비어 있는 객실이 있다는 안내예요. 실제 예약 가능 여부는 문의하세요.|A vacant room is indicated; ask whether it can be booked.|空いている客室がある表示です。予約できるかは確認しましょう。|表示有空客房，能否预订请咨询。|notice
+만실|No vacancies|満室|客满|이용 가능한 객실이 모두 찼다는 안내예요.|All available rooms are occupied or booked.|利用可能な客室がすべて埋まっている案内です。|表示可用客房已全部住满或订满。|notice
+예약|Reservation|予約|预订|미리 이용 날짜와 객실 등을 정해 두는 절차예요.|Arranging a room or service in advance for a particular date.|日付や部屋などを前もって確保する手続きです。|提前确定日期、客房或服务的手续。|notice
+대실|Short daytime room use|短時間の客室利用|钟点房|객실을 숙박보다 짧은 시간 동안 이용하는 방식이에요. 시간을 확인하세요.|Room use for a limited period rather than an overnight stay; check the hours.|宿泊より短い時間だけ部屋を使う方式です。利用時間を確認しましょう。|短时使用客房而非过夜住宿的方式，请确认时限。|notice
+연박|Consecutive-night stay|連泊|连住|같은 숙소에서 여러 밤을 이어서 머무는 것을 뜻해요.|Staying at the same accommodation for consecutive nights.|同じ宿に複数の夜、続けて泊まることです。|在同一住宿地连续住多个晚上的意思。|notice
+숙박요금|Accommodation price|宿泊料金|住宿费|숙소를 이용할 때 지불하는 금액을 안내해요. 포함 항목을 확인하세요.|The price for staying; check which services and charges are included.|宿に泊まる料金の案内です。含まれるサービスなどを確認しましょう。|入住的费用告示，请确认包含哪些服务和费用。|notice
+조식|Breakfast|朝食|早餐|숙소에서 제공하는 아침 식사 안내예요. 시간과 추가 요금 여부를 확인하세요.|Breakfast at accommodation; check the serving time and whether it costs extra.|宿の朝食案内です。提供時間や追加料金の有無を確認しましょう。|住宿设施的早餐告示，请确认供应时间及是否另收费。|notice
+객실 청소|Room cleaning|客室清掃|客房清洁|방 청소 서비스 안내예요. 요청 방법과 시간을 확인하세요.|A room-cleaning service notice; check how and when to request it.|部屋の清掃サービスの案内です。依頼方法や時間を確認しましょう。|客房清洁服务告示，请确认申请方式和时间。|notice
+짐 보관|Luggage storage|荷物預かり|行李寄存|짐을 잠시 맡기는 서비스예요. 보관 시간과 조건을 확인하세요.|A service to hold luggage temporarily; check time limits and conditions.|荷物を一時的に預けるサービスです。時間や条件を確認しましょう。|临时寄存行李的服务，请确认时限与条件。|notice
+키 반납|Return keys|鍵の返却|归还钥匙|객실 이용 후 열쇠나 키카드를 돌려주는 안내예요.|Return the room key or key card after use.|部屋の鍵やカードキーを利用後に返す案内です。|使用客房后交还钥匙或房卡的告示。|notice
+보증금|Deposit|保証金|押金|이용 조건을 보장하기 위해 미리 맡기는 금액이에요. 반환 조건을 확인하세요.|Money held as a deposit; check the conditions for its return.|利用条件のために一時的に預けるお金です。返金条件を確認しましょう。|为保证使用条件而预先交付的款项，请确认退还条件。|notice
+로비|Lobby|ロビー|大堂|숙소나 건물의 입구 쪽 공용 공간이에요.|A shared area near the entrance of a hotel or building.|宿や建物の入口付近にある共用空間です。|酒店或建筑入口附近的公共空间。|place
+엘리베이터|Elevator|エレベーター|电梯|건물의 층 사이를 이동하는 승강기예요.|A lift for moving between floors of a building.|建物の階の間を移動する昇降機です。|在建筑楼层之间移动的升降设备。|place

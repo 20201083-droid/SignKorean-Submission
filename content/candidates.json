@@ -1539,187 +1539,143 @@
       "signText": "백화점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-008",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-009",
       "signText": "아울렛",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-009",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-010",
       "signText": "면세점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-010",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-011",
       "signText": "마트",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-011",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-012",
       "signText": "슈퍼마켓",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-012",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-013",
       "signText": "전통시장",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-013",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-014",
       "signText": "문구점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-014",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-015",
       "signText": "서점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-015",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-016",
       "signText": "안경점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-016",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-017",
       "signText": "꽃집",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-017",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-018",
       "signText": "옷가게",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-018",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-019",
@@ -1794,17 +1750,13 @@
       "signText": "중고매장",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-023",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-024",
@@ -1913,153 +1865,117 @@
       "signText": "계산대",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-030",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-031",
       "signText": "카드 결제",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-031",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-032",
       "signText": "현금 결제",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-032",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-033",
       "signText": "간편결제",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-033",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-034",
       "signText": "상품권",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-034",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-035",
       "signText": "면세 환급",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-035",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-036",
       "signText": "교환",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-036",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-037",
       "signText": "환불",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-037",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-038",
       "signText": "영수증",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-038",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-039",
@@ -2117,17 +2033,13 @@
       "signText": "할인",
       "category": "shopping",
       "subtopic": "판매·운영",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-042",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-043",
@@ -2219,17 +2131,13 @@
       "signText": "시착실",
       "category": "shopping",
       "subtopic": "판매·운영",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-shopping-048",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-shopping-049",
@@ -2282,391 +2190,299 @@
       "signText": "호텔",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-002",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-003",
       "signText": "모텔",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-003",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-004",
       "signText": "게스트하우스",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-004",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-005",
       "signText": "호스텔",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-005",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-006",
       "signText": "여관",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-006",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-007",
       "signText": "민박",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-007",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-008",
       "signText": "펜션",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-008",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-009",
       "signText": "리조트",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-009",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-010",
       "signText": "한옥스테이",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-010",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-011",
       "signText": "캠핑장",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-011",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-012",
       "signText": "글램핑",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-012",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-013",
       "signText": "숙박",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-013",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-014",
       "signText": "프런트",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-014",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-015",
       "signText": "체크인",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-015",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-016",
       "signText": "체크아웃",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-016",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-017",
       "signText": "객실",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-017",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-018",
       "signText": "공실",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-018",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-019",
       "signText": "만실",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-019",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-020",
       "signText": "예약",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-020",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-021",
       "signText": "대실",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-021",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-022",
       "signText": "연박",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-022",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-023",
       "signText": "숙박요금",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-023",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-024",
       "signText": "조식",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-024",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-025",
@@ -2690,68 +2506,52 @@
       "signText": "객실 청소",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-026",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-027",
       "signText": "짐 보관",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-027",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-028",
       "signText": "키 반납",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-028",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-029",
       "signText": "보증금",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-029",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-030",
@@ -2775,17 +2575,13 @@
       "signText": "로비",
       "category": "stays",
       "subtopic": "건물시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-031",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-032",
@@ -2843,17 +2639,13 @@
       "signText": "엘리베이터",
       "category": "stays",
       "subtopic": "건물시설",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-stays-035",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-stays-036",
