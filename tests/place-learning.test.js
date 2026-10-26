@@ -201,3 +201,45 @@ test('300-card in-memory scale fixture keeps ten-card sessions and lazy category
  assert.match(h.app.innerHTML,/loading="lazy"/);assert.doesNotMatch(h.app.innerHTML,/loading="eager"/);
  h.click('start-category');assert.equal(h.data().session.targetIds.length,10);assert.deepEqual(h.data().saved,['takeout']);
 });
+
+test('each 30-card category completes three disjoint ten-card sessions without losing stored history',()=>{
+ for(const category of ['food','transport','shopping','stays','places','safety']){
+  const h=harness({seed:{onboardDone:true,saved:['takeout'],events:[],due:{},streaks:{}}});
+  const seen=new Set();
+  for(let batch=0;batch<3;batch++){
+   h.click('category',category);h.click('start-category');
+   const ids=h.data().session.targetIds;
+   assert.equal(ids.length,10,category+' batch '+batch);
+   for(const id of ids){assert.ok(!seen.has(id),'previously learned sign repeated '+id);seen.add(id);}
+   for(let i=0;i<10;i++)h.click('rate-known');
+   assert.match(h.app.innerHTML,/Nice work!/);
+   assert.equal(h.data().events.filter(e=>!e.retry).length,(batch+1)*10);
+   assert.deepEqual(h.data().saved,['takeout']);
+  }
+  assert.equal(seen.size,30);h.click('category',category);
+  assert.match(h.app.innerHTML,/<strong>0<\/strong> ready today/);
+ }
+});
+
+test('every recreated lesson opens Meaning, records Next, restores Undo and supports bookmarking',()=>{
+ const h=harness({seed:{onboardDone:true,saved:['takeout'],events:[],due:{}}});
+ for(const card of h.ctx.window.SignKoreanStreet.filter(c=>c.imageSourceType==='learning_recreation')){
+  h.click('category',card.category);h.click('study-card',card.id);
+  if(h.data().session.items[0].id!==card.id)h.click('replace-session');
+  assert.equal(h.data().session.items[0].id,card.id);
+  assert.doesNotMatch(h.app.innerHTML,/meaning-primary/);
+  assert.match(h.app.innerHTML,/Learning recreation/);
+  h.click('save-current');assert.ok(h.data().saved.includes(card.id));
+  const before=JSON.stringify(h.data().events);
+  h.click('reveal');assert.ok(h.app.innerHTML.includes(card.translations.en.context.replace(/&/g,'&amp;').replace(/'/g,'&#39;').replace(/"/g,'&quot;')));
+  h.click('answer-close');assert.equal(JSON.stringify(h.data().events),before);
+  h.click('reveal');h.click('continue-review');
+  assert.equal(h.data().session.ratings[card.id],'again');
+  h.click('undo');assert.equal(h.data().session.index,0);assert.equal(JSON.stringify(h.data().events),before);
+  h.click('rate-known');assert.equal(h.data().session.ratings[card.id],'known');
+  h.click('undo');assert.equal(h.data().session.index,0);
+  h.click('save-current');assert.ok(!h.data().saved.includes(card.id));
+  assert.ok(h.data().saved.includes('takeout'));
+  h.click('leave-session');
+ }
+});

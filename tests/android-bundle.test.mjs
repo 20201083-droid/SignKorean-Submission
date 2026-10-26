@@ -13,6 +13,7 @@ test('Android web bundle contains offline media but no development files or cred
   const clips = await readdir(resolve(root, 'dist/assets/audio/eunkyeong'));
   assert.equal(photos.filter(name => name.endsWith('.png')).length, 21);
   assert.equal(photos.filter(name => name.endsWith('.jpg')).length, 5);
+  assert.equal(photos.filter(name => name.endsWith('.svg')).length,154);
   assert.equal(clips.filter(name => name.endsWith('.mp3')).length, 20);
   const config = JSON.parse(await readFile(resolve(root, 'capacitor.config.json'), 'utf8'));
   assert.equal(config.webDir, 'dist');

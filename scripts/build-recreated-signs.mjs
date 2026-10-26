@@ -29,7 +29,8 @@ for(const f of (await readdir(resolve(root,'content/lessons'))).filter(f=>f.ends
   const plan=plans.candidates.find(c=>c.category===cat&&c.signText===ko);
   if(!plan||plan.status==='registered'&&!plan.publishedId.startsWith('lesson-'))throw Error('Not an unused candidate '+ko);
   const id=plan.id.replace(/^plan-/,'lesson-'),image=`assets/street/${id}.svg`,bytes=svg(ko,cat,n++);
-  const translations=Object.fromEntries([['ko',kd,kd],['en',en,ed],['ja',ja,jd],['zh-Hans',zh,zd]].map(([l,meaning,context])=>[l,{meaning,context,...(kind==='place'?{placeType:meaning,placeDescription:context}:{})}]));
+  const foodTypes={ko:'음식점 또는 음식 판매점',en:'Restaurant or food shop',ja:'飲食店・食品店','zh-Hans':'餐馆或食品店'};
+  const translations=Object.fromEntries([['ko',kd,kd],['en',en,ed],['ja',ja,jd],['zh-Hans',zh,zd]].map(([l,meaning,context])=>[l,{meaning,context,...(kind==='place'?{placeType:cat==='food'?foodTypes[l]:meaning,placeDescription:context}:{})}]));
   cards.push({id,ko,signText:ko,ttsText:ko,signLanguage:'ko',en,category:cat,signType:kind==='place'?'place_culture':'everyday_sign',image,physical:true,imageSourceType:'learning_recreation',imageWidth:900,imageHeight:1200,imageCredit:'SignKorean project — original SVG illustration',imageLicense:'CC0 1.0',imageLicenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',imageSourceDocument:'CONTENT-RECREATIONS.md',imageChanges:'Original vector scene; not a photograph or a real business.',imageSha256:createHash('sha256').update(bytes).digest('hex'),audioStatus:'unavailable',review:{textMatch:true,legible:true,placeContext:true,note:'Editorial text and four-language context; exact SVG text and fitting bounds checked programmatically. Representative scenes browser-reviewed, not location-verified.'},translations});
   await writeFile(resolve(root,image),bytes);
   plan.status='registered';plan.publishedId=id;plan.registrationBlockers=[];plan.registeredAs='learning_recreation';
