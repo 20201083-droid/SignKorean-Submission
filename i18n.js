@@ -1886,6 +1886,7 @@ for(const id of ['real-oliveyoung','real-daiso']){
 }
 }
 // Locally compiled lessons already carry four-language resources.
+window.SignKoreanUI['More real signs coming soon.']={ko:'실제 간판을 계속 추가 중입니다.',ja:'実際の看板を順次追加していきます。','zh-Hans':'更多真实招牌正在准备中。'};
 for(const card of window.SignKoreanStreet.filter(c=>c.imageSourceType==='learning_recreation')){
  window.SignKoreanTranslations[card.id]=card.translations;
 }

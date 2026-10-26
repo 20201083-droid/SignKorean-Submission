@@ -1,5 +1,6 @@
 // Deterministic, offline vector-asset compiler. Never calls an image/TTS service.
-// Rebuild only the clearly marked generated tail; preserve the original 26 cards.
+// ARCHIVE ONLY: these illustrations are not approved for the live product.
+// Re-running this tool must never reactivate them or alter the original 26 cards.
 import {readFile,writeFile,readdir,mkdir} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {createHash} from 'node:crypto';
@@ -33,11 +34,14 @@ for(const f of (await readdir(resolve(root,'content/lessons'))).filter(f=>f.ends
   const translations=Object.fromEntries([['ko',kd,kd],['en',en,ed],['ja',ja,jd],['zh-Hans',zh,zd]].map(([l,meaning,context])=>[l,{meaning,context,...(kind==='place'?{placeType:cat==='food'?foodTypes[l]:meaning,placeDescription:context}:{})}]));
   cards.push({id,ko,signText:ko,ttsText:ko,signLanguage:'ko',en,category:cat,signType:kind==='place'?'place_culture':'everyday_sign',image,physical:true,imageSourceType:'learning_recreation',imageWidth:900,imageHeight:1200,imageCredit:'SignKorean project — original SVG illustration',imageLicense:'CC0 1.0',imageLicenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',imageSourceDocument:'CONTENT-RECREATIONS.md',imageChanges:'Original vector scene; not a photograph or a real business.',imageSha256:createHash('sha256').update(bytes).digest('hex'),audioStatus:'unavailable',review:{textMatch:true,legible:true,placeContext:true,note:'Editorial text and four-language context; exact SVG text and fitting bounds checked programmatically. Representative scenes browser-reviewed, not location-verified.'},translations});
   await writeFile(resolve(root,image),bytes);
-  plan.status='registered';plan.publishedId=id;plan.registrationBlockers=[];plan.registeredAs='learning_recreation';
+  plan.status='candidate';plan.archivedPublishedId=id;plan.publishedId=null;
+  plan.registrationBlockers=['Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication.'];
+  delete plan.registeredAs;
  }
 }
 const p=resolve(root,'street-content.js'),marker='// BEGIN GENERATED EDUCATIONAL RECREATIONS';
 const original=(await readFile(p,'utf8')).split(marker)[0].trimEnd();
-await writeFile(p,original+'\n'+marker+'\n{const lessons='+JSON.stringify(cards)+';window.SignKoreanStreet.push(...lessons);window.SignKoreanImageAssets.push(...lessons.map(c=>c.image));}\n');
+await writeFile(resolve(root,'content/archived-recreations.json'),JSON.stringify({status:'archived',reason:'Withdrawn: repetitive illustrations do not meet the real-street learning direction.',cards:cards.map(c=>({...c,contentStatus:'archived'}))},null,2)+'\n');
+await writeFile(p,original+'\n');
 await writeFile(plansPath,JSON.stringify(plans,null,2)+'\n');
-console.log('Compiled '+cards.length+' learning recreations (no external assets).');
+console.log('Archived '+cards.length+' recreations; none published to street-content.js.');

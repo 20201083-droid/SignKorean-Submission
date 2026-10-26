@@ -115,195 +115,225 @@
       "signText": "김밥",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-010",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-010"
     },
     {
       "id": "plan-food-011",
       "signText": "분식",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-011",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-011"
     },
     {
       "id": "plan-food-012",
       "signText": "떡볶이",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-012",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-012"
     },
     {
       "id": "plan-food-013",
       "signText": "순대국",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-013",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-013"
     },
     {
       "id": "plan-food-014",
       "signText": "설렁탕",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-014",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-014"
     },
     {
       "id": "plan-food-015",
       "signText": "곰탕",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-015",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-015"
     },
     {
       "id": "plan-food-016",
       "signText": "삼계탕",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-016",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-016"
     },
     {
       "id": "plan-food-017",
       "signText": "감자탕",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-017",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-017"
     },
     {
       "id": "plan-food-018",
       "signText": "해장국",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-018",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-018"
     },
     {
       "id": "plan-food-019",
       "signText": "냉면",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-019",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-019"
     },
     {
       "id": "plan-food-020",
       "signText": "막국수",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-020",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-020"
     },
     {
       "id": "plan-food-021",
       "signText": "콩국수",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-021",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-021"
     },
     {
       "id": "plan-food-022",
       "signText": "국밥",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-022",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-022"
     },
     {
       "id": "plan-food-023",
       "signText": "보쌈",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-023",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-023"
     },
     {
       "id": "plan-food-024",
       "signText": "족발",
       "category": "food",
       "subtopic": "한식·전문 음식점",
-      "status": "registered",
-      "publishedId": "lesson-food-024",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-024"
     },
     {
       "id": "plan-food-025",
@@ -650,78 +680,90 @@
       "signText": "주문하는 곳",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "registered",
-      "publishedId": "lesson-food-045",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-045"
     },
     {
       "id": "plan-food-046",
       "signText": "음식 받는 곳",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "registered",
-      "publishedId": "lesson-food-046",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-046"
     },
     {
       "id": "plan-food-047",
       "signText": "반납대",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "registered",
-      "publishedId": "lesson-food-047",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-047"
     },
     {
       "id": "plan-food-048",
       "signText": "대기 등록",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "registered",
-      "publishedId": "lesson-food-048",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-048"
     },
     {
       "id": "plan-food-049",
       "signText": "예약석",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "registered",
-      "publishedId": "lesson-food-049",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-049"
     },
     {
       "id": "plan-food-050",
       "signText": "외부 음식 반입 금지",
       "category": "food",
       "subtopic": "주문·매장 이용",
-      "status": "registered",
-      "publishedId": "lesson-food-050",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-food-050"
     },
     {
       "id": "exit",
@@ -764,78 +806,90 @@
       "signText": "지하철",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-004",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-004"
     },
     {
       "id": "plan-transport-005",
       "signText": "승강장",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-005",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-005"
     },
     {
       "id": "plan-transport-006",
       "signText": "개찰구",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-006",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-006"
     },
     {
       "id": "plan-transport-007",
       "signText": "매표소",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-007",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-007"
     },
     {
       "id": "plan-transport-008",
       "signText": "자동발매기",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-008",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-008"
     },
     {
       "id": "plan-transport-009",
       "signText": "고객안내센터",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-009",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-009"
     },
     {
       "id": "plan-transport-010",
@@ -859,13 +913,15 @@
       "signText": "교통카드 충전",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-011",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-011"
     },
     {
       "id": "plan-transport-012",
@@ -889,91 +945,105 @@
       "signText": "열차 타는 곳",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-013",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-013"
     },
     {
       "id": "plan-transport-014",
       "signText": "하차 전용",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-014",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-014"
     },
     {
       "id": "plan-transport-015",
       "signText": "급행",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-015",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-015"
     },
     {
       "id": "plan-transport-016",
       "signText": "일반열차",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-016",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-016"
     },
     {
       "id": "plan-transport-017",
       "signText": "종착역",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-017",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-017"
     },
     {
       "id": "plan-transport-018",
       "signText": "운행 종료",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-018",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-018"
     },
     {
       "id": "plan-transport-019",
       "signText": "열차 지연",
       "category": "transport",
       "subtopic": "지하철·철도",
-      "status": "registered",
-      "publishedId": "lesson-transport-019",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-019"
     },
     {
       "id": "plan-transport-020",
@@ -997,65 +1067,75 @@
       "signText": "버스정류장",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "registered",
-      "publishedId": "lesson-transport-021",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-021"
     },
     {
       "id": "plan-transport-022",
       "signText": "시외버스터미널",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "registered",
-      "publishedId": "lesson-transport-022",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-022"
     },
     {
       "id": "plan-transport-023",
       "signText": "고속버스터미널",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "registered",
-      "publishedId": "lesson-transport-023",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-023"
     },
     {
       "id": "plan-transport-024",
       "signText": "공항버스",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "registered",
-      "publishedId": "lesson-transport-024",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-024"
     },
     {
       "id": "plan-transport-025",
       "signText": "택시 승강장",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "registered",
-      "publishedId": "lesson-transport-025",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-025"
     },
     {
       "id": "plan-transport-026",
@@ -1096,13 +1176,15 @@
       "signText": "임시 정류장",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "registered",
-      "publishedId": "lesson-transport-028",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-028"
     },
     {
       "id": "plan-transport-029",
@@ -1143,52 +1225,60 @@
       "signText": "첫차",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "registered",
-      "publishedId": "lesson-transport-031",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-031"
     },
     {
       "id": "plan-transport-032",
       "signText": "막차",
       "category": "transport",
       "subtopic": "버스·도로",
-      "status": "registered",
-      "publishedId": "lesson-transport-032",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-032"
     },
     {
       "id": "plan-transport-033",
       "signText": "국내선",
       "category": "transport",
       "subtopic": "공항·여행",
-      "status": "registered",
-      "publishedId": "lesson-transport-033",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-033"
     },
     {
       "id": "plan-transport-034",
       "signText": "국제선",
       "category": "transport",
       "subtopic": "공항·여행",
-      "status": "registered",
-      "publishedId": "lesson-transport-034",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-034"
     },
     {
       "id": "plan-transport-035",
@@ -1246,26 +1336,30 @@
       "signText": "탑승구",
       "category": "transport",
       "subtopic": "공항·여행",
-      "status": "registered",
-      "publishedId": "lesson-transport-038",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-038"
     },
     {
       "id": "plan-transport-039",
       "signText": "수하물 찾는 곳",
       "category": "transport",
       "subtopic": "공항·여행",
-      "status": "registered",
-      "publishedId": "lesson-transport-039",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-039"
     },
     {
       "id": "plan-transport-040",
@@ -1391,13 +1485,15 @@
       "signText": "주차장",
       "category": "transport",
       "subtopic": "교통 편의",
-      "status": "registered",
-      "publishedId": "lesson-transport-047",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-transport-047"
     },
     {
       "id": "plan-transport-048",
@@ -1539,143 +1635,165 @@
       "signText": "백화점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-008",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-008"
     },
     {
       "id": "plan-shopping-009",
       "signText": "아울렛",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-009",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-009"
     },
     {
       "id": "plan-shopping-010",
       "signText": "면세점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-010",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-010"
     },
     {
       "id": "plan-shopping-011",
       "signText": "마트",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-011",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-011"
     },
     {
       "id": "plan-shopping-012",
       "signText": "슈퍼마켓",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-012",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-012"
     },
     {
       "id": "plan-shopping-013",
       "signText": "전통시장",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-013",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-013"
     },
     {
       "id": "plan-shopping-014",
       "signText": "문구점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-014",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-014"
     },
     {
       "id": "plan-shopping-015",
       "signText": "서점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-015",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-015"
     },
     {
       "id": "plan-shopping-016",
       "signText": "안경점",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-016",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-016"
     },
     {
       "id": "plan-shopping-017",
       "signText": "꽃집",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-017",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-017"
     },
     {
       "id": "plan-shopping-018",
       "signText": "옷가게",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-018",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-018"
     },
     {
       "id": "plan-shopping-019",
@@ -1750,13 +1868,15 @@
       "signText": "중고매장",
       "category": "shopping",
       "subtopic": "상점·브랜드",
-      "status": "registered",
-      "publishedId": "lesson-shopping-023",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-023"
     },
     {
       "id": "plan-shopping-024",
@@ -1865,117 +1985,135 @@
       "signText": "계산대",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-030",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-030"
     },
     {
       "id": "plan-shopping-031",
       "signText": "카드 결제",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-031",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-031"
     },
     {
       "id": "plan-shopping-032",
       "signText": "현금 결제",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-032",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-032"
     },
     {
       "id": "plan-shopping-033",
       "signText": "간편결제",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-033",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-033"
     },
     {
       "id": "plan-shopping-034",
       "signText": "상품권",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-034",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-034"
     },
     {
       "id": "plan-shopping-035",
       "signText": "면세 환급",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-035",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-035"
     },
     {
       "id": "plan-shopping-036",
       "signText": "교환",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-036",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-036"
     },
     {
       "id": "plan-shopping-037",
       "signText": "환불",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-037",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-037"
     },
     {
       "id": "plan-shopping-038",
       "signText": "영수증",
       "category": "shopping",
       "subtopic": "결제·환불",
-      "status": "registered",
-      "publishedId": "lesson-shopping-038",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-038"
     },
     {
       "id": "plan-shopping-039",
@@ -2033,13 +2171,15 @@
       "signText": "할인",
       "category": "shopping",
       "subtopic": "판매·운영",
-      "status": "registered",
-      "publishedId": "lesson-shopping-042",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-042"
     },
     {
       "id": "plan-shopping-043",
@@ -2131,13 +2271,15 @@
       "signText": "시착실",
       "category": "shopping",
       "subtopic": "판매·운영",
-      "status": "registered",
-      "publishedId": "lesson-shopping-048",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-shopping-048"
     },
     {
       "id": "plan-shopping-049",
@@ -2190,299 +2332,345 @@
       "signText": "호텔",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-002",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-002"
     },
     {
       "id": "plan-stays-003",
       "signText": "모텔",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-003",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-003"
     },
     {
       "id": "plan-stays-004",
       "signText": "게스트하우스",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-004",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-004"
     },
     {
       "id": "plan-stays-005",
       "signText": "호스텔",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-005",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-005"
     },
     {
       "id": "plan-stays-006",
       "signText": "여관",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-006",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-006"
     },
     {
       "id": "plan-stays-007",
       "signText": "민박",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-007",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-007"
     },
     {
       "id": "plan-stays-008",
       "signText": "펜션",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-008",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-008"
     },
     {
       "id": "plan-stays-009",
       "signText": "리조트",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-009",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-009"
     },
     {
       "id": "plan-stays-010",
       "signText": "한옥스테이",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-010",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-010"
     },
     {
       "id": "plan-stays-011",
       "signText": "캠핑장",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-011",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-011"
     },
     {
       "id": "plan-stays-012",
       "signText": "글램핑",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-012",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-012"
     },
     {
       "id": "plan-stays-013",
       "signText": "숙박",
       "category": "stays",
       "subtopic": "숙박시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-013",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-013"
     },
     {
       "id": "plan-stays-014",
       "signText": "프런트",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-014",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-014"
     },
     {
       "id": "plan-stays-015",
       "signText": "체크인",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-015",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-015"
     },
     {
       "id": "plan-stays-016",
       "signText": "체크아웃",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-016",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-016"
     },
     {
       "id": "plan-stays-017",
       "signText": "객실",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-017",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-017"
     },
     {
       "id": "plan-stays-018",
       "signText": "공실",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-018",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-018"
     },
     {
       "id": "plan-stays-019",
       "signText": "만실",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-019",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-019"
     },
     {
       "id": "plan-stays-020",
       "signText": "예약",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-020",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-020"
     },
     {
       "id": "plan-stays-021",
       "signText": "대실",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-021",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-021"
     },
     {
       "id": "plan-stays-022",
       "signText": "연박",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-022",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-022"
     },
     {
       "id": "plan-stays-023",
       "signText": "숙박요금",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-023",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-023"
     },
     {
       "id": "plan-stays-024",
       "signText": "조식",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-024",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-024"
     },
     {
       "id": "plan-stays-025",
@@ -2506,52 +2694,60 @@
       "signText": "객실 청소",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-026",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-026"
     },
     {
       "id": "plan-stays-027",
       "signText": "짐 보관",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-027",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-027"
     },
     {
       "id": "plan-stays-028",
       "signText": "키 반납",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-028",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-028"
     },
     {
       "id": "plan-stays-029",
       "signText": "보증금",
       "category": "stays",
       "subtopic": "객실·이용",
-      "status": "registered",
-      "publishedId": "lesson-stays-029",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-029"
     },
     {
       "id": "plan-stays-030",
@@ -2575,13 +2771,15 @@
       "signText": "로비",
       "category": "stays",
       "subtopic": "건물시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-031",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-031"
     },
     {
       "id": "plan-stays-032",
@@ -2639,13 +2837,15 @@
       "signText": "엘리베이터",
       "category": "stays",
       "subtopic": "건물시설",
-      "status": "registered",
-      "publishedId": "lesson-stays-035",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-stays-035"
     },
     {
       "id": "plan-stays-036",
@@ -2960,156 +3160,180 @@
       "signText": "병원",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-004",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-004"
     },
     {
       "id": "plan-places-005",
       "signText": "의원",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-005",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-005"
     },
     {
       "id": "plan-places-006",
       "signText": "내과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-006",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-006"
     },
     {
       "id": "plan-places-007",
       "signText": "소아청소년과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-007",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-007"
     },
     {
       "id": "plan-places-008",
       "signText": "이비인후과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-008",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-008"
     },
     {
       "id": "plan-places-009",
       "signText": "안과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-009",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-009"
     },
     {
       "id": "plan-places-010",
       "signText": "치과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-010",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-010"
     },
     {
       "id": "plan-places-011",
       "signText": "피부과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-011",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-011"
     },
     {
       "id": "plan-places-012",
       "signText": "정형외과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-012",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-012"
     },
     {
       "id": "plan-places-013",
       "signText": "한의원",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-013",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-013"
     },
     {
       "id": "plan-places-014",
       "signText": "보건소",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-014",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-014"
     },
     {
       "id": "plan-places-015",
       "signText": "응급실",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "registered",
-      "publishedId": "lesson-places-015",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-015"
     },
     {
       "id": "plan-places-016",
@@ -3167,78 +3391,90 @@
       "signText": "도서관",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "registered",
-      "publishedId": "lesson-places-019",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-019"
     },
     {
       "id": "plan-places-020",
       "signText": "박물관",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "registered",
-      "publishedId": "lesson-places-020",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-020"
     },
     {
       "id": "plan-places-021",
       "signText": "미술관",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "registered",
-      "publishedId": "lesson-places-021",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-021"
     },
     {
       "id": "plan-places-022",
       "signText": "공연장",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "registered",
-      "publishedId": "lesson-places-022",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-022"
     },
     {
       "id": "plan-places-023",
       "signText": "영화관",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "registered",
-      "publishedId": "lesson-places-023",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-023"
     },
     {
       "id": "plan-places-024",
       "signText": "주민센터",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "registered",
-      "publishedId": "lesson-places-024",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-024"
     },
     {
       "id": "plan-places-025",
@@ -3313,13 +3549,15 @@
       "signText": "관광안내소",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "registered",
-      "publishedId": "lesson-places-029",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-029"
     },
     {
       "id": "plan-places-030",
@@ -3343,26 +3581,30 @@
       "signText": "편의점",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "registered",
-      "publishedId": "lesson-places-031",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-031"
     },
     {
       "id": "plan-places-032",
       "signText": "세탁소",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "registered",
-      "publishedId": "lesson-places-032",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-032"
     },
     {
       "id": "plan-places-033",
@@ -3386,13 +3628,15 @@
       "signText": "미용실",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "registered",
-      "publishedId": "lesson-places-034",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-034"
     },
     {
       "id": "plan-places-035",
@@ -3433,13 +3677,15 @@
       "signText": "찜질방",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "registered",
-      "publishedId": "lesson-places-037",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-037"
     },
     {
       "id": "plan-places-038",
@@ -3463,13 +3709,15 @@
       "signText": "PC방",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "registered",
-      "publishedId": "lesson-places-039",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-039"
     },
     {
       "id": "plan-places-040",
@@ -3493,26 +3741,30 @@
       "signText": "코인노래방",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "registered",
-      "publishedId": "lesson-places-041",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-041"
     },
     {
       "id": "plan-places-042",
       "signText": "사진관",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "registered",
-      "publishedId": "lesson-places-042",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-places-042"
     },
     {
       "id": "plan-places-043",
@@ -3674,130 +3926,150 @@
       "signText": "관계자 외 출입 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-003",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-003"
     },
     {
       "id": "plan-safety-004",
       "signText": "촬영 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-004",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-004"
     },
     {
       "id": "plan-safety-005",
       "signText": "음식물 반입 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-005",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-005"
     },
     {
       "id": "plan-safety-006",
       "signText": "반려동물 출입 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-006",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-006"
     },
     {
       "id": "plan-safety-007",
       "signText": "음주 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-007",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-007"
     },
     {
       "id": "plan-safety-008",
       "signText": "취사 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-008",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-008"
     },
     {
       "id": "plan-safety-009",
       "signText": "무단 투기 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-009",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-009"
     },
     {
       "id": "plan-safety-010",
       "signText": "주차 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-010",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-010"
     },
     {
       "id": "plan-safety-011",
       "signText": "정차 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-011",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-011"
     },
     {
       "id": "plan-safety-012",
       "signText": "통행 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-012",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-012"
     },
     {
       "id": "plan-safety-013",
@@ -3821,26 +4093,30 @@
       "signText": "일방통행",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-014",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-014"
     },
     {
       "id": "plan-safety-015",
       "signText": "보행자 전용",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "registered",
-      "publishedId": "lesson-safety-015",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-015"
     },
     {
       "id": "plan-safety-016",
@@ -3864,143 +4140,165 @@
       "signText": "미끄럼 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-017",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-017"
     },
     {
       "id": "plan-safety-018",
       "signText": "머리 조심",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-018",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-018"
     },
     {
       "id": "plan-safety-019",
       "signText": "손 끼임 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-019",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-019"
     },
     {
       "id": "plan-safety-020",
       "signText": "추락 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-020",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-020"
     },
     {
       "id": "plan-safety-021",
       "signText": "낙하물 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-021",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-021"
     },
     {
       "id": "plan-safety-022",
       "signText": "고압전기",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-022",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-022"
     },
     {
       "id": "plan-safety-023",
       "signText": "감전 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-023",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-023"
     },
     {
       "id": "plan-safety-024",
       "signText": "화상 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-024",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-024"
     },
     {
       "id": "plan-safety-025",
       "signText": "공사 중",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-025",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-025"
     },
     {
       "id": "plan-safety-026",
       "signText": "위험",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-026",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-026"
     },
     {
       "id": "plan-safety-027",
       "signText": "안전모 착용",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-027",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-027"
     },
     {
       "id": "plan-safety-028",
@@ -4024,13 +4322,15 @@
       "signText": "접근 금지",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "registered",
-      "publishedId": "lesson-safety-029",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-029"
     },
     {
       "id": "plan-safety-030",
@@ -4071,13 +4371,15 @@
       "signText": "비상구",
       "category": "safety",
       "subtopic": "화재·비상",
-      "status": "registered",
-      "publishedId": "lesson-safety-032",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-032"
     },
     {
       "id": "plan-safety-033",
@@ -4101,13 +4403,15 @@
       "signText": "소화기",
       "category": "safety",
       "subtopic": "화재·비상",
-      "status": "registered",
-      "publishedId": "lesson-safety-034",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-034"
     },
     {
       "id": "plan-safety-035",
@@ -4182,13 +4486,15 @@
       "signText": "대피로",
       "category": "safety",
       "subtopic": "화재·비상",
-      "status": "registered",
-      "publishedId": "lesson-safety-039",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-039"
     },
     {
       "id": "plan-safety-040",
@@ -4229,13 +4535,15 @@
       "signText": "자동심장충격기",
       "category": "safety",
       "subtopic": "화재·비상",
-      "status": "registered",
-      "publishedId": "lesson-safety-042",
+      "status": "candidate",
+      "publishedId": null,
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [],
+      "registrationBlockers": [
+        "Recreated illustration withdrawn from active learning. Real-sign photo and product-quality review required before publication."
+      ],
       "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
-      "registeredAs": "learning_recreation"
+      "archivedPublishedId": "lesson-safety-042"
     },
     {
       "id": "plan-safety-043",

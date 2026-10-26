@@ -105,3 +105,21 @@ test('Korean is opt-in, persists across reload and preserves ratings, reviews an
  for(const [key,value]of Object.entries(dictionary))assert.ok(value.ko?.trim(),'Korean UI: '+key);
  assert.equal(h.ctx.window.SignKoreanText('20 / 26 signs','ko'),'26개 중 20개 음성');
 });
+
+test('withdrawing SVGs preserves all records and snapshots mixed sessions before resuming active cards',()=>{
+ const retired='lesson-food-010';
+ const session={items:[{id:retired,retry:false},{id:'takeout',retry:false},{id:'lesson-food-011',retry:false},{id:'open',retry:false}],index:1,targetIds:[retired,'takeout','lesson-food-011','open'],ratings:{[retired]:'known'},source:'food',startedAt:'2026-10-26T00:00:00Z'};
+ const seed={onboardDone:true,language:'ko',session,saved:[retired,'takeout'],events:[{id:retired,rating:'known',retry:false,at:'2026-10-26T00:00:00Z'}],due:{[retired]:'2099-01-01'},streaks:{[retired]:1}};
+ const h=harness({seed});
+ for(const key of ['saved','events','due','streaks'])assert.deepEqual(h.data()[key],seed[key]);
+ assert.equal(h.data().language,'ko');assert.equal(h.data().onboardDone,true);
+ assert.deepEqual(h.data().archivedSessions[0].session,session);
+ assert.deepEqual(h.data().session.items.map(c=>c.id),['takeout','open']);assert.equal(h.data().session.index,0);
+ h.click('resume');assert.match(h.app.innerHTML,/takeout.png/);assert.doesNotMatch(h.app.innerHTML,/lesson-food-/);
+ h.click('reveal');h.click('answer-close');h.click('rate-known');h.click('undo');assert.deepEqual(h.data().events,seed.events);
+ h.click('leave-session');h.click('saved');assert.match(h.app.innerHTML,/저장한 간판 1개/);h.click('saved-filter','food');assert.match(h.app.innerHTML,/포장/);
+ const relaunched=harness({seed:h.data()});assert.equal(relaunched.data()?.archivedSessions?.length??h.data().archivedSessions.length,1);
+ const only=harness({seed:{...seed,session:{...session,items:[{id:retired,retry:false}],index:0,targetIds:[retired]}}});
+ assert.equal(only.data().session,null);assert.deepEqual(only.data().saved,seed.saved);assert.equal(only.data().archivedSessions.length,1);
+ only.click('start');assert.ok(only.data().session.items.every(c=>!c.id.startsWith('lesson-')));
+});

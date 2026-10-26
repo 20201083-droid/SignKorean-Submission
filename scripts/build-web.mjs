@@ -1,9 +1,10 @@
-import { mkdir, copyFile, cp, readdir, readFile, stat } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { mkdir, copyFile, cp, readdir, readFile, stat, rm } from 'node:fs/promises';
+import { resolve, basename } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { createHash } from 'node:crypto';
 import {loadCatalog,validateCards,validateCandidates} from './validate-content.mjs';
 const reviewedCards=await loadCatalog();
+if(reviewedCards.some(c=>c.imageSourceType==='learning_recreation'))throw new Error('Withdrawn SVG recreations cannot be published. Keep them in the development archive only.');
 await validateCards(reviewedCards);
 await validateCandidates(reviewedCards);
 
@@ -45,7 +46,13 @@ await mkdir(output, { recursive: true });
 for (const name of ['index.html', 'app.js', 'theme.css', 'learn.css', 'street-content.js', 'i18n.js']) {
   await copyFile(resolve(root, name), resolve(output, name));
 }
-await cp(resolve(root, 'assets'), resolve(output, 'assets'), { recursive: true });
+await cp(resolve(root, 'assets'), resolve(output, 'assets'), { recursive: true,
+  filter:source=>!/^lesson-[a-z0-9-]+\.svg$/.test(basename(source)) });
+// Remove only previously generated, now-withdrawn SVG build outputs. Sources stay archived.
+const bundledStreet=resolve(output,'assets/street');
+for(const name of await readdir(bundledStreet)){
+  if(/^lesson-[a-z0-9-]+\.svg$/.test(name))await rm(resolve(bundledStreet,name));
+}
 async function check(directory) {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     if (entry.name.startsWith('.') || /\.(?:key|pem|p12|pfx)$/i.test(entry.name)) {

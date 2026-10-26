@@ -11,7 +11,7 @@ export async function loadCatalog(){
  for(const f of ['street-content.js','i18n.js'])runInNewContext(await readFile(resolve(root,f),'utf8'),ctx);
  const src=await readFile(resolve(root,'app.js'),'utf8'),start=src.indexOf('  const starterCards = ')+23;
  const starters=runInNewContext(src.slice(start,src.indexOf('\n  ];',start)+4));
- return ctx.window.SignKoreanStreet.filter(c=>c.contentStatus!=='draft').map(c=>{
+ return ctx.window.SignKoreanStreet.filter(c=>c.contentStatus!=='draft'&&c.contentStatus!=='archived').map(c=>{
   const base={...starters.find(s=>s.id===c.id),...c};
   return {...base,translations:{...base.translations,...Object.fromEntries(['ja','zh-Hans','ko'].map(l=>[l,{...base.translations?.[l],...ctx.window.SignKoreanTranslations?.[c.id]?.[l]}]))}};
  });
