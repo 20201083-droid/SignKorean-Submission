@@ -567,3 +567,8 @@ html, body { background:var(--paper); }
 .bottom-tabs { height:auto; min-height:calc(66px + var(--app-bottom-inset)); padding:5px 12px calc(12px + var(--app-bottom-inset)); }
 .bottom-tabs .tab { min-height:48px; min-width:48px; }
 .fixed-actions { padding-bottom:calc(20px + var(--app-bottom-inset)); }
+/* Device voice diagnostics follow the existing preferences hierarchy. */
+.device-voice { margin:16px 0; padding:14px; border:1px solid var(--line, #eadfe1); border-radius:16px; }
+.device-voice h4 { margin:0 0 8px; font-size:15px; }
+.device-voice p { margin:0; font-size:13px; line-height:1.55; }
+.device-voice .text-btn { min-height:48px; padding:10px 0; white-space:normal; text-align:start; }
