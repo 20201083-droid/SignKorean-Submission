@@ -1,0 +1,26 @@
+병원|Hospital|病院|医院|진료와 치료를 받는 의료시설이에요. 진료 과목과 접수 방법을 확인하세요.|A medical facility; check available departments and registration procedures.|診察や治療を受ける医療施設です。診療科や受付方法を確認しましょう。|接受诊疗的医疗设施，请确认科室和挂号方式。|place
+의원|Clinic|クリニック|诊所|의원이란 이름으로 운영되는 의료기관이에요. 진료 과목을 확인하세요.|A medical clinic; check which medical specialties it offers.|医院として営業する医療機関です。診療科を確認しましょう。|以诊所形式运营的医疗机构，请确认诊疗科目。|place
+내과|Internal medicine|内科|内科|내과 진료를 하는 곳을 나타내요. 접수와 진료 시간을 확인하세요.|An internal medicine clinic or department; check registration hours.|内科の診療を行う場所です。受付時間を確認しましょう。|内科诊疗的场所，请确认挂号时间。|place
+소아청소년과|Pediatrics|小児科|儿科|어린이와 청소년을 진료하는 의료기관이나 진료과예요.|A clinic or department providing care for children and adolescents.|子どもや青少年を診察する医療機関や診療科です。|为儿童和青少年提供诊疗的医疗机构或科室。|place
+이비인후과|Ear, nose and throat clinic|耳鼻咽喉科|耳鼻喉科|귀, 코, 목 관련 진료를 하는 곳이에요.|A clinic or department for ear, nose and throat care.|耳・鼻・のどの診療を行う場所です。|提供耳、鼻、喉相关诊疗的场所。|place
+안과|Eye clinic|眼科|眼科|눈 관련 진료를 하는 의료기관이나 진료과예요.|A medical clinic or department for eye care.|目の診療を行う医療機関や診療科です。|提供眼部诊疗的医疗机构或科室。|place
+치과|Dental clinic|歯科|牙科|치아와 구강 관련 진료를 하는 곳이에요.|A place providing dental and oral care.|歯や口の診療を行う場所です。|提供牙齿与口腔诊疗的场所。|place
+피부과|Dermatology|皮膚科|皮肤科|피부 관련 진료를 하는 의료기관이나 진료과예요.|A medical clinic or department for skin care and conditions.|皮膚の診療を行う医療機関や診療科です。|提供皮肤相关诊疗的医疗机构或科室。|place
+정형외과|Orthopedics|整形外科|骨科|뼈와 관절 등의 진료를 하는 의료기관이나 진료과예요.|A clinic or department for conditions involving bones and joints.|骨や関節などを診察する医療機関や診療科です。|提供骨骼、关节等相关诊疗的医疗机构或科室。|place
+한의원|Korean medicine clinic|韓医院|韩医诊所|한의학 진료를 하는 의료기관이에요. 제공 서비스와 비용은 문의하세요.|A clinic practicing Korean medicine; ask about services and costs.|韓医学の診療を行う医療機関です。内容や費用は確認しましょう。|提供韩医学诊疗的机构，请咨询服务与费用。|place
+보건소|Public health center|保健所|保健所|지역 보건 서비스를 제공하는 기관이에요. 이용 가능한 업무를 확인하세요.|A local public health facility; check which services are available.|地域の保健サービスを行う施設です。利用できる業務を確認しましょう。|提供地方公共卫生服务的机构，请确认可办理的业务。|place
+응급실|Emergency department|救急外来|急诊室|응급 진료를 담당하는 병원 구역을 나타내요.|A hospital area that provides emergency medical care.|救急診療を担当する病院の区域を示します。|指示医院中负责急诊的区域。|place
+도서관|Library|図書館|图书馆|책과 자료를 읽거나 이용하는 시설이에요. 대출 조건을 확인하세요.|A place to read or use books and materials; check borrowing rules.|本や資料を読んだり利用したりする施設です。貸出条件を確認しましょう。|阅读或使用图书资料的设施，请确认借阅条件。|place
+박물관|Museum|博物館|博物馆|역사나 문화 등의 자료를 전시하는 시설이에요. 관람 시간과 요금을 확인하세요.|A place displaying historical or cultural collections; check hours and entry fees.|歴史や文化などの資料を展示する施設です。時間や料金を確認しましょう。|展示历史、文化等资料的设施，请确认时间和门票。|place
+미술관|Art museum or gallery|美術館|美术馆|미술 작품을 전시하고 감상하는 시설이에요.|A place to view exhibitions of art.|美術作品を展示し鑑賞する施設です。|展示并欣赏美术作品的设施。|place
+공연장|Performance venue|公演会場|演出场馆|음악이나 연극 등의 공연을 관람하는 장소예요.|A venue for performances such as music or theater.|音楽や演劇などの公演を見る場所です。|观看音乐、戏剧等演出的场所。|place
+영화관|Cinema|映画館|电影院|표를 구입하고 영화를 관람하는 시설이에요.|A place to buy tickets and watch films.|チケットを買って映画を見る施設です。|购买电影票并观看电影的设施。|place
+주민센터|Community service center|住民センター|居民服务中心|지역 주민을 위한 행정 서비스를 제공하는 곳이에요. 담당 업무를 확인하세요.|A local administrative service center; check which matters it handles.|地域住民向けの行政サービスを行う場所です。担当業務を確認しましょう。|提供居民行政服务的机构，请确认办理业务范围。|place
+관광안내소|Tourist information center|観光案内所|旅游咨询处|여행 정보와 주변 안내를 문의하는 곳이에요.|A place to ask about travel information and nearby attractions.|旅行情報や周辺の案内を聞ける場所です。|可咨询旅行信息和周边景点的地方。|place
+편의점|Convenience store|コンビニ|便利店|음료, 간식과 생활용품 등을 구매하는 상점이에요. 영업시간은 매장마다 확인하세요.|A shop for drinks, snacks and daily essentials; check each store's hours.|飲み物や軽食、日用品を買う店です。営業時間は店舗ごとに確認しましょう。|购买饮品、零食和日用品的商店，营业时间请向各店确认。|place
+세탁소|Laundry service|クリーニング店|洗衣店|옷 등을 맡겨 세탁하는 곳이에요. 요금과 수령 시간을 확인하세요.|A service that cleans clothes; check prices and collection times.|衣類などを預けて洗濯してもらう店です。料金や受取時間を確認しましょう。|可送洗衣物的店铺，请确认费用和取件时间。|place
+미용실|Hair salon|美容室|美发店|머리를 자르거나 손질하는 곳이에요. 원하는 스타일과 가격을 상담하세요.|A salon for haircuts and styling; discuss your preferred style and price.|髪を切ったり整えたりする店です。希望のスタイルや料金を相談しましょう。|剪发与造型的店铺，请沟通所需发型和价格。|place
+찜질방|Korean sauna and rest facility|チムジルバン|韩式汗蒸房|찜질과 휴식을 위한 시설이에요. 탕이나 숙박 가능 여부는 시설에 문의하세요.|A Korean sauna and rest facility; ask whether baths or overnight use are offered.|温熱室や休憩スペースのある施設です。浴場や宿泊利用については確認しましょう。|提供汗蒸与休息空间的设施，浴池或过夜服务请向店家确认。|place
+PC방|PC gaming café|PCバン|网吧|컴퓨터를 시간제로 이용하는 곳이에요. 요금과 이용 규칙을 확인하세요.|A place to use computers by time; check fees and usage rules.|時間制でパソコンを使う店です。料金や利用規則を確認しましょう。|按时间使用电脑的场所，请确认费用与使用规则。|place
+코인노래방|Coin karaoke|コインカラオケ|投币练歌房|곡 수나 시간에 따라 요금을 내고 노래하는 곳이에요.|A karaoke venue charging by songs or time; check the payment instructions.|曲数や時間に応じて支払って歌う店です。支払方法を確認しましょう。|按歌曲数量或时间收费的唱歌场所，请查看付款说明。|place
+사진관|Photo studio|写真館|照相馆|사진 촬영 서비스를 제공하는 곳이에요. 필요한 사진 종류를 문의하세요.|A studio offering photography services; ask about the type of photo you need.|写真撮影のサービスを行う店です。必要な写真の種類を伝えましょう。|提供摄影服务的店铺，请咨询所需照片类型。|place

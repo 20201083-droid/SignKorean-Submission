@@ -2960,204 +2960,156 @@
       "signText": "병원",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-004",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-005",
       "signText": "의원",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-005",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-006",
       "signText": "내과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-006",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-007",
       "signText": "소아청소년과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-007",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-008",
       "signText": "이비인후과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-008",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-009",
       "signText": "안과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-009",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-010",
       "signText": "치과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-010",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-011",
       "signText": "피부과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-011",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-012",
       "signText": "정형외과",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-012",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-013",
       "signText": "한의원",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-013",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-014",
       "signText": "보건소",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-014",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-015",
       "signText": "응급실",
       "category": "places",
       "subtopic": "의료·건강",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-015",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-016",
@@ -3215,102 +3167,78 @@
       "signText": "도서관",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-019",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-020",
       "signText": "박물관",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-020",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-021",
       "signText": "미술관",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-021",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-022",
       "signText": "공연장",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-022",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-023",
       "signText": "영화관",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-023",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-024",
       "signText": "주민센터",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-024",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-025",
@@ -3385,17 +3313,13 @@
       "signText": "관광안내소",
       "category": "places",
       "subtopic": "공공·문화",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-029",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-030",
@@ -3419,34 +3343,26 @@
       "signText": "편의점",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-031",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-032",
       "signText": "세탁소",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-032",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-033",
@@ -3470,17 +3386,13 @@
       "signText": "미용실",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-034",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-035",
@@ -3521,17 +3433,13 @@
       "signText": "찜질방",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-037",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-038",
@@ -3555,17 +3463,13 @@
       "signText": "PC방",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-039",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-040",
@@ -3589,34 +3493,26 @@
       "signText": "코인노래방",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-041",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-042",
       "signText": "사진관",
       "category": "places",
       "subtopic": "생활·체험",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-places-042",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-places-043",
@@ -3778,170 +3674,130 @@
       "signText": "관계자 외 출입 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-003",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-004",
       "signText": "촬영 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-004",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-005",
       "signText": "음식물 반입 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-005",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-006",
       "signText": "반려동물 출입 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-006",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-007",
       "signText": "음주 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-007",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-008",
       "signText": "취사 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-008",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-009",
       "signText": "무단 투기 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-009",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-010",
       "signText": "주차 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-010",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-011",
       "signText": "정차 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-011",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-012",
       "signText": "통행 금지",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-012",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-013",
@@ -3965,34 +3821,26 @@
       "signText": "일방통행",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-014",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-015",
       "signText": "보행자 전용",
       "category": "safety",
       "subtopic": "출입·공공 규칙",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-015",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-016",
@@ -4016,187 +3864,143 @@
       "signText": "미끄럼 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-017",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-018",
       "signText": "머리 조심",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-018",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-019",
       "signText": "손 끼임 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-019",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-020",
       "signText": "추락 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-020",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-021",
       "signText": "낙하물 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-021",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-022",
       "signText": "고압전기",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-022",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-023",
       "signText": "감전 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-023",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-024",
       "signText": "화상 주의",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-024",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-025",
       "signText": "공사 중",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-025",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-026",
       "signText": "위험",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-026",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-027",
       "signText": "안전모 착용",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-027",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-028",
@@ -4220,17 +4024,13 @@
       "signText": "접근 금지",
       "category": "safety",
       "subtopic": "시설 주의",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-029",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-030",
@@ -4271,17 +4071,13 @@
       "signText": "비상구",
       "category": "safety",
       "subtopic": "화재·비상",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-032",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-033",
@@ -4305,17 +4101,13 @@
       "signText": "소화기",
       "category": "safety",
       "subtopic": "화재·비상",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-034",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-035",
@@ -4390,17 +4182,13 @@
       "signText": "대피로",
       "category": "safety",
       "subtopic": "화재·비상",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-039",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-040",
@@ -4441,17 +4229,13 @@
       "signText": "자동심장충격기",
       "category": "safety",
       "subtopic": "화재·비상",
-      "status": "candidate",
-      "publishedId": null,
+      "status": "registered",
+      "publishedId": "lesson-safety-042",
       "proposedImageSource": "real_photo_preferred",
       "aiGenerationRequired": false,
-      "registrationBlockers": [
-        "사진 확보 및 글자 판독",
-        "저작자·라이선스·변경 이력 확인",
-        "en/ja/zh-Hans 설명 검수",
-        "장소 맥락 검증"
-      ],
-      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인"
+      "registrationBlockers": [],
+      "languageReview": "자연스러운 업종명·공공 안내 표현으로 편집 검토; 개별 실물 증빙은 사진 확보 시 확인",
+      "registeredAs": "learning_recreation"
     },
     {
       "id": "plan-safety-043",

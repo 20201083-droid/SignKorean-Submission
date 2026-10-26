@@ -34,7 +34,8 @@ test('types and six situations select only their own cards and preserve existing
   h.click('reveal');h.click('continue-review');assert.equal(h.data().session.index,1);
   assert.ok(h.data().due.pharmacy);
   h.click('leave-session');h.click('category','safety');h.click('start-category');h.click('replace-session');
-  assert.deepEqual(h.data().session.targetIds,['no-smoking','no-entry']);
+  assert.equal(h.data().session.targetIds.length,10);
+  assert.ok(h.data().session.targetIds.every(id=>['no-smoking','no-entry'].includes(id)||id.startsWith('lesson-safety-')));
   assert.deepEqual(h.data().saved,['takeout']);assert.ok(h.data().events.some(e=>e.id==='open'));
   h.click('reveal');assert.doesNotMatch(h.app.innerHTML,/What kind of place is this/);
   h.click('answer-close');assert.equal(h.data().session.index,0);
