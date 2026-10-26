@@ -1,0 +1,18 @@
+{
+  "id": "lesson-places-010",
+  "category": "places",
+  "signText": "치과",
+  "scene": "Dental clinic doorway, white wall sign with tooth pictogram and frosted glass",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Dental clinic doorway, white wall sign with tooth pictogram and frosted glass. The primary physical sign must read exactly \"치과\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 120164,
+  "sha256": "da1872dc92b91c389dd5be2a124cdabb2e1ccee17a44e6b20a63b4861249c833",
+  "image": "assets/street/photo-lesson-places-010.webp",
+  "originalFile": "exec-7f0c704f-91cd-4e74-b0c5-5e7ca0c55e54.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-018",
+  "category": "safety",
+  "signText": "머리 조심",
+  "scene": "Low ceiling at a stairwell entry with yellow-black caution strip and head-warning sign",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Low ceiling at a stairwell entry with yellow-black caution strip and head-warning sign. The primary physical sign must read exactly \"머리 조심\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 148354,
+  "sha256": "80b30c3af171b6601bb59e2f9ea86d5882149a1d7be792f8a66ab944b921a192",
+  "image": "assets/street/photo-lesson-safety-018.webp",
+  "originalFile": "exec-c621ff25-b209-4b6e-ba7e-1e6fb2cfa42c.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

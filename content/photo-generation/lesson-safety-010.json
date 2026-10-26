@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-010",
+  "category": "safety",
+  "signText": "주차 금지",
+  "scene": "Korean building driveway with a prominent red-and-blue no-parking sign, concrete pavement",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean building driveway with a prominent red-and-blue no-parking sign, concrete pavement. The primary physical sign must read exactly \"주차 금지\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 347986,
+  "sha256": "16895e1ec3cee8c0465cadcfd3722b4014128a317f9895f506cce9e342e1d192",
+  "image": "assets/street/photo-lesson-safety-010.webp",
+  "originalFile": "exec-f315f6ff-f7a2-4078-9b55-9d92dd5a7d30.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

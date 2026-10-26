@@ -1,0 +1,18 @@
+{
+  "id": "lesson-places-004",
+  "category": "places",
+  "signText": "병원",
+  "scene": "Korean local hospital entrance, large blue fascia and glass doors, no physician names",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean local hospital entrance, large blue fascia and glass doors, no physician names. The primary physical sign must read exactly \"병원\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 308164,
+  "sha256": "b1cb0916be422ba8019a7b437ce93b55972abfb046f38d603b0b652b643b7743",
+  "image": "assets/street/photo-lesson-places-004.webp",
+  "originalFile": "exec-283d9b0a-6dcc-4059-8164-292d4d549e64.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

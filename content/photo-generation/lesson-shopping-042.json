@@ -1,0 +1,18 @@
+{
+  "id": "lesson-shopping-042",
+  "category": "shopping",
+  "signText": "할인",
+  "scene": "Clothing-store window sale poster in coral red, hanging garments, no percentages or extra text",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Clothing-store window sale poster in coral red, hanging garments, no percentages or extra text. The primary physical sign must read exactly \"할인\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 235226,
+  "sha256": "491089b642ab8a4582c704bbdfa851387cd8387054165bebf202d564d24dbca6",
+  "image": "assets/street/photo-lesson-shopping-042.webp",
+  "originalFile": "exec-5551f483-d4b9-49fa-b56d-e2e8adcbdb57.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

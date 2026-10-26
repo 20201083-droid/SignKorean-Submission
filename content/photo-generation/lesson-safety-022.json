@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-022",
+  "category": "safety",
+  "signText": "고압전기",
+  "scene": "Locked electrical utility enclosure with a yellow high-voltage sign and lightning pictogram",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Locked electrical utility enclosure with a yellow high-voltage sign and lightning pictogram. The primary physical sign must read exactly \"고압전기\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 250166,
+  "sha256": "43c6c69ac1226c001ce4233896d09bb37998eb669573ec06385345ac2db29043",
+  "image": "assets/street/photo-lesson-safety-022.webp",
+  "originalFile": "exec-7da3241c-7665-4279-bac8-028033cf5763.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

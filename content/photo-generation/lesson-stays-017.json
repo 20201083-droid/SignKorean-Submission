@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-017",
+  "category": "stays",
+  "signText": "객실",
+  "scene": "Hotel guest-room hallway, large wall-mounted wayfinding panel, no room numbers",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel guest-room hallway, large wall-mounted wayfinding panel, no room numbers. The primary physical sign must read exactly \"객실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 297122,
+  "sha256": "946b98a345a7814996c0d5f5da757d4c4fff01c78d5b03d24c24a99f37ae642c",
+  "image": "assets/street/photo-lesson-stays-017.webp",
+  "originalFile": "exec-57b52e38-06fe-48a9-b828-25ae5bdeded4.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

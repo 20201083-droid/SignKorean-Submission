@@ -1,0 +1,18 @@
+{
+  "id": "lesson-shopping-017",
+  "category": "shopping",
+  "signText": "꽃집",
+  "scene": "Neighborhood florist shop with a cream wood sign, buckets of seasonal flowers outdoors",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Neighborhood florist shop with a cream wood sign, buckets of seasonal flowers outdoors. The primary physical sign must read exactly \"꽃집\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 416562,
+  "sha256": "a2b4d30f4db7dc5170f669b5edeac30b573baf9b257ffa125e7814c03f4602f7",
+  "image": "assets/street/photo-lesson-shopping-017.webp",
+  "originalFile": "exec-7f378c5f-626b-4ade-86b0-9f6ffeb3ade2.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": true
+  }
+}

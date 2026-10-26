@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-033",
+  "category": "transport",
+  "signText": "국내선",
+  "scene": "Airport domestic departures corridor with a large overhead charcoal sign",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Airport domestic departures corridor with a large overhead charcoal sign. The primary physical sign must read exactly \"국내선\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 161080,
+  "sha256": "8a41bd8dcdd360a8e1c1d93035953e89f3f1cf57a6b18c00576d45dcd4022b8e",
+  "image": "assets/street/photo-lesson-transport-033.webp",
+  "originalFile": "exec-663866ac-d8a9-43df-9f60-7c0ddc1a99a8.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

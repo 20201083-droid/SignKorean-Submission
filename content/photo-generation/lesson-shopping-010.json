@@ -1,0 +1,18 @@
+{
+  "id": "lesson-shopping-010",
+  "category": "shopping",
+  "signText": "면세점",
+  "scene": "Airport duty-free retail entrance, cream fascia and shelves out of focus, no products with readable brands",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Airport duty-free retail entrance, cream fascia and shelves out of focus, no products with readable brands. The primary physical sign must read exactly \"면세점\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 201988,
+  "sha256": "133ef2edf3afe379ca7854790ba784ebd4e52b4702ab99ac26b2ede1b52a0d3a",
+  "image": "assets/street/photo-lesson-shopping-010.webp",
+  "originalFile": "exec-8147e8cd-633a-4862-9c4b-e88029eefeb0.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

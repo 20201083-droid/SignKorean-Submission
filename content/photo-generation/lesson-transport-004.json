@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-004",
+  "category": "transport",
+  "signText": "지하철",
+  "scene": "Korean subway entrance stairs from the sidewalk with a blue overhead station-access sign, no station names or numbers",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean subway entrance stairs from the sidewalk with a blue overhead station-access sign, no station names or numbers. The primary physical sign must read exactly \"지하철\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 388624,
+  "sha256": "b29e5cc1431c074d20dcf097b52dea3acc052804bbaa4fbdec13357ac073e05d",
+  "image": "assets/street/photo-lesson-transport-004.webp",
+  "originalFile": "exec-26f0a876-8422-4a5f-903e-c7d29700a1ed.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": true
+  }
+}

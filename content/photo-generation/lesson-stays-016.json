@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-016",
+  "category": "stays",
+  "signText": "체크아웃",
+  "scene": "Hotel checkout counter with small freestanding clear acrylic sign, key-card tray",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel checkout counter with small freestanding clear acrylic sign, key-card tray. The primary physical sign must read exactly \"체크아웃\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 133910,
+  "sha256": "1c7ced8a3f498106b82922ab1d6af13eed398ebdd0bf28f6bfa01a84206c8a87",
+  "image": "assets/street/photo-lesson-stays-016.webp",
+  "originalFile": "exec-7e1c8c99-68ab-4cab-8faf-c6186be17943.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

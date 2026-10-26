@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-014",
+  "category": "stays",
+  "signText": "프런트",
+  "scene": "Hotel reception desk, black wall lettering above unbranded wooden counter",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel reception desk, black wall lettering above unbranded wooden counter. The primary physical sign must read exactly \"프런트\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 171938,
+  "sha256": "ca4ddef227079907701057e2256730bab5f3a9e89e4f1d01ae09d46c56d0060f",
+  "image": "assets/street/photo-lesson-stays-014.webp",
+  "originalFile": "exec-36d78821-839e-43d6-9a88-6a7496e1b014.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

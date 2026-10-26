@@ -1,0 +1,18 @@
+{
+  "id": "lesson-places-015",
+  "category": "places",
+  "signText": "응급실",
+  "scene": "Emergency department entrance canopy, strong red sign with no hospital name",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Emergency department entrance canopy, strong red sign with no hospital name. The primary physical sign must read exactly \"응급실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 183226,
+  "sha256": "ad4f4f69d229b70ed4c34b103ad1cb3747d58cce82d767666ae9d128e29fca51",
+  "image": "assets/street/photo-lesson-places-015.webp",
+  "originalFile": "exec-f67ca9a3-e8eb-44ea-916e-1a7e59887a7d.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

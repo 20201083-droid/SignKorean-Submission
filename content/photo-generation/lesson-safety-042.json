@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-042",
+  "category": "safety",
+  "signText": "자동심장충격기",
+  "scene": "Public-building AED cabinet, large white-red header and heart/lightning symbol, no brand",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Public-building AED cabinet, large white-red header and heart/lightning symbol, no brand. The primary physical sign must read exactly \"자동심장충격기\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 206576,
+  "sha256": "734985cc51663e56036a8a1fbd48f2019bfa4e0e20dd183b7abb44899fee3c59",
+  "image": "assets/street/photo-lesson-safety-042.webp",
+  "originalFile": "exec-45e32df6-247b-40c4-8eaa-f236fea91195.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": true
+  }
+}

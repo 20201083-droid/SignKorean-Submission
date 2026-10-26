@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-047",
+  "category": "transport",
+  "signText": "주차장",
+  "scene": "Building car-park entry ramp, blue square sign on textured concrete, no brand",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Building car-park entry ramp, blue square sign on textured concrete, no brand. The primary physical sign must read exactly \"주차장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 305904,
+  "sha256": "c262a84e043b4edf2ffadcc8810d23ae5b63790efed10f051f3b6e6528e4e0e6",
+  "image": "assets/street/photo-lesson-transport-047.webp",
+  "originalFile": "exec-cd889f84-4e3a-4c5e-bc36-2babf0dd639c.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

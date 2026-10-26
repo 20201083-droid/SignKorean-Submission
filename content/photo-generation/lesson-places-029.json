@@ -1,0 +1,18 @@
+{
+  "id": "lesson-places-029",
+  "category": "places",
+  "signText": "관광안내소",
+  "scene": "Tourist information kiosk in a public plaza, blue sign with information pictogram",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Tourist information kiosk in a public plaza, blue sign with information pictogram. The primary physical sign must read exactly \"관광안내소\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 264194,
+  "sha256": "d732526faa50076cbd60f675130118e5436b78e7453170565e253de87445a7bb",
+  "image": "assets/street/photo-lesson-places-029.webp",
+  "originalFile": "exec-f6dbfe78-4097-46cb-bc06-5b7b45c03b0e.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

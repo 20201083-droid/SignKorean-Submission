@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-004",
+  "category": "safety",
+  "signText": "촬영 금지",
+  "scene": "Museum gallery entrance with a framed no-photography notice and camera pictogram",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Museum gallery entrance with a framed no-photography notice and camera pictogram. The primary physical sign must read exactly \"촬영 금지\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 200558,
+  "sha256": "226fe505ab6879ca9d84149d80688c497180e31e7ebc4939e350a29b44d23dca",
+  "image": "assets/street/photo-lesson-safety-004.webp",
+  "originalFile": "exec-55867584-021f-4594-b5b4-bf66d026c189.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

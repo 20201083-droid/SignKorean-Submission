@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-007",
+  "category": "transport",
+  "signText": "매표소",
+  "scene": "Railway ticket counter glass window, wall-mounted blue lettering plaque",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Railway ticket counter glass window, wall-mounted blue lettering plaque. The primary physical sign must read exactly \"매표소\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 226962,
+  "sha256": "15e9792cd671b00ba8dae5cb95e715c2d095b94857e896607bfc601dd1ecf889",
+  "image": "assets/street/photo-lesson-transport-007.webp",
+  "originalFile": "exec-48eaddcb-8398-45dc-8917-078a79222790.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

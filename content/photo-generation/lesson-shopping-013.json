@@ -1,0 +1,18 @@
+{
+  "id": "lesson-shopping-013",
+  "category": "shopping",
+  "signText": "전통시장",
+  "scene": "Traditional Korean covered-market entry arch, painted wood and roof beams, no proper names",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Traditional Korean covered-market entry arch, painted wood and roof beams, no proper names. The primary physical sign must read exactly \"전통시장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 422760,
+  "sha256": "ef02161862978d716212a716f19051ed07b2624fbc1e203add4aff7cf6fd8055",
+  "image": "assets/street/photo-lesson-shopping-013.webp",
+  "originalFile": "exec-cd017951-fa26-49ea-b050-d739077cf4f4.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

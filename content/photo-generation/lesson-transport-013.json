@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-013",
+  "category": "transport",
+  "signText": "열차 타는 곳",
+  "scene": "Railway concourse leading to platform stairs, a large blue overhead directional sign with an arrow",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Railway concourse leading to platform stairs, a large blue overhead directional sign with an arrow. The primary physical sign must read exactly \"열차 타는 곳\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 192328,
+  "sha256": "a783c3bb579ade31adfb00a1e963473c5423f4c5fb9f2be9ca8e9f530c28d1a6",
+  "image": "assets/street/photo-lesson-transport-013.webp",
+  "originalFile": "exec-8aa5efdd-9ff6-45f4-8152-5ac58fbcc244.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

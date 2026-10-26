@@ -1,0 +1,18 @@
+{
+  "id": "lesson-food-012",
+  "category": "food",
+  "signText": "떡볶이",
+  "scene": "Tteokbokki takeaway window with a cream and red lightbox, stainless counter and warm steam",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Tteokbokki takeaway window with a cream and red lightbox, stainless counter and warm steam. The primary physical sign must read exactly \"떡볶이\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 160580,
+  "sha256": "55dd2be0d81a2e0f63e3fa2eaaa1be50a6b85c85e8d2b4dacd55906ac41331e3",
+  "image": "assets/street/photo-lesson-food-012.webp",
+  "originalFile": "exec-73a6bf05-3af4-4cde-aca2-073ac6057f8b.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

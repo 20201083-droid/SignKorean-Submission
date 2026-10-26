@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-003",
+  "category": "safety",
+  "signText": "관계자 외 출입 금지",
+  "scene": "Staff-only service corridor door at a public building, clear red-on-white restriction placard",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Staff-only service corridor door at a public building, clear red-on-white restriction placard. The primary physical sign must read exactly \"관계자 외 출입 금지\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 107204,
+  "sha256": "59a18626768a84680db02e5df466e4c3a0ff50e6490149f853728de05cb4b3b7",
+  "image": "assets/street/photo-lesson-safety-003.webp",
+  "originalFile": "exec-883392a4-0890-4b95-9598-a62f6b5b83c4.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

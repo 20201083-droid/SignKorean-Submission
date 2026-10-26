@@ -1,0 +1,18 @@
+{
+  "id": "lesson-places-034",
+  "category": "places",
+  "signText": "미용실",
+  "scene": "Hair salon glass shopfront, simple cream sign, chairs and mirrors inside",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hair salon glass shopfront, simple cream sign, chairs and mirrors inside. The primary physical sign must read exactly \"미용실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 306998,
+  "sha256": "0067e466041b4fac8e32c1b968051ab791b5509a78a3e470d81109d43cb93043",
+  "image": "assets/street/photo-lesson-places-034.webp",
+  "originalFile": "exec-9dab3351-7ee1-48db-a23b-527f951fc2b6.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

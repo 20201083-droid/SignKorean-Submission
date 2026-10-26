@@ -1,0 +1,18 @@
+{
+  "id": "lesson-food-049",
+  "category": "food",
+  "signText": "예약석",
+  "scene": "Small reserved-table tent on a real restaurant wooden table with empty chairs and ceramic place settings",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Small reserved-table tent on a real restaurant wooden table with empty chairs and ceramic place settings. The primary physical sign must read exactly \"예약석\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 203930,
+  "sha256": "de59f0ed25574519b89785c26761f30630b2133f68bd9e2996029a44217d746c",
+  "image": "assets/street/photo-lesson-food-049.webp",
+  "originalFile": "exec-dbb90059-1445-4b42-a61d-69e2ae9ac46d.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

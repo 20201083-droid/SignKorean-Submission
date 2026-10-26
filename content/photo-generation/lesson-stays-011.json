@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-011",
+  "category": "stays",
+  "signText": "캠핑장",
+  "scene": "Campground entry with wood sign beside gravel pitch and distant tents",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Campground entry with wood sign beside gravel pitch and distant tents. The primary physical sign must read exactly \"캠핑장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 624378,
+  "sha256": "ac0ce563724514b6fe79bc50fee7b20cc041079aef80d9175ec2619a08183146",
+  "image": "assets/street/photo-lesson-stays-011.webp",
+  "originalFile": "exec-3db6f30f-5474-417d-930b-eb37a87b12ca.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

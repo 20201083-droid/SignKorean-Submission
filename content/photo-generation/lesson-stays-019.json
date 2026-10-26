@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-019",
+  "category": "stays",
+  "signText": "만실",
+  "scene": "Lodging reception window with a red no-vacancy placard and curtain behind glass",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Lodging reception window with a red no-vacancy placard and curtain behind glass. The primary physical sign must read exactly \"만실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 246334,
+  "sha256": "1a0f32b49d9fa7b0b17f272623a6795a193629dc129751aa7209d8d3584a8a2c",
+  "image": "assets/street/photo-lesson-stays-019.webp",
+  "originalFile": "exec-87e681a8-69ec-4481-9b8a-ea8a4fe5a617.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

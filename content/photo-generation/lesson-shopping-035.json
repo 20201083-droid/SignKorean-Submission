@@ -1,0 +1,18 @@
+{
+  "id": "lesson-shopping-035",
+  "category": "shopping",
+  "signText": "면세 환급",
+  "scene": "Shopping district tax-refund service counter with blue-white framed Korean sign, no invented legal rules",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Shopping district tax-refund service counter with blue-white framed Korean sign, no invented legal rules. The primary physical sign must read exactly \"면세 환급\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 148080,
+  "sha256": "45e29df6fe29216dfe4947de1bd9a6dbd8c9d0d65830483a077b542c671bd1e1",
+  "image": "assets/street/photo-lesson-shopping-035.webp",
+  "originalFile": "exec-296767f9-7ab5-4468-a92d-1c2165c289da.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

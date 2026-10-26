@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-021",
+  "category": "transport",
+  "signText": "버스정류장",
+  "scene": "Urban Korean bus stop shelter on a tree-lined pavement, prominent blue header and blank route panel",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Urban Korean bus stop shelter on a tree-lined pavement, prominent blue header and blank route panel. The primary physical sign must read exactly \"버스정류장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 368456,
+  "sha256": "e10785ae6d48dcf9aa73bde3c7df7d4f65e481ee0bad10571ed8be919f26bf83",
+  "image": "assets/street/photo-lesson-transport-021.webp",
+  "originalFile": "exec-b3d0fefc-59fd-42bb-828b-d2f305a57e4b.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

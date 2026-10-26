@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-004",
+  "category": "stays",
+  "signText": "게스트하우스",
+  "scene": "Small Korean guesthouse entry, pale wood sign and potted plant beside luggage",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Small Korean guesthouse entry, pale wood sign and potted plant beside luggage. The primary physical sign must read exactly \"게스트하우스\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 346554,
+  "sha256": "4352944c1ea82c0852c8c615778d612d559630092ef876a4384b0f5e7517026b",
+  "image": "assets/street/photo-lesson-stays-004.webp",
+  "originalFile": "exec-00fd9b92-03c0-44a2-b1fd-7ab3ba67093a.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

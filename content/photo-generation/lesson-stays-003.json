@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-003",
+  "category": "stays",
+  "signText": "모텔",
+  "scene": "Modest Korean motel exterior at dusk, vertical lightbox and brick facade, no invented business name",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Modest Korean motel exterior at dusk, vertical lightbox and brick facade, no invented business name. The primary physical sign must read exactly \"모텔\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 230040,
+  "sha256": "62404e1fa5614c60d92b6c5d642580f3ca5c4b82ef6eee31eee44e451e7bcafb",
+  "image": "assets/street/photo-lesson-stays-003.webp",
+  "originalFile": "exec-8ace54eb-6d70-4615-9c3d-faed230b5505.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

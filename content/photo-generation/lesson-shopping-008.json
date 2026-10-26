@@ -1,0 +1,18 @@
+{
+  "id": "lesson-shopping-008",
+  "category": "shopping",
+  "signText": "백화점",
+  "scene": "Korean department-store entrance, polished stone facade and large simple metal letters, no brand",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean department-store entrance, polished stone facade and large simple metal letters, no brand. The primary physical sign must read exactly \"백화점\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 327784,
+  "sha256": "bfaabd4ca417be5fdfd2729d54fa3a25926524968d666f3080ea8458964e6f91",
+  "image": "assets/street/photo-lesson-shopping-008.webp",
+  "originalFile": "exec-5970fba9-ff1c-4f1c-a517-0cbfcbe7179a.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

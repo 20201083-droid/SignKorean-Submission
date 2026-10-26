@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-039",
+  "category": "safety",
+  "signText": "대피로",
+  "scene": "Emergency evacuation direction sign on a public-building wall, green arrow and clear Korean text",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Emergency evacuation direction sign on a public-building wall, green arrow and clear Korean text. The primary physical sign must read exactly \"대피로\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 246746,
+  "sha256": "67a9a71e3983f1e7da912ecbd3a65c4722743d93a9f4cca7ee1d843ec3d3bcc0",
+  "image": "assets/street/photo-lesson-safety-039.webp",
+  "originalFile": "exec-3420f03c-1ad8-471f-9f77-d424818efc40.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

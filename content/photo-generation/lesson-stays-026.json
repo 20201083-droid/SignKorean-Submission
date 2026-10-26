@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-026",
+  "category": "stays",
+  "signText": "객실 청소",
+  "scene": "Hotel room cleaning notice beside a housekeeping trolley, clean cream corridor",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel room cleaning notice beside a housekeeping trolley, clean cream corridor. The primary physical sign must read exactly \"객실 청소\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 112890,
+  "sha256": "8f102e507069c44a8fd9e9d3bb83e5f8e6f4c73be8411a5870b681ff32cac40c",
+  "image": "assets/street/photo-lesson-stays-026.webp",
+  "originalFile": "exec-32be49a0-beaa-4cd5-8705-70029a8bf181.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-034",
+  "category": "safety",
+  "signText": "소화기",
+  "scene": "Fire extinguisher mounted against pale corridor wall beneath a large red marker",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Fire extinguisher mounted against pale corridor wall beneath a large red marker. The primary physical sign must read exactly \"소화기\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 157232,
+  "sha256": "56163e44536c39f74749cac3ce0b173d66163646a60ec775448e702248abc603",
+  "image": "assets/street/photo-lesson-safety-034.webp",
+  "originalFile": "exec-9ffc9314-1f3f-4cb4-866b-c15b2a13985c.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

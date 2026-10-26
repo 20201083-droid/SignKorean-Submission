@@ -1,0 +1,18 @@
+{
+  "id": "lesson-food-024",
+  "category": "food",
+  "signText": "족발",
+  "scene": "Korean jokbal restaurant storefront in evening light, warm amber fascia and metal shutters at neighboring shop",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean jokbal restaurant storefront in evening light, warm amber fascia and metal shutters at neighboring shop. The primary physical sign must read exactly \"족발\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 308068,
+  "sha256": "7b101c0045983d2d675649bd9e1b3f55732126d833ef00ec9136a11f22f46fa3",
+  "image": "assets/street/photo-lesson-food-024.webp",
+  "originalFile": "exec-1a171474-fdb8-4deb-b6fd-8de94dd87392.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

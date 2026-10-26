@@ -1,0 +1,18 @@
+{
+  "id": "lesson-food-019",
+  "category": "food",
+  "signText": "냉면",
+  "scene": "Cold noodle restaurant glass entrance, restrained white hanging panel, bright summer daylight",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Cold noodle restaurant glass entrance, restrained white hanging panel, bright summer daylight. The primary physical sign must read exactly \"냉면\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 262882,
+  "sha256": "879aa8e1ca6693501b4600791a42b2273a3d392404c17e7293dce3db58ab5da5",
+  "image": "assets/street/photo-lesson-food-019.webp",
+  "originalFile": "exec-45977fa4-6272-4bfd-ab8e-f1f30de6a087.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

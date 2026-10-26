@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-008",
+  "category": "stays",
+  "signText": "펜션",
+  "scene": "Korean countryside holiday cottage entrance, cream timber sign and gravel path",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean countryside holiday cottage entrance, cream timber sign and gravel path. The primary physical sign must read exactly \"펜션\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 473460,
+  "sha256": "18d1e1032ce036e3cdee29a5684d66ae8669983601a5b4ac9fba72a4c4b7e43e",
+  "image": "assets/street/photo-lesson-stays-008.webp",
+  "originalFile": "exec-d192fae6-1d9e-4ece-9d15-691b6100e6ff.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

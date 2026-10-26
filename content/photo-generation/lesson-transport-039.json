@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-039",
+  "category": "transport",
+  "signText": "수하물 찾는 곳",
+  "scene": "Airport baggage carousel hall with large overhead black wayfinding sign and suitcase pictogram",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Airport baggage carousel hall with large overhead black wayfinding sign and suitcase pictogram. The primary physical sign must read exactly \"수하물 찾는 곳\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 175082,
+  "sha256": "777f35d6138a88f0588812e5c69a2563da0fe3a4df1f781d8f2b91bd60e73f71",
+  "image": "assets/street/photo-lesson-transport-039.webp",
+  "originalFile": "exec-bb1ce3de-c2a2-4468-9f83-d016d8712691.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

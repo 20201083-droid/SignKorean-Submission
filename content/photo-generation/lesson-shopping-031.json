@@ -1,0 +1,18 @@
+{
+  "id": "lesson-shopping-031",
+  "category": "shopping",
+  "signText": "카드 결제",
+  "scene": "Small shop register with an acrylic payment placard and unbranded card reader",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Small shop register with an acrylic payment placard and unbranded card reader. The primary physical sign must read exactly \"카드 결제\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 157350,
+  "sha256": "5535d908d0945d1f2b426d09837b4fc1f07547ce6e22c022d91168126475b102",
+  "image": "assets/street/photo-lesson-shopping-031.webp",
+  "originalFile": "exec-53e86c2f-0818-4e97-aef9-d24d75d96362.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

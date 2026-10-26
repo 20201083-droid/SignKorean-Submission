@@ -1,0 +1,18 @@
+{
+  "id": "lesson-safety-020",
+  "category": "safety",
+  "signText": "추락 주의",
+  "scene": "Public elevated walkway barrier with a yellow caution panel and falling-person pictogram",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Public elevated walkway barrier with a yellow caution panel and falling-person pictogram. The primary physical sign must read exactly \"추락 주의\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 289940,
+  "sha256": "d6f47379d79c64b15a219f21c9740f0eb906ccba7def1cfa9d81a511bd39caa2",
+  "image": "assets/street/photo-lesson-safety-020.webp",
+  "originalFile": "exec-2d919fe0-3638-4b80-be60-7ebeb5ab2d56.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

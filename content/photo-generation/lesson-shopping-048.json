@@ -1,0 +1,18 @@
+{
+  "id": "lesson-shopping-048",
+  "category": "shopping",
+  "signText": "시착실",
+  "scene": "Boutique fitting room entrance, linen curtain and a small wooden wall sign",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Boutique fitting room entrance, linen curtain and a small wooden wall sign. The primary physical sign must read exactly \"시착실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 199790,
+  "sha256": "8a1665ebfcd00161104379a4997a3e79b342a1bda7ef3e3d2dff054cc6cbb822",
+  "image": "assets/street/photo-lesson-shopping-048.webp",
+  "originalFile": "exec-eea05ca3-9455-4548-b7a9-0e72a13916ed.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

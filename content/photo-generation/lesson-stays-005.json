@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-005",
+  "category": "stays",
+  "signText": "호스텔",
+  "scene": "Contemporary hostel reception entrance, teal hanging sign and communal tables inside",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Contemporary hostel reception entrance, teal hanging sign and communal tables inside. The primary physical sign must read exactly \"호스텔\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 266764,
+  "sha256": "9222362b78906405c9b4e9dfa1d3cb72cd5218205ccaabfd878671cf16564daf",
+  "image": "assets/street/photo-lesson-stays-005.webp",
+  "originalFile": "exec-6b2a97bd-3027-4658-900a-a23624080da0.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

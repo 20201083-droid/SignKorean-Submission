@@ -1,0 +1,18 @@
+{
+  "id": "lesson-food-016",
+  "category": "food",
+  "signText": "삼계탕",
+  "scene": "Ginseng chicken soup restaurant entrance with a carved dark wooden sign and stone pots nearby",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Ginseng chicken soup restaurant entrance with a carved dark wooden sign and stone pots nearby. The primary physical sign must read exactly \"삼계탕\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 404068,
+  "sha256": "e544bf702065d5cada7976689314e6b445d5c4bea6d0bfc66b3be00f5fe94494",
+  "image": "assets/street/photo-lesson-food-016.webp",
+  "originalFile": "exec-0f31d098-41be-40da-b8e3-5c312751f95a.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

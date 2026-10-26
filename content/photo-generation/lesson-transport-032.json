@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-032",
+  "category": "transport",
+  "signText": "막차",
+  "scene": "Station concourse information placard announcing last service, white paper in a metal frame, no timetable",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Station concourse information placard announcing last service, white paper in a metal frame, no timetable. The primary physical sign must read exactly \"막차\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 165214,
+  "sha256": "eb55c7b5ddbdeee5e30648243303452016ffc3e496d8c72ef31c12721a11749c",
+  "image": "assets/street/photo-lesson-transport-032.webp",
+  "originalFile": "exec-023edb61-d76c-490b-a856-d0d343bc8e06.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

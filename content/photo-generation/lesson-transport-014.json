@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-014",
+  "category": "transport",
+  "signText": "하차 전용",
+  "scene": "Bus door interior with a clear exit-only sticker on glass",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Bus door interior with a clear exit-only sticker on glass. The primary physical sign must read exactly \"하차 전용\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 159476,
+  "sha256": "d248ea744bfc329963818bba09417144b73b27709b0fd1818247aacfc28c5dba",
+  "image": "assets/street/photo-lesson-transport-014.webp",
+  "originalFile": "exec-aa620605-1b96-4871-b0e2-67670f9a3316.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-025",
+  "category": "transport",
+  "signText": "택시 승강장",
+  "scene": "Taxi waiting bay at a railway forecourt, teal standing sign and blurred unmarked taxis",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Taxi waiting bay at a railway forecourt, teal standing sign and blurred unmarked taxis. The primary physical sign must read exactly \"택시 승강장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 224194,
+  "sha256": "7eea9daa89c1e1d7a7fc5045d431dbf9b7d7d2c8c4a7d95e9e4ca8fe5f87c99f",
+  "image": "assets/street/photo-lesson-transport-025.webp",
+  "originalFile": "exec-e245e443-8b2f-42d4-b0e9-006c8bbeba12.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

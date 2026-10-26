@@ -1,0 +1,18 @@
+{
+  "id": "lesson-transport-006",
+  "category": "transport",
+  "signText": "개찰구",
+  "scene": "Underground station fare gates with a large overhead navy wayfinding panel",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Underground station fare gates with a large overhead navy wayfinding panel. The primary physical sign must read exactly \"개찰구\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 203078,
+  "sha256": "6f331b5bc393a3726aae1d25e1bf7590093f512f03dc1319320a6fbeacff5e8d",
+  "image": "assets/street/photo-lesson-transport-006.webp",
+  "originalFile": "exec-d4394f24-317e-46b5-9ac9-f73e5c269d12.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lesson-stays-031",
+  "category": "stays",
+  "signText": "로비",
+  "scene": "Hotel lobby interior, broad beige wayfinding plaque beside lounge seating",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel lobby interior, broad beige wayfinding plaque beside lounge seating. The primary physical sign must read exactly \"로비\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 221726,
+  "sha256": "bb8aafa7e5bee25a6b253da14521c570447435c902109c81d44714c0efac1284",
+  "image": "assets/street/photo-lesson-stays-031.webp",
+  "originalFile": "exec-e65e75cc-1bec-44d0-a771-b0587882a2a0.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}

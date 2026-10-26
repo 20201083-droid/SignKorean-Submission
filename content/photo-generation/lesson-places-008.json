@@ -1,0 +1,18 @@
+{
+  "id": "lesson-places-008",
+  "category": "places",
+  "signText": "이비인후과",
+  "scene": "ENT clinic entrance in a Korean mixed-use building corridor, clean white and blue door plaque",
+  "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: ENT clinic entrance in a Korean mixed-use building corridor, clean white and blue door plaque. The primary physical sign must read exactly \"이비인후과\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 143464,
+  "sha256": "4dfd0bfb89bd894e623cb86d0749c4a8bca82e18631f8d3fef12d5549b25826f",
+  "image": "assets/street/photo-lesson-places-008.webp",
+  "originalFile": "exec-4a447f97-8770-46a3-9463-89007cfd1ea7.png",
+  "review": {
+    "textVerified": true,
+    "sceneVerified": true,
+    "mobileVerified": false
+  }
+}
