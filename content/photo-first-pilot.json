@@ -1,7 +1,7 @@
 {
   "generationTool": "built-in image_gen",
   "generatedBy": "codex",
-  "userGate": "User will review these 12 before remaining 142. Do not bulk-expand without approval.",
+  "userGate": "User approved all twelve pilot images. Final scope is 120 active photos: preserve 26 baseline + 12 pilot + generate 82 new assets; archive 60 IDs without deleting records.",
   "assets": [
     {
       "id": "lesson-food-010",

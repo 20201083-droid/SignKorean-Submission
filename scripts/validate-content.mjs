@@ -42,7 +42,7 @@ export async function validateCards(cards){
     if(!c.translations?.[l]?.meaning||!c.translations?.[l]?.context)fail(c,'new content translations incomplete');
     if(c.signType!=='everyday_sign'&&(!c.translations?.[l]?.placeType||!c.translations?.[l]?.placeDescription))fail(c,'place description missing '+l);
    }
-   if(!c.audioPath&&c.audioStatus!=='unavailable')fail(c,'explicit audio state required');
+   if(!c.audioPath&&!['unavailable','device_tts'].includes(c.audioStatus))fail(c,'explicit audio state required');
   }else{const b=legacy.get(c.id);if(c.category!==b.category||c.image!==b.image)fail(c,'legacy identity changed');}
   if(c.audioPath){if(!/^assets\/audio\/[a-z0-9/-]+\.mp3$/.test(c.audioPath))fail(c,'unsafe audio path');if(audio.clips[c.id]?.src!==c.audioPath||audio.clips[c.id]?.text!==c.ko)fail(c,'audio must match ID and Korean text');await stat(resolve(root,c.audioPath));}
   if(c.imageSourceType==='learning_recreation'){
@@ -56,9 +56,20 @@ export async function validateCards(cards){
  for(const[id,clip]of Object.entries(audio.clips)){const c=cards.find(c=>c.id===id);if(!c||clip.text!==c.ko)throw Error('Audio text mismatch '+id);const b=await readFile(resolve(root,clip.src));if(createHash('sha256').update(b).digest('hex')!==clip.sha256)throw Error('Audio hash mismatch '+id);}
  return Object.fromEntries(categories.map(cat=>[cat,cards.filter(c=>c.category===cat).length]));
 }
+export function validatePublication(cards){
+ const active=cards.filter(c=>c.contentStatus!=='inactive'),archived=cards.filter(c=>c.contentStatus==='inactive');
+ if(cards.length!==180||active.length!==120||archived.length!==60)throw Error('Publication must preserve 180 IDs, 120 active / 60 archived');
+ for(const category of categories)if(active.filter(c=>c.category===category).length!==20)throw Error('Publication count '+category);
+ for(const card of active){
+  if(card.image.endsWith('.svg')||!['ai_generated','ai_generated_photo','real_photo'].includes(card.imageSourceType))throw Error('Active lesson must be photo-centered '+card.id);
+  if(!/[가-힣]/.test(card.ttsText||''))throw Error('Korean ttsText required '+card.id);
+  if(!card.audioPath&&card.audioStatus!=='device_tts'&&!['ai_generated'].includes(card.imageSourceType))throw Error('Missing native TTS route '+card.id);
+ }
+ return {active:active.length,archived:archived.length,categories:Object.fromEntries(categories.map(c=>[c,active.filter(x=>x.category===c).length]))};
+}
 export async function validateCandidates(cards){
  const {candidates}=JSON.parse(await readFile(resolve(root,'content/candidates.json'),'utf8'));
  const ids=new Set(),texts=new Set();for(const c of candidates){if(ids.has(c.id)||texts.has(normalize(c.signText)))throw Error('Duplicate candidate '+c.id);ids.add(c.id);texts.add(normalize(c.signText));if(!categories.includes(c.category))throw Error('Candidate category');if(c.status==='registered'&&!cards.some(p=>p.id===c.publishedId&&p.category===c.category))throw Error('Unpublished candidate counted '+c.id);if(c.status==='candidate'&&!c.registrationBlockers.length)throw Error('Missing blocker '+c.id);}
  const counts=Object.fromEntries(categories.map(cat=>[cat,candidates.filter(c=>c.category===cat).length]));if(Object.values(counts).some(n=>n<50))throw Error('Candidate goal not met');return {counts,total:candidates.length,pending:candidates.filter(c=>c.status==='candidate').length};
 }
-if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.url){const cards=await loadCatalog();console.log(JSON.stringify({published:await validateCards(cards),candidates:await validateCandidates(cards)},null,2));}
+if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.url){const cards=await loadCatalog();console.log(JSON.stringify({stored:await validateCards(cards),publication:validatePublication(cards),candidates:await validateCandidates(cards)},null,2));}

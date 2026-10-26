@@ -22,3 +22,4 @@ if(!source.includes(marker))throw Error('Expected generated lesson boundary miss
 const lessons=ctx.window.SignKoreanStreet.filter(c=>c.id.startsWith('lesson-'));
 await writeFile(path,source.split(marker)[0]+marker+'\n{const lessons='+JSON.stringify(lessons)+';window.SignKoreanStreet.push(...lessons);window.SignKoreanImageAssets.push(...lessons.map(c=>c.image));}\n');
 console.log('Applied '+pilot.assets.length+' reviewed photo-style assets without changing lesson IDs or teaching fields.');
+if(source.includes('// BEGIN PHOTO FIRST PUBLICATION POLICY'))await import('./activate-photo120.mjs');

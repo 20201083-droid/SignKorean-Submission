@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "target": 120,
+  "perCategory": 20,
+  "preserveBaseline26": true,
+  "preservePilot12": true,
+  "assets": [
+    {
+      "id": "lesson-food-011",
+      "category": "food",
+      "signText": "분식",
+      "scene": "Small Korean snack restaurant on a lived-in brick alley, green enamel fascia, stools glimpsed inside",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Small Korean snack restaurant on a lived-in brick alley, green enamel fascia, stools glimpsed inside. The primary physical sign must read exactly \"분식\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-food-012",
+      "category": "food",
+      "signText": "떡볶이",
+      "scene": "Tteokbokki takeaway window with a cream and red lightbox, stainless counter and warm steam",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Tteokbokki takeaway window with a cream and red lightbox, stainless counter and warm steam. The primary physical sign must read exactly \"떡볶이\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-food-013",
+      "category": "food",
+      "signText": "순대국",
+      "scene": "Traditional soup restaurant exterior at early morning, simple blue awning and steel entrance",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Traditional soup restaurant exterior at early morning, simple blue awning and steel entrance. The primary physical sign must read exactly \"순대국\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-food-016",
+      "category": "food",
+      "signText": "삼계탕",
+      "scene": "Ginseng chicken soup restaurant entrance with a carved dark wooden sign and stone pots nearby",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Ginseng chicken soup restaurant entrance with a carved dark wooden sign and stone pots nearby. The primary physical sign must read exactly \"삼계탕\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-food-019",
+      "category": "food",
+      "signText": "냉면",
+      "scene": "Cold noodle restaurant glass entrance, restrained white hanging panel, bright summer daylight",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Cold noodle restaurant glass entrance, restrained white hanging panel, bright summer daylight. The primary physical sign must read exactly \"냉면\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-food-024",
+      "category": "food",
+      "signText": "족발",
+      "scene": "Korean jokbal restaurant storefront in evening light, warm amber fascia and metal shutters at neighboring shop",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean jokbal restaurant storefront in evening light, warm amber fascia and metal shutters at neighboring shop. The primary physical sign must read exactly \"족발\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-food-045",
+      "category": "food",
+      "signText": "주문하는 곳",
+      "scene": "Coffee counter ordering point, cream paper wall placard with large black lettering beside register",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Coffee counter ordering point, cream paper wall placard with large black lettering beside register. The primary physical sign must read exactly \"주문하는 곳\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-food-046",
+      "category": "food",
+      "signText": "음식 받는 곳",
+      "scene": "Modern food court pickup shelf, overhead charcoal panel and trays, stainless fixtures",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Modern food court pickup shelf, overhead charcoal panel and trays, stainless fixtures. The primary physical sign must read exactly \"음식 받는 곳\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-food-049",
+      "category": "food",
+      "signText": "예약석",
+      "scene": "Small reserved-table tent on a real restaurant wooden table with empty chairs and ceramic place settings",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Small reserved-table tent on a real restaurant wooden table with empty chairs and ceramic place settings. The primary physical sign must read exactly \"예약석\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-004",
+      "category": "transport",
+      "signText": "지하철",
+      "scene": "Korean subway entrance stairs from the sidewalk with a blue overhead station-access sign, no station names or numbers",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean subway entrance stairs from the sidewalk with a blue overhead station-access sign, no station names or numbers. The primary physical sign must read exactly \"지하철\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-006",
+      "category": "transport",
+      "signText": "개찰구",
+      "scene": "Underground station fare gates with a large overhead navy wayfinding panel",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Underground station fare gates with a large overhead navy wayfinding panel. The primary physical sign must read exactly \"개찰구\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-007",
+      "category": "transport",
+      "signText": "매표소",
+      "scene": "Railway ticket counter glass window, wall-mounted blue lettering plaque",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Railway ticket counter glass window, wall-mounted blue lettering plaque. The primary physical sign must read exactly \"매표소\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-008",
+      "category": "transport",
+      "signText": "자동발매기",
+      "scene": "Station ticket vending machine, prominent physical header above blank touchscreen",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Station ticket vending machine, prominent physical header above blank touchscreen. The primary physical sign must read exactly \"자동발매기\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-009",
+      "category": "transport",
+      "signText": "고객안내센터",
+      "scene": "Glass-fronted railway passenger help counter, wide cream panel",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Glass-fronted railway passenger help counter, wide cream panel. The primary physical sign must read exactly \"고객안내센터\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-013",
+      "category": "transport",
+      "signText": "열차 타는 곳",
+      "scene": "Railway concourse leading to platform stairs, a large blue overhead directional sign with an arrow",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Railway concourse leading to platform stairs, a large blue overhead directional sign with an arrow. The primary physical sign must read exactly \"열차 타는 곳\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-014",
+      "category": "transport",
+      "signText": "하차 전용",
+      "scene": "Bus door interior with a clear exit-only sticker on glass",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Bus door interior with a clear exit-only sticker on glass. The primary physical sign must read exactly \"하차 전용\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-021",
+      "category": "transport",
+      "signText": "버스정류장",
+      "scene": "Urban Korean bus stop shelter on a tree-lined pavement, prominent blue header and blank route panel",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Urban Korean bus stop shelter on a tree-lined pavement, prominent blue header and blank route panel. The primary physical sign must read exactly \"버스정류장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-024",
+      "category": "transport",
+      "signText": "공항버스",
+      "scene": "Airport coach stop by a terminal road, large dark blue sign, luggage silhouette",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Airport coach stop by a terminal road, large dark blue sign, luggage silhouette. The primary physical sign must read exactly \"공항버스\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-025",
+      "category": "transport",
+      "signText": "택시 승강장",
+      "scene": "Taxi waiting bay at a railway forecourt, teal standing sign and blurred unmarked taxis",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Taxi waiting bay at a railway forecourt, teal standing sign and blurred unmarked taxis. The primary physical sign must read exactly \"택시 승강장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-032",
+      "category": "transport",
+      "signText": "막차",
+      "scene": "Station concourse information placard announcing last service, white paper in a metal frame, no timetable",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Station concourse information placard announcing last service, white paper in a metal frame, no timetable. The primary physical sign must read exactly \"막차\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-033",
+      "category": "transport",
+      "signText": "국내선",
+      "scene": "Airport domestic departures corridor with a large overhead charcoal sign",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Airport domestic departures corridor with a large overhead charcoal sign. The primary physical sign must read exactly \"국내선\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-034",
+      "category": "transport",
+      "signText": "국제선",
+      "scene": "Airport international terminal entrance with a broad overhead panel and trolley nearby",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Airport international terminal entrance with a broad overhead panel and trolley nearby. The primary physical sign must read exactly \"국제선\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-039",
+      "category": "transport",
+      "signText": "수하물 찾는 곳",
+      "scene": "Airport baggage carousel hall with large overhead black wayfinding sign and suitcase pictogram",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Airport baggage carousel hall with large overhead black wayfinding sign and suitcase pictogram. The primary physical sign must read exactly \"수하물 찾는 곳\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-transport-047",
+      "category": "transport",
+      "signText": "주차장",
+      "scene": "Building car-park entry ramp, blue square sign on textured concrete, no brand",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Building car-park entry ramp, blue square sign on textured concrete, no brand. The primary physical sign must read exactly \"주차장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-008",
+      "category": "shopping",
+      "signText": "백화점",
+      "scene": "Korean department-store entrance, polished stone facade and large simple metal letters, no brand",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean department-store entrance, polished stone facade and large simple metal letters, no brand. The primary physical sign must read exactly \"백화점\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-010",
+      "category": "shopping",
+      "signText": "면세점",
+      "scene": "Airport duty-free retail entrance, cream fascia and shelves out of focus, no products with readable brands",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Airport duty-free retail entrance, cream fascia and shelves out of focus, no products with readable brands. The primary physical sign must read exactly \"면세점\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-011",
+      "category": "shopping",
+      "signText": "마트",
+      "scene": "Neighborhood grocery exterior, green fascia, stacked produce crates and glass doors",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Neighborhood grocery exterior, green fascia, stacked produce crates and glass doors. The primary physical sign must read exactly \"마트\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-013",
+      "category": "shopping",
+      "signText": "전통시장",
+      "scene": "Traditional Korean covered-market entry arch, painted wood and roof beams, no proper names",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Traditional Korean covered-market entry arch, painted wood and roof beams, no proper names. The primary physical sign must read exactly \"전통시장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-014",
+      "category": "shopping",
+      "signText": "문구점",
+      "scene": "Small stationery shop exterior, yellow projecting sign, notebooks and pencils behind glass",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Small stationery shop exterior, yellow projecting sign, notebooks and pencils behind glass. The primary physical sign must read exactly \"문구점\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-016",
+      "category": "shopping",
+      "signText": "안경점",
+      "scene": "Optical store glass entrance, navy fascia and eyeglass pictogram, frames visible indoors",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Optical store glass entrance, navy fascia and eyeglass pictogram, frames visible indoors. The primary physical sign must read exactly \"안경점\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-017",
+      "category": "shopping",
+      "signText": "꽃집",
+      "scene": "Neighborhood florist shop with a cream wood sign, buckets of seasonal flowers outdoors",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Neighborhood florist shop with a cream wood sign, buckets of seasonal flowers outdoors. The primary physical sign must read exactly \"꽃집\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-031",
+      "category": "shopping",
+      "signText": "카드 결제",
+      "scene": "Small shop register with an acrylic payment placard and unbranded card reader",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Small shop register with an acrylic payment placard and unbranded card reader. The primary physical sign must read exactly \"카드 결제\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-035",
+      "category": "shopping",
+      "signText": "면세 환급",
+      "scene": "Shopping district tax-refund service counter with blue-white framed Korean sign, no invented legal rules",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Shopping district tax-refund service counter with blue-white framed Korean sign, no invented legal rules. The primary physical sign must read exactly \"면세 환급\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-042",
+      "category": "shopping",
+      "signText": "할인",
+      "scene": "Clothing-store window sale poster in coral red, hanging garments, no percentages or extra text",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Clothing-store window sale poster in coral red, hanging garments, no percentages or extra text. The primary physical sign must read exactly \"할인\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-shopping-048",
+      "category": "shopping",
+      "signText": "시착실",
+      "scene": "Boutique fitting room entrance, linen curtain and a small wooden wall sign",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Boutique fitting room entrance, linen curtain and a small wooden wall sign. The primary physical sign must read exactly \"시착실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-002",
+      "category": "stays",
+      "signText": "호텔",
+      "scene": "Hotel entrance in a modern Korean street, brushed metal letters above glass doors and stone facade, no brand",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel entrance in a modern Korean street, brushed metal letters above glass doors and stone facade, no brand. The primary physical sign must read exactly \"호텔\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-003",
+      "category": "stays",
+      "signText": "모텔",
+      "scene": "Modest Korean motel exterior at dusk, vertical lightbox and brick facade, no invented business name",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Modest Korean motel exterior at dusk, vertical lightbox and brick facade, no invented business name. The primary physical sign must read exactly \"모텔\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-004",
+      "category": "stays",
+      "signText": "게스트하우스",
+      "scene": "Small Korean guesthouse entry, pale wood sign and potted plant beside luggage",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Small Korean guesthouse entry, pale wood sign and potted plant beside luggage. The primary physical sign must read exactly \"게스트하우스\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-005",
+      "category": "stays",
+      "signText": "호스텔",
+      "scene": "Contemporary hostel reception entrance, teal hanging sign and communal tables inside",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Contemporary hostel reception entrance, teal hanging sign and communal tables inside. The primary physical sign must read exactly \"호스텔\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-007",
+      "category": "stays",
+      "signText": "민박",
+      "scene": "Rural Korean homestay gate, simple hand-painted wooden panel and tiled low wall",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Rural Korean homestay gate, simple hand-painted wooden panel and tiled low wall. The primary physical sign must read exactly \"민박\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-008",
+      "category": "stays",
+      "signText": "펜션",
+      "scene": "Korean countryside holiday cottage entrance, cream timber sign and gravel path",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean countryside holiday cottage entrance, cream timber sign and gravel path. The primary physical sign must read exactly \"펜션\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-010",
+      "category": "stays",
+      "signText": "한옥스테이",
+      "scene": "Traditional hanok guest-stay gate, dark wood plaque under tiled eaves",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Traditional hanok guest-stay gate, dark wood plaque under tiled eaves. The primary physical sign must read exactly \"한옥스테이\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-011",
+      "category": "stays",
+      "signText": "캠핑장",
+      "scene": "Campground entry with wood sign beside gravel pitch and distant tents",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Campground entry with wood sign beside gravel pitch and distant tents. The primary physical sign must read exactly \"캠핑장\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-014",
+      "category": "stays",
+      "signText": "프런트",
+      "scene": "Hotel reception desk, black wall lettering above unbranded wooden counter",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel reception desk, black wall lettering above unbranded wooden counter. The primary physical sign must read exactly \"프런트\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-016",
+      "category": "stays",
+      "signText": "체크아웃",
+      "scene": "Hotel checkout counter with small freestanding clear acrylic sign, key-card tray",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel checkout counter with small freestanding clear acrylic sign, key-card tray. The primary physical sign must read exactly \"체크아웃\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-017",
+      "category": "stays",
+      "signText": "객실",
+      "scene": "Hotel guest-room hallway, large wall-mounted wayfinding panel, no room numbers",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel guest-room hallway, large wall-mounted wayfinding panel, no room numbers. The primary physical sign must read exactly \"객실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-019",
+      "category": "stays",
+      "signText": "만실",
+      "scene": "Lodging reception window with a red no-vacancy placard and curtain behind glass",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Lodging reception window with a red no-vacancy placard and curtain behind glass. The primary physical sign must read exactly \"만실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-024",
+      "category": "stays",
+      "signText": "조식",
+      "scene": "Hotel breakfast dining-room entrance, wood-framed sign, buffet out of focus",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel breakfast dining-room entrance, wood-framed sign, buffet out of focus. The primary physical sign must read exactly \"조식\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-026",
+      "category": "stays",
+      "signText": "객실 청소",
+      "scene": "Hotel room cleaning notice beside a housekeeping trolley, clean cream corridor",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel room cleaning notice beside a housekeeping trolley, clean cream corridor. The primary physical sign must read exactly \"객실 청소\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-027",
+      "category": "stays",
+      "signText": "짐 보관",
+      "scene": "Hotel luggage storage corner, blue framed sign and grouped suitcases",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel luggage storage corner, blue framed sign and grouped suitcases. The primary physical sign must read exactly \"짐 보관\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-028",
+      "category": "stays",
+      "signText": "키 반납",
+      "scene": "Hotel key-return tray on counter with a neat black-on-white placard",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel key-return tray on counter with a neat black-on-white placard. The primary physical sign must read exactly \"키 반납\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-stays-031",
+      "category": "stays",
+      "signText": "로비",
+      "scene": "Hotel lobby interior, broad beige wayfinding plaque beside lounge seating",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hotel lobby interior, broad beige wayfinding plaque beside lounge seating. The primary physical sign must read exactly \"로비\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-004",
+      "category": "places",
+      "signText": "병원",
+      "scene": "Korean local hospital entrance, large blue fascia and glass doors, no physician names",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean local hospital entrance, large blue fascia and glass doors, no physician names. The primary physical sign must read exactly \"병원\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-008",
+      "category": "places",
+      "signText": "이비인후과",
+      "scene": "ENT clinic entrance in a Korean mixed-use building corridor, clean white and blue door plaque",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: ENT clinic entrance in a Korean mixed-use building corridor, clean white and blue door plaque. The primary physical sign must read exactly \"이비인후과\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-010",
+      "category": "places",
+      "signText": "치과",
+      "scene": "Dental clinic doorway, white wall sign with tooth pictogram and frosted glass",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Dental clinic doorway, white wall sign with tooth pictogram and frosted glass. The primary physical sign must read exactly \"치과\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-013",
+      "category": "places",
+      "signText": "한의원",
+      "scene": "Traditional Korean medicine clinic entrance, dark wood sign and subtle lattice door",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Traditional Korean medicine clinic entrance, dark wood sign and subtle lattice door. The primary physical sign must read exactly \"한의원\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-015",
+      "category": "places",
+      "signText": "응급실",
+      "scene": "Emergency department entrance canopy, strong red sign with no hospital name",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Emergency department entrance canopy, strong red sign with no hospital name. The primary physical sign must read exactly \"응급실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-019",
+      "category": "places",
+      "signText": "도서관",
+      "scene": "Public library entrance, large wood and cream sign, shelves behind glass",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Public library entrance, large wood and cream sign, shelves behind glass. The primary physical sign must read exactly \"도서관\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-020",
+      "category": "places",
+      "signText": "박물관",
+      "scene": "Museum entry lobby, restrained bronze letters on pale stone wall",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Museum entry lobby, restrained bronze letters on pale stone wall. The primary physical sign must read exactly \"박물관\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-021",
+      "category": "places",
+      "signText": "미술관",
+      "scene": "Art museum entrance, white metal sign and contemporary concrete facade",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Art museum entrance, white metal sign and contemporary concrete facade. The primary physical sign must read exactly \"미술관\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-023",
+      "category": "places",
+      "signText": "영화관",
+      "scene": "Cinema entrance corridor, dark red overhead panel, blank poster frames",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Cinema entrance corridor, dark red overhead panel, blank poster frames. The primary physical sign must read exactly \"영화관\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-029",
+      "category": "places",
+      "signText": "관광안내소",
+      "scene": "Tourist information kiosk in a public plaza, blue sign with information pictogram",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Tourist information kiosk in a public plaza, blue sign with information pictogram. The primary physical sign must read exactly \"관광안내소\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-031",
+      "category": "places",
+      "signText": "편의점",
+      "scene": "Neighborhood convenience store at twilight, neutral green-white fascia, no brand names",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Neighborhood convenience store at twilight, neutral green-white fascia, no brand names. The primary physical sign must read exactly \"편의점\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-032",
+      "category": "places",
+      "signText": "세탁소",
+      "scene": "Korean laundry storefront with blue vinyl lettering and washing machines inside",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean laundry storefront with blue vinyl lettering and washing machines inside. The primary physical sign must read exactly \"세탁소\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-034",
+      "category": "places",
+      "signText": "미용실",
+      "scene": "Hair salon glass shopfront, simple cream sign, chairs and mirrors inside",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hair salon glass shopfront, simple cream sign, chairs and mirrors inside. The primary physical sign must read exactly \"미용실\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-places-039",
+      "category": "places",
+      "signText": "PC방",
+      "scene": "Korean PC gaming cafe entrance below street level, modest purple lightbox and stairs, no game logos",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean PC gaming cafe entrance below street level, modest purple lightbox and stairs, no game logos. The primary physical sign must read exactly \"PC방\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-003",
+      "category": "safety",
+      "signText": "관계자 외 출입 금지",
+      "scene": "Staff-only service corridor door at a public building, clear red-on-white restriction placard",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Staff-only service corridor door at a public building, clear red-on-white restriction placard. The primary physical sign must read exactly \"관계자 외 출입 금지\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-004",
+      "category": "safety",
+      "signText": "촬영 금지",
+      "scene": "Museum gallery entrance with a framed no-photography notice and camera pictogram",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Museum gallery entrance with a framed no-photography notice and camera pictogram. The primary physical sign must read exactly \"촬영 금지\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-005",
+      "category": "safety",
+      "signText": "음식물 반입 금지",
+      "scene": "Public exhibition entry with a black-and-white food restriction placard and crossed cup pictogram",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Public exhibition entry with a black-and-white food restriction placard and crossed cup pictogram. The primary physical sign must read exactly \"음식물 반입 금지\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-008",
+      "category": "safety",
+      "signText": "취사 금지",
+      "scene": "Park picnic-area notice fixed to timber post, no-cooking pictogram, trees behind",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Park picnic-area notice fixed to timber post, no-cooking pictogram, trees behind. The primary physical sign must read exactly \"취사 금지\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-010",
+      "category": "safety",
+      "signText": "주차 금지",
+      "scene": "Korean building driveway with a prominent red-and-blue no-parking sign, concrete pavement",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Korean building driveway with a prominent red-and-blue no-parking sign, concrete pavement. The primary physical sign must read exactly \"주차 금지\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-014",
+      "category": "safety",
+      "signText": "일방통행",
+      "scene": "One-way urban side street with a blue arrow traffic sign and exact Korean label",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: One-way urban side street with a blue arrow traffic sign and exact Korean label. The primary physical sign must read exactly \"일방통행\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-015",
+      "category": "safety",
+      "signText": "보행자 전용",
+      "scene": "Pedestrian-only walkway entrance with a white-blue sign and walking pictogram",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Pedestrian-only walkway entrance with a white-blue sign and walking pictogram. The primary physical sign must read exactly \"보행자 전용\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-018",
+      "category": "safety",
+      "signText": "머리 조심",
+      "scene": "Low ceiling at a stairwell entry with yellow-black caution strip and head-warning sign",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Low ceiling at a stairwell entry with yellow-black caution strip and head-warning sign. The primary physical sign must read exactly \"머리 조심\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-019",
+      "category": "safety",
+      "signText": "손 끼임 주의",
+      "scene": "Sliding entrance door with a yellow pinch-warning sticker, close but not cropped",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Sliding entrance door with a yellow pinch-warning sticker, close but not cropped. The primary physical sign must read exactly \"손 끼임 주의\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-020",
+      "category": "safety",
+      "signText": "추락 주의",
+      "scene": "Public elevated walkway barrier with a yellow caution panel and falling-person pictogram",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Public elevated walkway barrier with a yellow caution panel and falling-person pictogram. The primary physical sign must read exactly \"추락 주의\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-022",
+      "category": "safety",
+      "signText": "고압전기",
+      "scene": "Locked electrical utility enclosure with a yellow high-voltage sign and lightning pictogram",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Locked electrical utility enclosure with a yellow high-voltage sign and lightning pictogram. The primary physical sign must read exactly \"고압전기\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-024",
+      "category": "safety",
+      "signText": "화상 주의",
+      "scene": "Hot-water dispenser safety placard with red caution symbol, clean cafeteria counter",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Hot-water dispenser safety placard with red caution symbol, clean cafeteria counter. The primary physical sign must read exactly \"화상 주의\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-025",
+      "category": "safety",
+      "signText": "공사 중",
+      "scene": "Construction-site temporary fence with an orange notice panel and distant scaffolding",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Construction-site temporary fence with an orange notice panel and distant scaffolding. The primary physical sign must read exactly \"공사 중\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-034",
+      "category": "safety",
+      "signText": "소화기",
+      "scene": "Fire extinguisher mounted against pale corridor wall beneath a large red marker",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Fire extinguisher mounted against pale corridor wall beneath a large red marker. The primary physical sign must read exactly \"소화기\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-039",
+      "category": "safety",
+      "signText": "대피로",
+      "scene": "Emergency evacuation direction sign on a public-building wall, green arrow and clear Korean text",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Emergency evacuation direction sign on a public-building wall, green arrow and clear Korean text. The primary physical sign must read exactly \"대피로\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    },
+    {
+      "id": "lesson-safety-042",
+      "category": "safety",
+      "signText": "자동심장충격기",
+      "scene": "Public-building AED cabinet, large white-red header and heart/lightning symbol, no brand",
+      "prompt": "Use case: photorealistic-natural. Asset: portrait 1024x1536 learning scene for SignKorean. Create a photorealistic fictional Korean environment: Public-building AED cabinet, large white-red header and heart/lightning symbol, no brand. The primary physical sign must read exactly \"자동심장충격기\" in large correct Korean type, no extra characters; preserve spaces. Show the complete sign unobstructed at least 40% of image width, near the central area, with enough authentic surroundings to understand the place or situation. Real material texture, natural light and believable perspective, documentary smartphone photography. Not an illustration, vector, 3D render, poster-only word card or app screenshot. No real business identity, verified-location claim, logos, English answer translation, decorative text or watermark; other writing absent or defocused. Korean lettering must remain legible on a 320px-wide screen. This is an AI-generated teaching scene, not a real documentary photograph."
+    }
+  ]
+}
