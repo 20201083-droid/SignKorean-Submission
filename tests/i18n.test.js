@@ -73,7 +73,7 @@ test('language changes during Meaning preserve session, ratings, Undo, bookmarks
 test('every card renders its selected-language meaning and optional teaching sections without revealing answers first',()=>{
  for(const language of ['ja','zh-Hans','ko']){
   const h=harness({seed:{onboardDone:true,language}});
-  for(const card of h.ctx.window.SignKoreanStreet){
+  for(const card of h.ctx.window.SignKoreanStreet.filter(c=>c.contentStatus!=='inactive')){
    h.click('category',card.category||({takeout:'food',open:'food',self:'food',exit:'transport',transfer:'transport',pharmacy:'places',entrance:'stays',unmanned:'shopping','no-smoking':'safety','no-entry':'safety','sold-out':'shopping'})[card.id]);
    h.click('study-card',card.id);
    if(h.data().session.items[0].id!==card.id)h.click('replace-session');

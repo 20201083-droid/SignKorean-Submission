@@ -6,7 +6,7 @@ test('301 distinct plans distinguish published cards from pending candidates; ea
  const actual=await validateCards(cards);assert.equal(Object.values(actual).reduce((a,b)=>a+b,0),cards.length);
  const plans=await validateCandidates(cards);assert.equal(plans.total,301);assert.equal(plans.pending,301-cards.length);
  assert.ok(Object.values(plans.counts).every(n=>n>=50));
- const card=cards.find(c=>c.id==='real-restroom');assert.equal(card.audioStatus,'unavailable');
+ const card=cards.find(c=>c.id==='real-restroom');assert.equal(card.audioStatus,'device_tts');
  assert.equal(card.translations.en.meaning,'Restroom');assert.equal(card.translations.ja.meaning,'トイレ');assert.equal(card.translations['zh-Hans'].meaning,'洗手间');
 });
 test('publication validation rejects duplicate IDs/text, missing images, translations and review evidence',async()=>{

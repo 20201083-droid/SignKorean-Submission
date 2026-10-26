@@ -56,8 +56,8 @@ test('category list hides meanings, separates total from ready counts and opens 
   const history=['takeout','open'].map(id=>({id,rating:'known',retry:false,at:new Date().toISOString()}));
   const h=harness({seed:{onboardDone:true,events:history,due:{takeout:'2099-01-01',open:'2099-01-01'},saved:['takeout']}});
   h.click('category','food');
-  assert.match(h.app.innerHTML,/<strong>30<\/strong> total signs/);
-  assert.match(h.app.innerHTML,/<strong>28<\/strong> ready today/);
+  assert.match(h.app.innerHTML,/<strong>20<\/strong> total signs/);
+  assert.match(h.app.innerHTML,/<strong>18<\/strong> ready today/);
   assert.match(h.app.innerHTML,/Study 10 ready signs/);
   assert.doesNotMatch(h.app.innerHTML,/Takeout \/ to go|Open for business|Knife-cut noodle soup|Restaurant serving/);
   assert.doesNotMatch(h.app.innerHTML,/data-action="detail"/);
@@ -141,7 +141,7 @@ test('real Korean place signs join their own situation and place groups without 
   }
   const h=harness({seed:{onboardDone:true}});
   h.click('category','type:place_culture');
-  const places=h.ctx.window.SignKoreanStreet.filter(c=>c.signType==='place_culture').length;
+  const places=h.ctx.window.SignKoreanStreet.filter(c=>c.contentStatus!=='inactive'&&c.signType==='place_culture').length;
   assert.ok(h.app.innerHTML.includes(`<strong>${places}</strong> total signs`));
   assert.match(h.app.innerHTML,/Study 10 ready signs/);
 });
@@ -197,16 +197,16 @@ test('real-photo attribution and license links are accessible from Meaning, card
 });
 test('300-card in-memory scale fixture keeps ten-card sessions and lazy category thumbnails',()=>{
  const h=harness({seed:{onboardDone:true,saved:['takeout']},mutate(w){const base=w.SignKoreanStreet[0];for(let i=0;i<300;i++)w.SignKoreanStreet.push({...base,id:'scale-'+i,ko:'검수용'+i,category:'food'});}});
- h.click('category','food');assert.match(h.app.innerHTML,/<strong>330<\/strong> total signs/);
+ h.click('category','food');assert.match(h.app.innerHTML,/<strong>320<\/strong> total signs/);
  assert.match(h.app.innerHTML,/loading="lazy"/);assert.doesNotMatch(h.app.innerHTML,/loading="eager"/);
  h.click('start-category');assert.equal(h.data().session.targetIds.length,10);assert.deepEqual(h.data().saved,['takeout']);
 });
 
-test('each 30-card category completes three disjoint ten-card sessions without losing stored history',()=>{
+test('each 20-card category completes two disjoint ten-card sessions without losing stored history',()=>{
  for(const category of ['food','transport','shopping','stays','places','safety']){
   const h=harness({seed:{onboardDone:true,saved:['takeout'],events:[],due:{},streaks:{}}});
   const seen=new Set();
-  for(let batch=0;batch<3;batch++){
+  for(let batch=0;batch<2;batch++){
    h.click('category',category);h.click('start-category');
    const ids=h.data().session.targetIds;
    assert.equal(ids.length,10,category+' batch '+batch);
@@ -216,14 +216,14 @@ test('each 30-card category completes three disjoint ten-card sessions without l
    assert.equal(h.data().events.filter(e=>!e.retry).length,(batch+1)*10);
    assert.deepEqual(h.data().saved,['takeout']);
   }
-  assert.equal(seen.size,30);h.click('category',category);
+  assert.equal(seen.size,20);h.click('category',category);
   assert.match(h.app.innerHTML,/<strong>0<\/strong> ready today/);
  }
 });
 
 test('every recreated lesson opens Meaning, records Next, restores Undo and supports bookmarking',()=>{
  const h=harness({seed:{onboardDone:true,saved:['takeout'],events:[],due:{}}});
- for(const card of h.ctx.window.SignKoreanStreet.filter(c=>['learning_recreation','ai_generated_photo'].includes(c.imageSourceType))){
+ for(const card of h.ctx.window.SignKoreanStreet.filter(c=>c.contentStatus!=='inactive'&&['learning_recreation','ai_generated_photo'].includes(c.imageSourceType))){
   h.click('category',card.category);h.click('study-card',card.id);
   if(h.data().session.items[0].id!==card.id)h.click('replace-session');
   assert.equal(h.data().session.items[0].id,card.id);
@@ -242,4 +242,18 @@ test('every recreated lesson opens Meaning, records Next, restores Undo and supp
   assert.ok(h.data().saved.includes('takeout'));
   h.click('leave-session');
  }
+});
+test('archived cards retain bookmarks, ratings, due dates and the untouched original session snapshot',()=>{
+ const retired='lesson-food-014',session={category:'food',items:[{id:'takeout',retry:false},{id:retired,retry:false},{id:'open',retry:false}],targetIds:['takeout',retired,'open'],index:1,ratings:{takeout:'known'},startedAt:'2026-10-26'};
+ const seed={onboardDone:true,language:'ko',saved:[retired,'takeout'],events:[{id:retired,rating:'again',at:'2026-10-25'}],due:{[retired]:'2026-10-27'},streaks:{[retired]:2},session};
+ const h=harness({seed}),after=h.data();
+ for(const field of ['saved','events','due','streaks'])assert.deepEqual(after[field],seed[field]);
+ assert.deepEqual(after.archivedSessions[0].session,session);
+ assert.deepEqual(after.session.targetIds,['takeout','open']);assert.equal(after.session.index,1);
+ h.click('saved');assert.doesNotMatch(h.app.innerHTML,/설렁탕/);assert.match(h.app.innerHTML,/포장/);
+ const reload=harness({seed:after});assert.equal(reload.data().archivedSessions.length,1);
+ for(const lang of ['en','ja','zh-Hans'])reload.click('set-language',lang);
+ for(const field of ['saved','events','due','streaks'])assert.deepEqual(reload.data()[field],seed[field]);
+ const preview=harness({preview:true,seed}),before=JSON.stringify([...preview.store.entries()]);preview.click('rate-known');
+ assert.equal(JSON.stringify([...preview.store.entries()]),before);
 });

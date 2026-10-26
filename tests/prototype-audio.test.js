@@ -38,7 +38,7 @@ function harness(options = {}) {
   }
   const context = {
     document:{getElementById:id=>nodes[id]||element(), addEventListener(){}},
-    window:{Audio:AudioMock, SignKoreanAudio:{provider:'typecast', voiceName:'은경', source:'api-page', generated_by:'codex', clips:options.clips??clips}, SignKoreanGeminiAudio:{provider:'gemini',voiceName:'Sulafat',clips:options.geminiClips??{}}, addEventListener(name, handler){windowEvents[name]=handler;}},
+    window:{Capacitor:options.native?{getPlatform:()=>"android",Plugins:{KoreanTts:options.native}}:undefined, Audio:AudioMock, SignKoreanAudio:{provider:'typecast', voiceName:'은경', source:'api-page', generated_by:'codex', clips:options.clips??clips}, SignKoreanGeminiAudio:{provider:'gemini',voiceName:'Sulafat',clips:options.geminiClips??{}}, addEventListener(name, handler){windowEvents[name]=handler;}},
     navigator:{onLine:true},
     localStorage:{getItem:key=>store.get(key)||null, setItem:(key,value)=>store.set(key,value), removeItem:key=>store.delete(key)},
     performance:{now:()=>0}, setTimeout(fn, delay){if(delay<1000)fn(); return 1;}, clearTimeout(){}, console, Date, URL
@@ -82,7 +82,7 @@ test('downloaded audio loads, plays, buffers and ends with accessible button sta
 test('missing or mismatched clips never use a different voice', () => {
   for(const manifestClips of [{}, {takeout:{text:'wrong text',src:'assets/audio/eunkyeong/takeout.mp3'}}]){
     const h = harness({clips:manifestClips});
-    assert.match(h.listen.attributes['aria-label'], /audio not downloaded/);
+    assert.match(h.listen.attributes['aria-label'], /Audio unavailable/);
     h.click('speak', {id:'takeout'});
     assert.equal(h.audios.length, 0);
     assert.match(h.toast.innerHTML, /은경 audio has not been downloaded/);
@@ -207,7 +207,76 @@ test('new real-photo cards without dedicated clips never play a previous or simi
     assert.match(h.listen.attributes['aria-label'],/audio not downloaded|Audio unavailable/);
     h.click('speak',{id});
     assert.equal(h.audios.length,1,'no Audio object may be constructed for missing content');
-    assert.match(h.toast.innerHTML,/audio has not been downloaded|Audio unavailable/);
+    assert.match(h.toast.innerHTML,/audio has not been downloaded|Audio unavailable|Android app/);
   }
   assert.equal(original.pauseCalls,1);
+});
+const tick=()=>new Promise(resolve=>setImmediate(resolve));
+function deviceMock(status={available:true,offline:true,language:'ko-KR'}){
+  const calls=[];let resolveSpeech,rejectSpeech;
+  return {calls,status:async()=>status,
+    speak(options){calls.push(['speak',options]);return new Promise((resolve,reject)=>{resolveSpeech=resolve;rejectSpeech=reject;});},
+    stop(){calls.push(['stop']);rejectSpeech?.(new Error('CANCELLED'));return Promise.resolve();},
+    openSettings:async()=>calls.push(['settings']),
+    finish(){resolveSpeech?.();}};
+}
+test('native Android TTS speaks Korean brand names, while existing MP3 remains first priority',async()=>{
+  const native=deviceMock(),h=harness({native});await tick();
+  h.click('speak',{id:'takeout'});assert.equal(h.audios.length,1);assert.equal(native.calls.length,0);
+  h.click('detail',{value:'real-daiso'});h.click('speak',{id:'real-daiso'});await tick();
+  assert.equal(native.calls.find(c=>c[0]==='speak')[1].text,'다이소');
+  assert.match(h.listen.innerHTML,/Stop/);native.finish();await tick();
+  assert.match(h.listen.innerHTML,/Listen/);
+});
+test('native TTS cancels pending status on navigation, avoiding stale speech',async()=>{
+  let release;const native=deviceMock();native.status=()=>new Promise(r=>{release=r;});
+  const h=harness({native});h.click('detail',{value:'real-daiso'});h.click('speak',{id:'real-daiso'});
+  h.click('tab',{value:'home'});release({available:true,offline:true});await tick();
+  assert.equal(native.calls.filter(c=>c[0]==='speak').length,0);
+  assert.ok(native.calls.some(c=>c[0]==='stop'));
+});
+test('native TTS stops on repeated tap, language change, Undo and card navigation without overlap',async()=>{
+  const native=deviceMock(),h=harness({native});await tick();
+  h.click('detail',{value:'real-daiso'});h.click('speak',{id:'real-daiso'});await tick();
+  h.click('speak',{id:'real-daiso'});await tick();assert.match(h.listen.innerHTML,/Listen/);
+  h.click('speak',{id:'real-daiso'});await tick();h.click('set-language',{value:'ja'});await tick();
+  assert.equal(native.calls.filter(c=>c[0]==='speak').length,2);
+  assert.ok(native.calls.filter(c=>c[0]==='stop').length>=2);
+  assert.equal(h.audios.length,0);
+});
+test('missing Korean voice data and online-only voices offline show honest errors',async()=>{
+  for(const status of [{available:false,reason:'KOREAN_DATA_MISSING'},{available:true,offline:false}]){
+    const native=deviceMock(status),h=harness({native});await tick();h.context.navigator.onLine=false;
+    h.click('detail',{value:'real-daiso'});h.click('speak',{id:'real-daiso'});await tick();
+    assert.equal(native.calls.filter(c=>c[0]==='speak').length,0);
+    assert.match(h.toast.innerHTML,/Install a Korean|internet connection/);
+    assert.equal(h.listen.attributes['aria-pressed'],'false');
+  }
+});
+test('native synthesis failures restore idle UI and allow retry; no Web Speech API fallback',async()=>{
+  const native=deviceMock();native.speak=async()=>{throw Error('SYNTHESIS_FAILED');};
+  const h=harness({native});await tick();h.click('detail',{value:'real-daiso'});
+  h.click('speak',{id:'real-daiso'});await tick();
+  assert.match(h.toast.innerHTML,/Korean pronunciation failed/);assert.equal(h.listen.attributes['aria-pressed'],'false');
+  h.click('speak',{id:'real-daiso'});await tick();assert.equal(h.listen.attributes['aria-busy'],'false');
+  assert.doesNotMatch(source,/speechSynthesis|SpeechSynthesisUtterance/);
+});
+test('all 100 active device-TTS cards invoke their own Korean ttsText, never an unrelated MP3',async()=>{
+ const native=deviceMock(),h=harness({native});await tick();
+ const cards=h.context.window.SignKoreanStreet.filter(c=>c.contentStatus!=='inactive'&&c.audioStatus==='device_tts');
+ assert.equal(cards.length,100);
+ for(const c of cards){
+  h.click('detail',{value:c.id});h.click('speak',{id:c.id});await tick();
+  assert.equal(native.calls.filter(x=>x[0]==='speak').at(-1)[1].text,c.ttsText,c.id);
+  native.finish();await tick();
+ }
+ assert.equal(h.audios.length,0);
+});
+test('rating, Undo and pausing a native-TTS lesson stop device speech',async()=>{
+ const native=deviceMock(),h=harness({native});await tick();
+ h.click('category',{value:'food'});h.click('study-card',{value:'lesson-food-010'});h.click('replace-session');
+ h.click('speak',{id:'lesson-food-010'});await tick();h.click('rate-known');await tick();
+ assert.ok(native.calls.some(c=>c[0]==='stop'));h.click('undo');
+ h.click('speak',{id:'lesson-food-010'});await tick();const before=native.calls.length;h.click('pause');await tick();
+ assert.ok(native.calls.slice(before).some(c=>c[0]==='stop'));
 });

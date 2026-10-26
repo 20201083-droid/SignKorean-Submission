@@ -1,0 +1,12 @@
+{
+  "active": 120,
+  "archived": 60,
+  "categories": {
+    "food": 20,
+    "transport": 20,
+    "shopping": 20,
+    "stays": 20,
+    "places": 20,
+    "safety": 20
+  }
+}
