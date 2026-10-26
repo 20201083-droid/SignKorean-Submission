@@ -50,6 +50,7 @@ export async function validateCards(cards){
    const svg=await readFile(file,'utf8');
    if(/<script|<foreignObject|https?:|href=|onload=/i.test(svg.replace('http://www.w3.org/2000/svg',''))||!svg.includes('>'+c.signText+'</text>'))fail(c,'unsafe or mismatched SVG');
   }
+  if(c.imageSourceType==='ai_generated_photo'&&(!c.image.endsWith('.webp')||hash!==c.imageSha256||c.imageProduction?.tool!=='built-in image_gen'||!c.imageProduction?.prompt||!c.review?.photoStyleReviewed))fail(c,'generated photo provenance/review');
  }
  for(const id of legacy.keys())if(!ids.has(id))throw Error('Missing original ID: '+id);
  for(const[id,clip]of Object.entries(audio.clips)){const c=cards.find(c=>c.id===id);if(!c||clip.text!==c.ko)throw Error('Audio text mismatch '+id);const b=await readFile(resolve(root,clip.src));if(createHash('sha256').update(b).digest('hex')!==clip.sha256)throw Error('Audio hash mismatch '+id);}

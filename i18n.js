@@ -1886,7 +1886,7 @@ for(const id of ['real-oliveyoung','real-daiso']){
 }
 }
 // Locally compiled lessons already carry four-language resources.
-for(const card of window.SignKoreanStreet.filter(c=>c.imageSourceType==='learning_recreation')){
+for(const card of window.SignKoreanStreet.filter(c=>['learning_recreation','ai_generated_photo'].includes(c.imageSourceType))){
  window.SignKoreanTranslations[card.id]=card.translations;
 }
 Object.assign(window.SignKoreanUI,{

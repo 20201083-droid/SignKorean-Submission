@@ -1,0 +1,247 @@
+{
+  "generationTool": "built-in image_gen",
+  "generatedBy": "codex",
+  "userGate": "User will review these 12 before remaining 142. Do not bulk-expand without approval.",
+  "assets": [
+    {
+      "id": "lesson-food-010",
+      "signText": "김밥",
+      "image": "assets/street/photo-lesson-food-010.webp",
+      "beforeImage": "assets/street/lesson-food-010.svg",
+      "originalFile": "exec-1748696e-ce69-4a27-b9b3-123ad5db78d2.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "f977c9d2d5ddb601e2d64abbf4c58910a463edb0c531e2e683c9a7e4f85045ea",
+      "bytes": 317200,
+      "prompt": "Use case: photorealistic-natural. Create ONE portrait 1024x1536 natural documentary-style photograph for a Korean street-sign learning app. Scene: modest independent Korean gimbap restaurant at street level, candid but carefully framed so the large realistic cream aluminum shop fascia fills the upper central third, below it real glass entrance, stainless food counter partly visible, aged brick and paving, overcast daylight. Exact Korean text on fascia: \"김밥\". Clearly render the two complete Hangul syllables 김 밥 in large dark green commercial lettering, physically mounted, correctly aligned with mild perspective and real shadows. This is an invented unbranded teaching scene, not a photo of any identified business. NO other words, no English translations, no logos, no readable surrounding menus, no watermarks, no illustration/vector/3D aesthetic. Authentic irregular textures, lens detail, practical Korean urban architecture. The sign must be fully in frame, crisp, large enough to read at 320px screen width, no people blocking it.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-food-047",
+      "signText": "반납대",
+      "image": "assets/street/photo-lesson-food-047.webp",
+      "beforeImage": "assets/street/lesson-food-047.svg",
+      "originalFile": "exec-6b90e3d8-6ece-4e6e-9d2f-2d4749efd3f5.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "9cad25298f5027cc39fa65b5852b0943c749270e913aa65b947e6adfede61b58",
+      "bytes": 136644,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: inside a busy-looking but empty modern Korean casual restaurant, a stainless steel used-tray return shelf with stacked trays and a simple wall-mounted cream sign above it, warm pendant lighting, tiled backsplash and used-dish slots, realistic functional materials. Exact Korean text (verbatim): \"반납대\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-transport-005",
+      "signText": "승강장",
+      "image": "assets/street/photo-lesson-transport-005.webp",
+      "beforeImage": "assets/street/lesson-transport-005.svg",
+      "originalFile": "exec-b6c7989a-e426-40a1-a1d6-6cba3e6ffc52.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "d64b129ec9fa4d27726af43b0084476e3e073b9887356b7dd94250834b120e86",
+      "bytes": 260864,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: Korean subway concourse opening toward a railway platform, ceiling suspended dark navy directional panel bearing the target word with a simple arrow, yellow tactile paving, tiled walls, glass platform barrier in the distance, fluorescent lighting, no readable station names or other text. Exact Korean text (verbatim): \"승강장\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-transport-011",
+      "signText": "교통카드 충전",
+      "image": "assets/street/photo-lesson-transport-011.webp",
+      "beforeImage": "assets/street/lesson-transport-011.svg",
+      "originalFile": "exec-bdfc4c75-b030-4ee7-92c1-cfdab9cb6b4d.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "c22e8b2b0001fc6577f591aaf7cce6919e2f2c42489b7629f2c1482e3789af46",
+      "bytes": 149058,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: Korean subway ticket hall, close view of a realistic transit card top-up kiosk and its broad header sign, a card reader and coins tray, tactile paving, brushed steel and blue gray tile, realistic screen with abstract neutral blocks but no other legible characters. Exact Korean text (verbatim): \"교통카드 충전\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-shopping-015",
+      "signText": "서점",
+      "image": "assets/street/photo-lesson-shopping-015.webp",
+      "beforeImage": "assets/street/lesson-shopping-015.svg",
+      "originalFile": "exec-757592c7-6393-4789-b3b7-2af4686bca48.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "4f209732ebf6eb4b86319ff1f64dfaf117625e561f1d4e89e0727218cf601ad3",
+      "bytes": 506084,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: independent Korean neighborhood bookstore street exterior, large weathered timber fascia above the glass entrance, bookshelves visible inside, afternoon sunlight on stone sidewalk, natural brick and plaster details, unbranded. Exact Korean text (verbatim): \"서점\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-shopping-030",
+      "signText": "계산대",
+      "image": "assets/street/photo-lesson-shopping-030.webp",
+      "beforeImage": "assets/street/lesson-shopping-030.svg",
+      "originalFile": "exec-e2e72e70-8354-4a74-bd02-788cdbac735f.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "9d9a6efbe1f334aa828f324001297bf1efa07ad7652793498e07efef07e920c6",
+      "bytes": 124334,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: inside a Korean lifestyle shop, checkout counter with small unbranded card terminal, cashier desk, wooden display shelves in soft focus, overhead rectangular cream sign physically suspended, natural indoor lighting. Exact Korean text (verbatim): \"계산대\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-stays-015",
+      "signText": "체크인",
+      "image": "assets/street/photo-lesson-stays-015.webp",
+      "beforeImage": "assets/street/lesson-stays-015.svg",
+      "originalFile": "exec-d3cb30a6-28ae-46e4-b0e8-fe8512dcef6b.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "e2348d64e562d630ca52be23fa46284a3d0f8ca530f3bd7b5dc4bf9c11080d1f",
+      "bytes": 242362,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: a modest Korean guesthouse front desk, discreet large wall-mounted brushed metal sign behind a wooden reception counter, room key cards, small desk lamp, warm practical lobby lighting, stone texture and real furnishings, no hotel brand. Exact Korean text (verbatim): \"체크인\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-stays-035",
+      "signText": "엘리베이터",
+      "image": "assets/street/photo-lesson-stays-035.webp",
+      "beforeImage": "assets/street/lesson-stays-035.svg",
+      "originalFile": "exec-ceadbde8-234c-4d95-90ba-fd05a2d88eec.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "c90c2a84562a0f73f819aab948042dde7d83971e9dd695f5646e1e6ac645d956",
+      "bytes": 194852,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: interior of a Korean mid-rise building, realistic stainless elevator doors and call button, clear wayfinding plaque above the doors, beige stone walls, soft ceiling downlights, eye-level camera, natural wear, no floor numbers or other lettering. Exact Korean text (verbatim): \"엘리베이터\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-places-037",
+      "signText": "찜질방",
+      "image": "assets/street/photo-lesson-places-037.webp",
+      "beforeImage": "assets/street/lesson-places-037.svg",
+      "originalFile": "exec-b7657aac-c538-4c5d-8a4f-58d6418db8d5.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "82eb2cef5a212a5de5e930ae243d06119899f0ee796b213ddc20045c9f01a59e",
+      "bytes": 380926,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: Korean sauna entrance in a neighborhood commercial building, prominent backlit amber fascia over a glass entrance, shoe lockers visible inside, realistic tiled entry and wooden trim, evening street light and interior glow, no identifiable brand or location. Exact Korean text (verbatim): \"찜질방\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-places-041",
+      "signText": "코인노래방",
+      "image": "assets/street/photo-lesson-places-041.webp",
+      "beforeImage": "assets/street/lesson-places-041.svg",
+      "originalFile": "exec-92cfb326-efb4-4c5f-ac79-a1ca1f49c95a.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "358031041d648683358c567778db96b055d6c218950b2745612eb1c540b459ad",
+      "bytes": 332178,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: Korean commercial alley at dusk, close street-level entrance to a coin karaoke venue, prominent purple backlit Korean fascia, glass entry and glimpses of acoustic room doors, real pavement and mixed urban material textures, no other readable words. Exact Korean text (verbatim): \"코인노래방\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-safety-017",
+      "signText": "미끄럼 주의",
+      "image": "assets/street/photo-lesson-safety-017.webp",
+      "beforeImage": "assets/street/lesson-safety-017.svg",
+      "originalFile": "exec-93647fe2-b753-4510-91f6-04ec8ce49301.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "452500f76d9b0db36fc8a00c5861aba9d576f29186c9bf7f909452630e3c7a2a",
+      "bytes": 256352,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: real Korean shopping mall lobby with a yellow freestanding wet-floor caution board placed on slightly damp polished gray stone floor, accurate complete Korean phrase on large face of board and simple caution triangle, cleaning trolley blurred far away, natural reflections, camera low enough to read sign, no other characters. Exact Korean text (verbatim): \"미끄럼 주의\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    },
+    {
+      "id": "lesson-safety-032",
+      "signText": "비상구",
+      "image": "assets/street/photo-lesson-safety-032.webp",
+      "beforeImage": "assets/street/lesson-safety-032.svg",
+      "originalFile": "exec-69c1653a-209f-4fc6-9b39-fb28272aabbf.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "88e3a7556a963f39b57a35e3d5e19f9ac9f430b37929c4ea4dd9dacd1a5b4e99",
+      "bytes": 134084,
+      "prompt": "Use case: photorealistic-natural. Asset: ONE portrait 1024x1536 documentary-style photograph for a Korean street-sign learning app. Scene: realistic Korean office corridor, a green illuminated emergency exit lightbox mounted above an exit door with a simple running-person pictogram and exact Korean word, tiled floor and neutral walls, functional ceiling lighting, no smoke or fire, close enough for full word to occupy a large readable part of frame. Exact Korean text (verbatim): \"비상구\". Render all Hangul syllables fully and correctly, crisp professional Korean lettering physically attached to the sign, realistic material and perspective, no distorted glyphs. Sign should occupy at least 35% of image width and have generous readable letters at 320px display. Frame the entire sign with useful environmental context. Natural photographic texture, light, lens and shadows; never an illustration, flat vector, 3D render or typographic flashcard. This is a fictional unbranded AI teaching scene, not a verified actual business or location. No English translation, watermark, logo, unrelated readable words, fake surrounding text, people blocking the sign, or decorative captions.",
+      "review": {
+        "stage": "pilot-awaiting-user-review",
+        "textVerified": true,
+        "sceneVerified": true,
+        "mobileVerified": true,
+        "reviewedBy": "codex",
+        "note": "Original PNG and generated Hangul visually inspected. Actual 390×844 app rendering captured; complete image loaded at 1024×1536 using contain. Fictional AI scene, not a verified location. User acceptance pending."
+      }
+    }
+  ]
+}

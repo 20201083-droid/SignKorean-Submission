@@ -41,3 +41,5 @@ const original=(await readFile(p,'utf8')).split(marker)[0].trimEnd();
 await writeFile(p,original+'\n'+marker+'\n{const lessons='+JSON.stringify(cards)+';window.SignKoreanStreet.push(...lessons);window.SignKoreanImageAssets.push(...lessons.map(c=>c.image));}\n');
 await writeFile(plansPath,JSON.stringify(plans,null,2)+'\n');
 console.log('Compiled '+cards.length+' learning recreations (no external assets).');
+// Preserve reviewed raster replacements when rebuilding the vector baseline.
+if((await readdir(resolve(root,'content'))).includes('photo-first-pilot.json'))await import('./apply-photo-pilot.mjs');

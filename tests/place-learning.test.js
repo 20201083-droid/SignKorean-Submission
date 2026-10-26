@@ -223,12 +223,12 @@ test('each 30-card category completes three disjoint ten-card sessions without l
 
 test('every recreated lesson opens Meaning, records Next, restores Undo and supports bookmarking',()=>{
  const h=harness({seed:{onboardDone:true,saved:['takeout'],events:[],due:{}}});
- for(const card of h.ctx.window.SignKoreanStreet.filter(c=>c.imageSourceType==='learning_recreation')){
+ for(const card of h.ctx.window.SignKoreanStreet.filter(c=>['learning_recreation','ai_generated_photo'].includes(c.imageSourceType))){
   h.click('category',card.category);h.click('study-card',card.id);
   if(h.data().session.items[0].id!==card.id)h.click('replace-session');
   assert.equal(h.data().session.items[0].id,card.id);
   assert.doesNotMatch(h.app.innerHTML,/meaning-primary/);
-  assert.match(h.app.innerHTML,/Learning recreation/);
+  assert.match(h.app.innerHTML,card.imageSourceType==='ai_generated_photo'?/AI scene/:/Learning recreation/);
   h.click('save-current');assert.ok(h.data().saved.includes(card.id));
   const before=JSON.stringify(h.data().events);
   h.click('reveal');assert.ok(h.app.innerHTML.includes(card.translations.en.context.replace(/&/g,'&amp;').replace(/'/g,'&#39;').replace(/"/g,'&quot;')));
