@@ -58,7 +58,7 @@ test('category list hides meanings, separates total from ready counts and opens 
   h.click('category','food');
   assert.match(h.app.innerHTML,/<strong>20<\/strong> total signs/);
   assert.match(h.app.innerHTML,/<strong>18<\/strong> ready today/);
-  assert.match(h.app.innerHTML,/Study 10 ready signs/);
+  assert.match(h.app.innerHTML,/Study new signs · 10/);
   assert.doesNotMatch(h.app.innerHTML,/Takeout \/ to go|Open for business|Knife-cut noodle soup|Restaurant serving/);
   assert.doesNotMatch(h.app.innerHTML,/data-action="detail"/);
   h.click('study-card','open');
@@ -143,7 +143,7 @@ test('real Korean place signs join their own situation and place groups without 
   h.click('category','type:place_culture');
   const places=h.ctx.window.SignKoreanStreet.filter(c=>c.contentStatus!=='inactive'&&c.signType==='place_culture').length;
   assert.ok(h.app.innerHTML.includes(`<strong>${places}</strong> total signs`));
-  assert.match(h.app.innerHTML,/Study 10 ready signs/);
+  assert.match(h.app.innerHTML,/Study new signs · 10/);
 });
 
 test('empty groups stay honest when no verified photos are registered',()=>{

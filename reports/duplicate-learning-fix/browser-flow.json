@@ -1,0 +1,36 @@
+{
+  "source": "actual browser UI actions",
+  "origin": "http://127.0.0.1:8779/",
+  "ratings": "all unknown",
+  "sessions": [
+    [
+      "포장",
+      "영업 중",
+      "셀프",
+      "베이커리",
+      "비빔밥",
+      "커피숍",
+      "김밥",
+      "떡볶이",
+      "빈대떡",
+      "칼국수"
+    ],
+    [
+      "흑돼지",
+      "분식",
+      "순대국",
+      "삼계탕",
+      "냉면",
+      "족발",
+      "반납대",
+      "주문하는 곳",
+      "음식 받는 곳",
+      "예약석"
+    ]
+  ],
+  "uniqueAcrossTwoNewSessions": 20,
+  "coffeeInFirstSession": 1,
+  "coffeeInSecondSession": 0,
+  "reviewModeOpened": true,
+  "reviewNextAndUndoObserved": true
+}

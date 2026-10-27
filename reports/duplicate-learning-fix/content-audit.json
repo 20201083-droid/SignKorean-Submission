@@ -1,0 +1,23 @@
+{
+  "active": 120,
+  "categories": {
+    "food": 20,
+    "transport": 20,
+    "shopping": 20,
+    "stays": 20,
+    "places": 20,
+    "safety": 20
+  },
+  "duplicateIds": [],
+  "duplicateVisibleExpressions": [],
+  "duplicateImagePaths": [],
+  "duplicateImageFilesBySha256": [],
+  "coffeeCards": [
+    {
+      "id": "real-coffee-shop",
+      "image": "assets/street/real-coffee-shop.jpg",
+      "signText": "커피숍"
+    }
+  ],
+  "rule": "NFC normalization; trim and collapse whitespace; keep punctuation, word boundaries and Latin case."
+}

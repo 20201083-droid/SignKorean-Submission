@@ -1,0 +1,40 @@
+{
+  "baseCommit": "10712ed1766ade43d4050cdca2a3672cd5cca4cf",
+  "branch": "feature/fix-duplicate-learning",
+  "tests": {
+    "pass": 108,
+    "fail": 0,
+    "newUniqueSessionTests": 16
+  },
+  "activeCards": 120,
+  "categoryCounts": {
+    "food": 20,
+    "transport": 20,
+    "shopping": 20,
+    "stays": 20,
+    "places": 20,
+    "safety": 20
+  },
+  "legacyCoffeeRetryReproducedInBrowser": true,
+  "browserUnknownNewSessions": {
+    "first": 10,
+    "second": 10,
+    "uniqueTotal": 20
+  },
+  "legacyResumeAfterUpdate": {
+    "learned": 8,
+    "bookmarked": 1,
+    "nextSign": "빈대떡",
+    "position": "9 of 10"
+  },
+  "apkBytes": 99953740,
+  "apkSha256": "31a1b6bd84d93a47d8b040d38769775f96516c37acc8ea37fc75d0a87e83d697",
+  "apkRuntimeMatchesWorkspace": true,
+  "typecastMp3Included": 20,
+  "reminderPluginIncluded": true,
+  "packageId": "com.signkorean.app",
+  "signerCertificateSha256": "5144b3d8962dda38d2a5bea130f2f573d0275856fe062b7c28f8c333ae5385b6",
+  "previousApkBackup": "C:/Users/USER/Desktop/SignKorean-Releases/pre-duplicate-fix-10712ed/SignKorean-before-duplicate-fix-10712ed.apk",
+  "previousApkSha256": "216c2deca81255a878e098e1dd45e9e389779213ad2ff157f9ea4dbe6a2ccc77",
+  "galaxyUpdateInstall": "NOT TESTED - no device connected"
+}

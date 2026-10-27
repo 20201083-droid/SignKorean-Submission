@@ -1,0 +1,63 @@
+{
+  "origin": "http://127.0.0.1:8780/",
+  "method": "Baseline code generated the session via UI, then the server switched to current code and the browser reloaded. No storage injection or reset.",
+  "traceBeforeUpdate": [
+    {
+      "position": "10개 중 1개",
+      "sign": "포장"
+    },
+    {
+      "position": "10개 중 2개",
+      "sign": "영업 중"
+    },
+    {
+      "position": "10개 중 3개",
+      "sign": "셀프"
+    },
+    {
+      "position": "10개 중 4개",
+      "sign": "베이커리"
+    },
+    {
+      "position": "다시 연습 1 / 4",
+      "sign": "포장"
+    },
+    {
+      "position": "다시 연습 2 / 4",
+      "sign": "영업 중"
+    },
+    {
+      "position": "다시 연습 3 / 4",
+      "sign": "셀프"
+    },
+    {
+      "position": "다시 연습 4 / 4",
+      "sign": "베이커리"
+    },
+    {
+      "position": "10개 중 5개",
+      "sign": "비빔밥"
+    },
+    {
+      "position": "10개 중 6개",
+      "sign": "커피숍"
+    },
+    {
+      "position": "10개 중 7개",
+      "sign": "김밥"
+    },
+    {
+      "position": "10개 중 8개",
+      "sign": "떡볶이"
+    },
+    {
+      "position": "다시 연습 5 / 7",
+      "sign": "비빔밥"
+    }
+  ],
+  "currentBeforeUpdate": "커피숍",
+  "currentAfterUpdate": "빈대떡",
+  "expectedProgressAfterUpdate": "9 of 10",
+  "observedLearnedSignsAfterUpdate": 8,
+  "observedSavedSignsAfterUpdate": 1
+}

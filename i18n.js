@@ -2038,3 +2038,46 @@ Object.assign(window.SignKoreanUI,{
 });
 
 Object.assign(window.SignKoreanUI,{"Turn off reminders": {"ko": "학습 알림 끄기", "ja": "リマインダーをオフにする", "zh-Hans": "关闭学习提醒"}});
+
+Object.assign(window.SignKoreanUI,{
+  "New signs": {
+    "ko": "새 간판",
+    "ja": "新しい看板",
+    "zh-Hans": "新招牌"
+  },
+  "Review": {
+    "ko": "복습",
+    "ja": "復習",
+    "zh-Hans": "复习"
+  },
+  "Selected sign": {
+    "ko": "선택한 간판",
+    "ja": "選んだ看板",
+    "zh-Hans": "所选招牌"
+  },
+  "Daily practice": {
+    "ko": "오늘의 학습",
+    "ja": "今日の学習",
+    "zh-Hans": "今日学习"
+  },
+  "Study new signs": {
+    "ko": "새 간판 학습",
+    "ja": "新しい看板を学ぶ",
+    "zh-Hans": "学习新招牌"
+  },
+  "Review signs": {
+    "ko": "간판 복습",
+    "ja": "看板を復習",
+    "zh-Hans": "复习招牌"
+  },
+  "New sessions show unlearned signs only. Review sessions revisit learned signs.": {
+    "ko": "새 학습에서는 아직 배우지 않은 간판을 보여드려요. 배운 간판은 복습에서 다시 만날 수 있어요.",
+    "ja": "新規学習では未学習の看板だけを表示します。学習済みの看板は復習で確認できます。",
+    "zh-Hans": "新学习只显示尚未学过的招牌，已学招牌可在复习中再次学习。"
+  },
+  "No new signs are ready. Choose review or explore your collection.": {
+    "ko": "아직 배우지 않은 간판이 없어요. 복습하거나 간판 목록을 살펴보세요.",
+    "ja": "未学習の看板はありません。復習するか、看板の一覧を見てみましょう。",
+    "zh-Hans": "没有尚未学习的招牌，请选择复习或查看招牌列表。"
+  }
+});
