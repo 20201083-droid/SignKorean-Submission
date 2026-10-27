@@ -1,0 +1,18 @@
+{
+  "branch": "codex/ui-copy-cleanup",
+  "stableBase": "98a1b26a9d3aae013138fb740cb54a159f02a8f7",
+  "tests": {
+    "pass": 71,
+    "fail": 0
+  },
+  "apkBytes": 99947775,
+  "apkSha256": "29cb50b3880d6af0dda0e8bff714f7cf165ff60d4176ab309e25c011c9eea16a",
+  "currentWebSourcesMatch": true,
+  "activeCards": 120,
+  "cardsPerCategory": 20,
+  "archivedCards": 60,
+  "typecastMP3": 20,
+  "nativeTtsRoutes": 100,
+  "browserCaptures": 22,
+  "physicalGalaxyTest": "NOT TESTED"
+}

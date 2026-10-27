@@ -186,7 +186,7 @@ test('switching voices stops previous audio and plays only the selected local fi
 test('unavailable Gemini stays unselected and never silently falls back on a missing clip', () => {
   const h=harness();
   h.click('voice-settings');
-  assert.match(h.app.innerHTML,/data-value="gemini"[^>]+disabled/);
+  assert.doesNotMatch(h.app.innerHTML,/data-value="gemini"/,'unavailable voice has no user-facing option');
   h.click('set-voice',{value:'gemini'});
   h.click('close-voice');
   assert.match(h.listen.attributes['aria-label'],/은경/);

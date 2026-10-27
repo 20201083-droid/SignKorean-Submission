@@ -1,0 +1,134 @@
+[
+  {
+    "file": "screenshots/01-onboarding-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/02-reading-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/03-home-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/06-help-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/07-preferences-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/08-category-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/09-voice-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/10-meaning-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/11-summary-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/12-summary-storage-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/13-saved-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/14-profile-ko-320.jpg",
+    "width": 320,
+    "height": 568,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/15-privacy-ko-320.jpg",
+    "width": 320,
+    "height": 568,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/16-help-ko-320.jpg",
+    "width": 320,
+    "height": 568,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/privacy-en.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/privacy-ja.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/privacy-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/privacy-zh-Hans.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/profile-en.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/profile-ja.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/profile-ko.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  },
+  {
+    "file": "screenshots/profile-zh-Hans.jpg",
+    "width": 390,
+    "height": 843,
+    "kind": "actual_browser_capture"
+  }
+]
