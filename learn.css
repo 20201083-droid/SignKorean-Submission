@@ -241,3 +241,52 @@
 .meaning-footer { padding-bottom:calc(16px + var(--app-bottom-inset)); }
 .meaning-sheet.photo-menu { padding-bottom:calc(24px + var(--app-bottom-inset)); }
 .meaning-sheet:not(.photo-menu) { max-height:calc(94% - var(--app-top-inset)); }
+
+/* Reference 02: quiet photo canvas and compact, familiar pink/green controls. */
+.photo-first { background:var(--paper); --photo-ink:var(--ink); --photo-muted:var(--muted); }
+.photo-first .photo-wordmark { display:none; }
+.photo-first .photo-position { color:var(--ink-2); font-weight:500; font-size:11px; line-height:1.5; }
+.photo-first .photo-origin { display:block; font-size:9px; color:var(--muted); line-height:1.4; word-break:keep-all; }
+.photo-first .photo-header { padding-inline:2px; }
+.photo-first .icon-btn { color:var(--ink-2); }
+.photo-first .icon-btn.active { color:var(--rose); background:var(--brand-soft); }
+.photo-first .learn-progress span { background:#efdedf; }
+.photo-first .learn-progress span.complete, .photo-first .learn-progress span.current { background:var(--brand-pink); }
+.photo-first .immersive-card, .photo-first .swipe-underlay { border-color:var(--line); border-radius:22px; background:var(--paper); }
+.photo-first .immersive-photo { background:var(--paper); }
+.photo-first .street-photo .zoom-btn { display:grid; top:auto; bottom:10px; right:10px; }
+.photo-first .deck-back { background:#f6e6e6; }
+.photo-controls .photo-meaning { background:#ffe8eb; border-color:#f9d7df; color:#bc3456; border-radius:18px; }
+.photo-controls .photo-known { background:var(--brand-green); border-color:#38735c; border-radius:18px; }
+.photo-controls .photo-utility { background:#fff4f1; border-color:var(--line); color:var(--rose); border-radius:16px; }
+.photo-controls .photo-utility.speaking { background:var(--brand-pink); border-color:var(--brand-pink); color:#fff; }
+.meaning-sheet { background:var(--paper); color:var(--ink); border-radius:26px 26px 0 0; }
+.meaning-sheet .sheet-handle { background:#e6d6d8; width:34px; }
+.meaning-sheet .sheet-heading { margin-bottom:4px; }
+.meaning-eyebrow { font-size:9px; letter-spacing:.1em; color:var(--muted); }
+.meaning-sheet .icon-btn { color:var(--ink-2); background:transparent; }
+.meaning-primary .hangul { font-size:32px; letter-spacing:-.04em; color:var(--ink); }
+.meaning-primary .meaning { color:var(--ink-2); font-size:20px; margin:6px 0 12px; }
+.meaning-sheet .meaning-listen { background:var(--brand-soft); border-color:#f4d8df; color:var(--rose); border-radius:14px; min-height:48px; }
+.meaning-sheet .answer-more { border-top:1px solid var(--line); }
+.meaning-sheet .answer-more summary { color:var(--ink-2); min-height:52px; }
+.meaning-sheet .answer-extra p { color:var(--ink-2); }
+.meaning-sheet .example-bubble { background:#f6efec; border-left:0; padding:14px; border-radius:14px; }
+.meaning-sheet .btn.primary { background:linear-gradient(110deg,var(--brand-pink),var(--brand-coral)); border-color:#ed6580; min-height:52px; }
+.meaning-footer { background:var(--paper); padding-top:12px; }
+.meaning-sheet .btn.primary:hover { background:#e65579; }
+.meaning-sheet .answer-extra h4 { color:var(--ink); font-style:normal; font-weight:700; }
+.photo-controls .photo-known:hover { background:#36755d; }
+/* Keep thumb controls in one predictable place even for uncropped wide photos. */
+.photo-first.landscape-photo { grid-template-rows:48px minmax(0,1fr) 52px; align-content:stretch; gap:8px; }
+.photo-first.landscape-photo .photo-deck { height:100%; aspect-ratio:auto; container-type:size; }
+.photo-first.landscape-photo .immersive-card, .photo-first.landscape-photo .swipe-underlay {
+ inset:0; margin:auto;
+ width:min(100cqw,calc((100cqh - 20px) * var(--photo-ratio)));
+ height:min(calc(100cqh - 20px),calc(100cqw / var(--photo-ratio)));
+}
+@media(max-width:350px) {
+ .meaning-primary .hangul { font-size:28px; }
+ .meaning-primary .meaning { font-size:18px; }
+ .photo-controls .photo-meaning, .photo-controls .photo-known { font-size:11px; }
+}

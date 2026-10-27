@@ -1,0 +1,37 @@
+{
+  "generatedBy": "codex",
+  "tool": "built-in image_gen",
+  "date": "2026-10-27",
+  "purpose": "Brand-only assets; no learning photos or translations changed",
+  "assets": [
+    {
+      "source": "branding/hanok-sign-source.png",
+      "outputs": [
+        "assets/branding/icon-square.png",
+        "assets/branding/icon-foreground.png",
+        "android/app/src/main/res/mipmap-*/ic_launcher*.png",
+        "android/app/src/main/res/drawable-nodpi/brand_splash_logo.png"
+      ],
+      "prompt": "Use case: logo-brand. Asset type: Android adaptive launcher icon foreground, square transparent PNG. Create a warm, refined illustrated hanok hanging shop sign for SignKorean. Front-facing simple wooden cream sign panel under a graceful curved dark plum Korean tiled roof; coral-pink sign frame and slim short support below. The panel contains ONLY one bold Korean character '간', legible at small size, meaning sign. Subtle hand-painted depth, premium friendly app illustration, warm blush, coral and cream, dark warm plum outlines. Isolated entire compact symbol centered with generous transparent margins; no rounded-square tile baked in, no landscape, no flowers around the edges, no additional text or watermark. Foreground silhouette must occupy central 60% of canvas and remain clearly readable when masked circularly. Style reference is the attached second overview's hanok shop-sign icon, not the previous direction-arrow logo."
+    },
+    {
+      "source": "branding/launch-art-source.png",
+      "outputs": [
+        "assets/branding/launch-art.webp"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: portrait mobile app startup illustration for SignKorean, tall 2:3 composition. A refined softly painted Korean hanok neighborhood street in Seoul, tiled roofs and warm wooden storefronts along a gently receding lane, distant slender Namsan Seoul Tower, a few pale pink cherry blossoms framing the lower scene. Warm cream and blush pink sky, soft coral reflected light, graceful travel illustration, premium friendly mobile lifestyle app. The top 42 percent is very quiet warm pale cream/blush sky with generous clean negative space for a real HTML logo to be overlaid. Main detailed architecture sits in lower half and fades gently into the sky. No text, no lettering, no logos, no app icon, no device frame, no people, no watermark. This is brand illustration, not a learning photograph. Match the warm cream, coral, hanok and cherry blossom atmosphere of the attached second design reference's startup screen."
+    }
+  ],
+  "referencePriority": {
+    "overall": "SignKorean_Reference_02_Overall.png",
+    "homeLayoutOnly": "SignKorean_Reference_01_Home.png"
+  },
+  "priorAssets": {
+    "location": "Downloads",
+    "reviewed": [
+      "SignKorean_app_icon_1024.png",
+      "SignKorean_brand_poster.png"
+    ],
+    "decision": "Direction-arrow logo differs from chosen hanok-sign reference; retained in Downloads, not used."
+  }
+}

@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#fcf8f5">
+  <meta name="theme-color" content="#fff9f6">
   <meta name="description" content="Interactive mobile design prototype for learning Korean through everyday signs.">
-  <title>SignKorean — Interactive prototype</title>
+  <title>SignKorean — Korean Signs, Real Korea</title>
+  <link rel="icon" type="image/png" href="assets/branding/icon-square.png">
   <style>
     :root{--ink:#17332f;--ink-2:#28504a;--muted:#71817b;--paper:#f6f4ed;--white:#fffefa;--line:#e4e7df;--lime:#d8ed6b;--lime-deep:#bed448;--orange:#f3a16b;--orange-ink:#8d421d;--soft:#eaf0e7;--shadow:0 28px 80px rgba(18,43,37,.18);font-family:Inter,"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);font-synthesis:none}
     *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#eaece5}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}a{color:inherit}svg{display:block;flex:none}p,h1,h2,h3,h4{margin:0}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #5e9e91;outline-offset:2px}::selection{background:#d8ed6b}
@@ -62,12 +63,12 @@
       <p>Short, visual Korean practice for people who can already sound out Hangul. Explore a real-feeling mobile flow, then swipe through the signs you will spot on the street.</p>
       <div class="kicker"><span class="keycap">←</span><span class="keycap">→</span> Swipe or use the buttons · Progress stays in this browser</div>
     </aside>
-    <div class="device"><div id="app" class="app" aria-live="polite"></div><div id="toast-host"></div></div>
+    <div class="device"><div id="app" class="app" aria-live="polite"><div class="launch-brand"><div><h1>SignKorean</h1><p>Korean Signs, Real Korea</p></div></div></div><div id="toast-host"></div></div>
     <aside class="inspector">
       <div class="inspector-head">K-City Discovery · design preview</div><h2>Explore the flow</h2>
       <p>Jump to a screen, or start at onboarding and follow the real interactions.</p>
       <nav class="screen-links" id="screen-links" aria-label="Prototype screens"></nav>
-      <div class="inspector-foot">20 AI-generated street scenes inspired by Korean travel districts. Includes downloaded Typecast 은경 audio.<label><input type="checkbox" id="offline-demo"> Simulate offline state</label></div>
+      <div class="inspector-foot">120 photo-style lessons, including real photographs and AI-generated scenes. 20 bundled Typecast clips; Android Korean device TTS for other lessons.<label><input type="checkbox" id="offline-demo"> Simulate offline state</label></div>
     </aside>
   </div>
   <script src="street-content.js"></script>
