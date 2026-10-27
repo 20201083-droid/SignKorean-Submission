@@ -1922,3 +1922,119 @@ Object.assign(window.SignKoreanUI,{
     "zh-Hans": "更改将从下次学习开始生效，所有招牌仍可学习。"
   }
 });
+
+// Reading preferences and Android local notifications use the same offline UI dictionary.
+Object.assign(window.SignKoreanUI,{
+  "Study reminders": {
+    "ko": "학습 알림",
+    "ja": "学習リマインダー",
+    "zh-Hans": "学习提醒"
+  },
+  "A daily moment for Korean signs.": {
+    "ko": "매일 잠깐, 한국어 간판을 배워보세요.",
+    "ja": "毎日少しずつ、韓国語の看板を学びましょう。",
+    "zh-Hans": "每天抽一点时间学习韩语招牌。"
+  },
+  "Ready to learn 10 Korean signs today?": {
+    "ko": "오늘도 한국어 간판 10개를 배워볼까요?",
+    "ja": "今日も韓国語の看板を10枚学びませんか？",
+    "zh-Hans": "今天也来学习10块韩语招牌吧！"
+  },
+  "Daily study reminder": {
+    "ko": "매일 학습 알림",
+    "ja": "毎日の学習リマインダー",
+    "zh-Hans": "每日学习提醒"
+  },
+  "Choose when you want to learn.": {
+    "ko": "학습하고 싶은 시간을 정하세요.",
+    "ja": "学習したい時間を選びましょう。",
+    "zh-Hans": "选择想学习的时间。"
+  },
+  "Reminder time": {
+    "ko": "알림 시간",
+    "ja": "通知時刻",
+    "zh-Hans": "提醒时间"
+  },
+  "Study reminders are available in the Android app.": {
+    "ko": "학습 알림은 Android 앱에서 사용할 수 있어요.",
+    "ja": "学習リマインダーはAndroidアプリで利用できます。",
+    "zh-Hans": "学习提醒仅在Android应用中可用。"
+  },
+  "Checking reminder settings…": {
+    "ko": "알림 설정을 확인하고 있어요…",
+    "ja": "通知設定を確認しています…",
+    "zh-Hans": "正在检查提醒设置…"
+  },
+  "Notifications are blocked. Allow SignKorean notifications in Android Settings, then return here.": {
+    "ko": "알림이 차단되어 있어요. Android 설정에서 SignKorean 알림을 허용한 뒤 돌아와 주세요.",
+    "ja": "通知がブロックされています。Androidの設定でSignKoreanの通知を許可してから戻ってください。",
+    "zh-Hans": "通知已被阻止。请在Android设置中允许SignKorean通知后返回。"
+  },
+  "Could not update reminders. Check permissions and try again.": {
+    "ko": "알림을 변경하지 못했어요. 권한을 확인한 뒤 다시 시도해 주세요.",
+    "ja": "通知を更新できませんでした。権限を確認して、もう一度お試しください。",
+    "zh-Hans": "无法更新提醒。请检查权限后重试。"
+  },
+  "Daily reminder scheduled.": {
+    "ko": "매일 학습 알림이 예약되어 있어요.",
+    "ja": "毎日の学習リマインダーを予約しました。",
+    "zh-Hans": "已预约每日学习提醒。"
+  },
+  "Study reminders are off.": {
+    "ko": "학습 알림이 꺼져 있어요.",
+    "ja": "学習リマインダーはオフです。",
+    "zh-Hans": "学习提醒已关闭。"
+  },
+  "Reminders follow your device’s local time. Android battery settings may delay delivery.": {
+    "ko": "알림은 기기의 현지 시간을 따릅니다. Android 배터리 설정에 따라 늦게 도착할 수 있어요.",
+    "ja": "通知は端末の現地時刻に合わせます。Androidのバッテリー設定により遅れる場合があります。",
+    "zh-Hans": "提醒遵循设备当地时间，Android电池设置可能导致延迟。"
+  },
+  "Notification permission": {
+    "ko": "알림 권한",
+    "ja": "通知の権限",
+    "zh-Hans": "通知权限"
+  },
+  "Android only": {
+    "ko": "Android 전용",
+    "ja": "Androidのみ",
+    "zh-Hans": "仅限Android"
+  },
+  "Allowed": {
+    "ko": "허용됨",
+    "ja": "許可済み",
+    "zh-Hans": "已允许"
+  },
+  "Blocked": {
+    "ko": "차단됨",
+    "ja": "ブロック中",
+    "zh-Hans": "已阻止"
+  },
+  "Not requested": {
+    "ko": "미요청",
+    "ja": "未リクエスト",
+    "zh-Hans": "尚未请求"
+  },
+  "Send test notification": {
+    "ko": "테스트 알림 보내기",
+    "ja": "テスト通知を送る",
+    "zh-Hans": "发送测试通知"
+  },
+  "The test is scheduled in about 12 seconds. Android may deliver it later.": {
+    "ko": "테스트 알림은 약 12초 뒤로 예약됩니다. Android 정책에 따라 더 늦게 도착할 수 있어요.",
+    "ja": "テスト通知は約12秒後に予約します。Androidの制限により遅れる場合があります。",
+    "zh-Hans": "测试通知将在约12秒后触发，Android可能延迟送达。"
+  },
+  "Check reminder status": {
+    "ko": "알림 상태 확인",
+    "ja": "通知の状態を確認",
+    "zh-Hans": "检查提醒状态"
+  },
+  "Test notification scheduled. Android may delay delivery.": {
+    "ko": "테스트 알림을 예약했어요. Android 정책에 따라 도착이 늦어질 수 있습니다.",
+    "ja": "テスト通知を予約しました。Androidの制限により遅れる場合があります。",
+    "zh-Hans": "已预约测试通知，Android可能延迟送达。"
+  }
+});
+
+Object.assign(window.SignKoreanUI,{"Turn off reminders": {"ko": "학습 알림 끄기", "ja": "リマインダーをオフにする", "zh-Hans": "关闭学习提醒"}});

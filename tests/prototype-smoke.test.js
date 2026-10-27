@@ -118,7 +118,7 @@ assert.match(app.innerHTML,/city-profile/);
 assert.match(app.innerHTML,/profile-brand/);
 assert.match(app.innerHTML,/ON THIS DEVICE/);
 assert.match(app.innerHTML,/Your progress is saved on this device/);
-assert.doesNotMatch(app.innerHTML,/data-action="login"|data-action="notifications"|data-action="downloads"/);
+assert.doesNotMatch(app.innerHTML,/data-action="login"|data-action="downloads"/);
 click('preferences');
 assert.match(app.innerHTML,/city-preferences/);
 assert.match(app.innerHTML,/Language/);

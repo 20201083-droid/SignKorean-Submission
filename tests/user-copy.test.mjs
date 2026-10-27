@@ -10,7 +10,7 @@ const sandbox={fs,path,vm,root,console,Date,URL};
 vm.runInNewContext(harnessSource+'\nthis.makeHarness=harness;',sandbox);
 const make=sandbox.makeHarness;
 const development=/prototype|demo|preview version|demo mode|시제품|프로토타입|데모|시연용|試作品|プロトタイプ|デモ|演示|原型/i;
-const hiddenActions=/data-action="(?:login|notifications|downloads|toggle-download|toggle-reminders|toggle-analytics|demo-social|send-report|open-report|menu-report|privacy-info)"/;
+const hiddenActions=/data-action="(?:login|downloads|toggle-download|toggle-analytics|demo-social|send-report|open-report|menu-report|privacy-info)"/;
 
 test('four languages present only available service features and truthful local storage copy',()=>{
  for(const language of ['en','ko','ja','zh-Hans']){
@@ -38,7 +38,7 @@ test('four languages present only available service features and truthful local 
 test('hidden legacy actions cannot create fake accounts, alerts, downloads or sent reports; records persist',()=>{
  const seed={onboardDone:true,language:'en',account:'Demo old account',saved:['takeout'],events:[{id:'open',rating:'known',at:'2026-10-27T12:00:00Z'}],due:{open:'2099-01-01'},reports:[],reminders:true,analytics:false,downloads:['starter']};
  const h=make({seed});
- for(const action of ['demo-social','complete-login','send-demo-link','toggle-reminders','toggle-analytics','toggle-download','confirm-remove-pack','send-report'])h.click(action,'food');
+ for(const action of ['demo-social','complete-login','send-demo-link','toggle-analytics','toggle-download','confirm-remove-pack','send-report'])h.click(action,'food');
  // Persist through an ordinary language change, then compare every existing record.
  h.click('set-language','ko');
  const actual=JSON.parse(JSON.stringify(h.data()));

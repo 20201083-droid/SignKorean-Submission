@@ -727,3 +727,11 @@ html, body { background:var(--paper); }
  .onboard-stack img { height:138px; width:100px; }
  .city-saved .empty { padding-top:14px; }
 }
+
+/* Study reminder controls: contained styling, 48px targets, no changes to app safe areas. */
+.study-reminders .settings-list .setting-row .reminder-toggle { width:68px; min-width:68px; min-height:48px; padding:10px; border:0; background:transparent; display:grid; place-items:center; flex-shrink:0; }
+.study-reminders .reminder-toggle .switch { display:block; pointer-events:none; }
+.study-reminders input[type="time"] { min-height:48px; min-width:0; max-width:58%; padding:8px 10px; border:1px solid var(--line); border-radius:12px; background:var(--paper); color:var(--ink); }
+.study-reminders .btn { min-height:48px; white-space:normal; }
+.study-reminders .text-btn { min-height:48px; }
+.study-reminders .setting-row .grow { min-width:0; overflow-wrap:anywhere; }

@@ -43,7 +43,7 @@ for (const card of catalog.window.SignKoreanStreet) {
 }
 const output = resolve(root, 'dist');
 await mkdir(output, { recursive: true });
-for (const name of ['index.html', 'app.js', 'theme.css', 'learn.css', 'street-content.js', 'i18n.js']) {
+for (const name of ['index.html', 'app.js', 'reminders.js', 'theme.css', 'learn.css', 'street-content.js', 'i18n.js']) {
   await copyFile(resolve(root, name), resolve(output, name));
 }
 await cp(resolve(root, 'assets'), resolve(output, 'assets'), { recursive: true });

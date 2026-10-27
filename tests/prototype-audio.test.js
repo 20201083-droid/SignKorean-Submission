@@ -53,7 +53,7 @@ function harness(options = {}) {
 
 test('manifest is loaded before the app, without an API key in the browser', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  assert.match(html, /<script src="assets\/audio\/manifest\.js"><\/script>\s*<script src="assets\/audio\/gemini-manifest\.js"><\/script>\s*<script src="app\.js">/);
+  assert.match(html, /<script src="assets\/audio\/manifest\.js"><\/script>\s*<script src="assets\/audio\/gemini-manifest\.js"><\/script>\s*<script src="reminders\.js"><\/script>\s*<script src="app\.js">/);
   assert.doesNotMatch(source, /speechSynthesis|SpeechSynthesisUtterance|X-API-KEY|TYPECAST_API_KEY|GEMINI_API_KEY|generativelanguage.googleapis.com/);
 });
 

@@ -20,6 +20,7 @@
     "@breezystack/lamejs": "1.2.7",
     "@capacitor/android": "8.5.3",
     "@capacitor/core": "8.5.3",
+    "@capacitor/local-notifications": "8.3.1",
     "@neosapience/typecast-js": "0.4.15"
   },
   "devDependencies": {

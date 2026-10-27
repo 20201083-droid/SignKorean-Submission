@@ -3,7 +3,7 @@ import http from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {resolve,extname,sep} from 'node:path';
 const root=resolve(import.meta.dirname,'..');
-const staticFiles=new Set(['index.html','app.js','i18n.js','street-content.js','theme.css','learn.css']);
+const staticFiles=new Set(['index.html','app.js', 'reminders.js','i18n.js','street-content.js','theme.css','learn.css']);
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.mp3':'audio/mpeg'};
 http.createServer(async(req,res)=>{
  try{
