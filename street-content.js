@@ -511,3 +511,493 @@ window.SignKoreanImageAssets.push("assets/street/real-restroom.jpg");
 
 // BEGIN PHOTO FIRST PUBLICATION POLICY
 {const active=new Set(["takeout","open","self","exit","transfer","pharmacy","entrance","unmanned","no-smoking","no-entry","sold-out","bakery","hanbok","souvenirs","exchange","bindaetteok","noodles","bibimbap","black-pork","teahouse","real-oliveyoung","real-daiso","real-coffee-shop","real-seoul-station","real-post-office","real-restroom","lesson-food-010","lesson-food-047","lesson-transport-005","lesson-transport-011","lesson-shopping-015","lesson-shopping-030","lesson-stays-015","lesson-stays-035","lesson-places-037","lesson-places-041","lesson-safety-017","lesson-safety-032","lesson-food-011","lesson-food-012","lesson-food-013","lesson-food-016","lesson-food-019","lesson-food-024","lesson-food-045","lesson-food-046","lesson-food-049","lesson-transport-004","lesson-transport-006","lesson-transport-007","lesson-transport-008","lesson-transport-009","lesson-transport-013","lesson-transport-014","lesson-transport-021","lesson-transport-024","lesson-transport-025","lesson-transport-032","lesson-transport-033","lesson-transport-034","lesson-transport-039","lesson-transport-047","lesson-shopping-008","lesson-shopping-010","lesson-shopping-011","lesson-shopping-013","lesson-shopping-014","lesson-shopping-016","lesson-shopping-017","lesson-shopping-031","lesson-shopping-035","lesson-shopping-042","lesson-shopping-048","lesson-stays-002","lesson-stays-003","lesson-stays-004","lesson-stays-005","lesson-stays-007","lesson-stays-008","lesson-stays-010","lesson-stays-011","lesson-stays-014","lesson-stays-016","lesson-stays-017","lesson-stays-019","lesson-stays-024","lesson-stays-026","lesson-stays-027","lesson-stays-028","lesson-stays-031","lesson-places-004","lesson-places-008","lesson-places-010","lesson-places-013","lesson-places-015","lesson-places-019","lesson-places-020","lesson-places-021","lesson-places-023","lesson-places-029","lesson-places-031","lesson-places-032","lesson-places-034","lesson-places-039","lesson-safety-003","lesson-safety-004","lesson-safety-005","lesson-safety-008","lesson-safety-010","lesson-safety-014","lesson-safety-015","lesson-safety-018","lesson-safety-019","lesson-safety-020","lesson-safety-022","lesson-safety-024","lesson-safety-025","lesson-safety-034","lesson-safety-039","lesson-safety-042"]);for(const card of window.SignKoreanStreet){card.contentStatus=active.has(card.id)?'published':'inactive';card.ttsText={"takeout":"포장","open":"영업 중","self":"셀프","exit":"출구","transfer":"환승","pharmacy":"약국","entrance":"입구","unmanned":"무인","no-smoking":"금연","no-entry":"출입 금지","sold-out":"매진","bakery":"베이커리","hanbok":"한복 대여","souvenirs":"기념품","exchange":"환전","bindaetteok":"빈대떡","noodles":"칼국수","bibimbap":"비빔밥","black-pork":"흑돼지","teahouse":"찻집","real-oliveyoung":"올리브영","real-daiso":"다이소","real-coffee-shop":"커피숍","real-seoul-station":"서울역","real-post-office":"우체국","real-restroom":"화장실","lesson-food-010":"김밥","lesson-food-011":"분식","lesson-food-012":"떡볶이","lesson-food-013":"순대국","lesson-food-014":"설렁탕","lesson-food-015":"곰탕","lesson-food-016":"삼계탕","lesson-food-017":"감자탕","lesson-food-018":"해장국","lesson-food-019":"냉면","lesson-food-020":"막국수","lesson-food-021":"콩국수","lesson-food-022":"국밥","lesson-food-023":"보쌈","lesson-food-024":"족발","lesson-food-045":"주문하는 곳","lesson-food-046":"음식 받는 곳","lesson-food-047":"반납대","lesson-food-048":"대기 등록","lesson-food-049":"예약석","lesson-food-050":"외부 음식 반입 금지","lesson-places-004":"병원","lesson-places-005":"의원","lesson-places-006":"내과","lesson-places-007":"소아청소년과","lesson-places-008":"이비인후과","lesson-places-009":"안과","lesson-places-010":"치과","lesson-places-011":"피부과","lesson-places-012":"정형외과","lesson-places-013":"한의원","lesson-places-014":"보건소","lesson-places-015":"응급실","lesson-places-019":"도서관","lesson-places-020":"박물관","lesson-places-021":"미술관","lesson-places-022":"공연장","lesson-places-023":"영화관","lesson-places-024":"주민센터","lesson-places-029":"관광안내소","lesson-places-031":"편의점","lesson-places-032":"세탁소","lesson-places-034":"미용실","lesson-places-037":"찜질방","lesson-places-039":"피시방","lesson-places-041":"코인노래방","lesson-places-042":"사진관","lesson-safety-003":"관계자 외 출입 금지","lesson-safety-004":"촬영 금지","lesson-safety-005":"음식물 반입 금지","lesson-safety-006":"반려동물 출입 금지","lesson-safety-007":"음주 금지","lesson-safety-008":"취사 금지","lesson-safety-009":"무단 투기 금지","lesson-safety-010":"주차 금지","lesson-safety-011":"정차 금지","lesson-safety-012":"통행 금지","lesson-safety-014":"일방통행","lesson-safety-015":"보행자 전용","lesson-safety-017":"미끄럼 주의","lesson-safety-018":"머리 조심","lesson-safety-019":"손 끼임 주의","lesson-safety-020":"추락 주의","lesson-safety-021":"낙하물 주의","lesson-safety-022":"고압전기","lesson-safety-023":"감전 주의","lesson-safety-024":"화상 주의","lesson-safety-025":"공사 중","lesson-safety-026":"위험","lesson-safety-027":"안전모 착용","lesson-safety-029":"접근 금지","lesson-safety-032":"비상구","lesson-safety-034":"소화기","lesson-safety-039":"대피로","lesson-safety-042":"자동심장충격기","lesson-shopping-008":"백화점","lesson-shopping-009":"아울렛","lesson-shopping-010":"면세점","lesson-shopping-011":"마트","lesson-shopping-012":"슈퍼마켓","lesson-shopping-013":"전통시장","lesson-shopping-014":"문구점","lesson-shopping-015":"서점","lesson-shopping-016":"안경점","lesson-shopping-017":"꽃집","lesson-shopping-018":"옷가게","lesson-shopping-023":"중고매장","lesson-shopping-030":"계산대","lesson-shopping-031":"카드 결제","lesson-shopping-032":"현금 결제","lesson-shopping-033":"간편결제","lesson-shopping-034":"상품권","lesson-shopping-035":"면세 환급","lesson-shopping-036":"교환","lesson-shopping-037":"환불","lesson-shopping-038":"영수증","lesson-shopping-042":"할인","lesson-shopping-048":"시착실","lesson-stays-002":"호텔","lesson-stays-003":"모텔","lesson-stays-004":"게스트하우스","lesson-stays-005":"호스텔","lesson-stays-006":"여관","lesson-stays-007":"민박","lesson-stays-008":"펜션","lesson-stays-009":"리조트","lesson-stays-010":"한옥스테이","lesson-stays-011":"캠핑장","lesson-stays-012":"글램핑","lesson-stays-013":"숙박","lesson-stays-014":"프런트","lesson-stays-015":"체크인","lesson-stays-016":"체크아웃","lesson-stays-017":"객실","lesson-stays-018":"공실","lesson-stays-019":"만실","lesson-stays-020":"예약","lesson-stays-021":"대실","lesson-stays-022":"연박","lesson-stays-023":"숙박요금","lesson-stays-024":"조식","lesson-stays-026":"객실 청소","lesson-stays-027":"짐 보관","lesson-stays-028":"키 반납","lesson-stays-029":"보증금","lesson-stays-031":"로비","lesson-stays-035":"엘리베이터","lesson-transport-004":"지하철","lesson-transport-005":"승강장","lesson-transport-006":"개찰구","lesson-transport-007":"매표소","lesson-transport-008":"자동발매기","lesson-transport-009":"고객안내센터","lesson-transport-011":"교통카드 충전","lesson-transport-013":"열차 타는 곳","lesson-transport-014":"하차 전용","lesson-transport-015":"급행","lesson-transport-016":"일반열차","lesson-transport-017":"종착역","lesson-transport-018":"운행 종료","lesson-transport-019":"열차 지연","lesson-transport-021":"버스정류장","lesson-transport-022":"시외버스터미널","lesson-transport-023":"고속버스터미널","lesson-transport-024":"공항버스","lesson-transport-025":"택시 승강장","lesson-transport-028":"임시 정류장","lesson-transport-031":"첫차","lesson-transport-032":"막차","lesson-transport-033":"국내선","lesson-transport-034":"국제선","lesson-transport-038":"탑승구","lesson-transport-039":"수하물 찾는 곳","lesson-transport-047":"주차장"}[card.id];if(!card.audioPath&&!["takeout","open","self","exit","transfer","pharmacy","entrance","unmanned","no-smoking","no-entry","sold-out","bakery","hanbok","souvenirs","exchange","bindaetteok","noodles","bibimbap","black-pork","teahouse"].includes(card.id))card.audioStatus=active.has(card.id)?'device_tts':'unavailable';}}
+
+// Editorial difficulty review: frequency, context, compound vocabulary and notice complexity.
+// Recommendation metadata only; IDs, teaching translations, media and archived lessons stay intact.
+{
+  const reviewedDifficulty = {
+  "takeout": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "open": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "self": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "exit": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "pharmacy": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "entrance": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "no-smoking": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "bakery": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "bibimbap": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "real-coffee-shop": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "real-seoul-station": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "real-restroom": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-food-010": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-food-012": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-places-004": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-places-010": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-places-019": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-places-023": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-places-031": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-places-034": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-shopping-008": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-shopping-011": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-shopping-015": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-shopping-017": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-shopping-042": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-stays-002": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-stays-003": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-stays-015": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-stays-016": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-stays-031": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-stays-035": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-transport-004": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-transport-021": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "lesson-transport-047": {
+    "difficulty": "beginner",
+    "difficultyReason": "Common short service and place signs with a concrete everyday meaning."
+  },
+  "unmanned": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "sold-out": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "hanbok": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "souvenirs": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "exchange": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "bindaetteok": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "noodles": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "black-pork": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "teahouse": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "real-oliveyoung": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "real-daiso": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "real-post-office": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-food-011": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-food-013": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-food-016": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-food-019": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-food-024": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-food-047": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-places-013": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-places-015": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-places-020": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-places-021": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-places-032": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-places-037": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-places-039": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-places-041": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-shopping-010": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-shopping-013": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-shopping-014": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-shopping-016": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-shopping-030": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-shopping-031": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-shopping-048": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-004": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-005": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-007": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-008": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-010": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-011": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-014": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-017": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-019": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-024": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-027": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "lesson-stays-028": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Useful everyday vocabulary requiring a service, food or shopping context."
+  },
+  "no-entry": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Short public notices whose meaning depends on an action or restriction."
+  },
+  "lesson-safety-004": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Short public notices whose meaning depends on an action or restriction."
+  },
+  "lesson-safety-010": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Short public notices whose meaning depends on an action or restriction."
+  },
+  "lesson-safety-018": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Short public notices whose meaning depends on an action or restriction."
+  },
+  "lesson-safety-025": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Short public notices whose meaning depends on an action or restriction."
+  },
+  "lesson-safety-032": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Short public notices whose meaning depends on an action or restriction."
+  },
+  "lesson-safety-034": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Short public notices whose meaning depends on an action or restriction."
+  },
+  "transfer": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-transport-005": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-transport-006": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-transport-007": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-transport-024": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-transport-025": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-transport-032": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-transport-033": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-transport-034": {
+    "difficulty": "intermediate",
+    "difficultyReason": "Transport vocabulary with a specific route, ticket or journey meaning."
+  },
+  "lesson-food-045": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-food-046": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-food-049": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-places-008": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-places-029": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-shopping-035": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-stays-026": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-transport-008": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-transport-009": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-transport-011": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-transport-013": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-transport-014": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-transport-039": {
+    "difficulty": "advanced",
+    "difficultyReason": "Multi-part instructions or facility terms requiring context beyond a simple place name."
+  },
+  "lesson-safety-003": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-005": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-008": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-014": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-015": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-017": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-019": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-020": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-022": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-024": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-039": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  },
+  "lesson-safety-042": {
+    "difficulty": "advanced",
+    "difficultyReason": "Compound safety vocabulary or longer restrictions with important situational meaning."
+  }
+};
+  for (const card of window.SignKoreanStreet) {
+    if (reviewedDifficulty[card.id]) Object.assign(card, reviewedDifficulty[card.id]);
+  }
+}

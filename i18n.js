@@ -1899,3 +1899,26 @@ Object.assign(window.SignKoreanUI,{
  "Learning recreation":{en:"Learning recreation",ko:"학습용 재현 이미지",ja:"学習用の再現画像","zh-Hans":"学习用复原图"},
  "Learning recreation · not a photograph of a real business.":{ko:"학습용 재현 이미지 · 실제 업체를 촬영한 사진이 아닙니다.",ja:"学習用の再現画像です。実在の店舗の写真ではありません。","zh-Hans":"学习用复原图，并非真实商家的照片。"}
 });
+
+Object.assign(window.SignKoreanUI,{
+  "Start with familiar, everyday Korean signs.": {
+    "ko": "익숙한 일상 한국어 간판부터 배워보세요.",
+    "ja": "身近な韓国語の看板から始めましょう。",
+    "zh-Hans": "从熟悉的日常韩语招牌开始吧。"
+  },
+  "Practice useful signs for everyday situations.": {
+    "ko": "일상에서 유용한 간판 표현을 학습해 보세요.",
+    "ja": "日常で役立つ看板の表現を練習しましょう。",
+    "zh-Hans": "学习日常场景中实用的招牌表达。"
+  },
+  "Try longer signs and more complex notices.": {
+    "ko": "조금 더 긴 간판과 복잡한 안내 표현에 도전해 보세요.",
+    "ja": "長めの看板や少し複雑な案内に挑戦しましょう。",
+    "zh-Hans": "挑战更长的招牌和较复杂的提示。"
+  },
+  "Changes apply to your next session. Every sign remains available.": {
+    "ko": "변경 사항은 다음 학습부터 반영됩니다. 모든 간판을 계속 학습할 수 있어요.",
+    "ja": "変更は次の学習から反映されます。どの看板も引き続き学習できます。",
+    "zh-Hans": "更改将从下次学习开始生效，所有招牌仍可学习。"
+  }
+});
