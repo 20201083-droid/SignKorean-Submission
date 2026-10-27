@@ -1,0 +1,174 @@
+{
+  "date": "2026-10-27",
+  "sameConditions": {
+    "interests": [
+      "food",
+      "transport",
+      "shopping",
+      "stays",
+      "places",
+      "safety"
+    ],
+    "events": [],
+    "due": {},
+    "onboardDone": true
+  },
+  "levels": {
+    "0": [
+      {
+        "id": "takeout",
+        "sign": "포장",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "open",
+        "sign": "영업 중",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "self",
+        "sign": "셀프",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "exit",
+        "sign": "출구",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "pharmacy",
+        "sign": "약국",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "entrance",
+        "sign": "입구",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "no-smoking",
+        "sign": "금연",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "bakery",
+        "sign": "베이커리",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "bibimbap",
+        "sign": "비빔밥",
+        "difficulty": "beginner"
+      },
+      {
+        "id": "real-coffee-shop",
+        "sign": "커피숍",
+        "difficulty": "beginner"
+      }
+    ],
+    "1": [
+      {
+        "id": "transfer",
+        "sign": "환승",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "unmanned",
+        "sign": "무인",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "no-entry",
+        "sign": "출입 금지",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "sold-out",
+        "sign": "매진",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "hanbok",
+        "sign": "한복 대여",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "souvenirs",
+        "sign": "기념품",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "exchange",
+        "sign": "환전",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "bindaetteok",
+        "sign": "빈대떡",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "noodles",
+        "sign": "칼국수",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "black-pork",
+        "sign": "흑돼지",
+        "difficulty": "intermediate"
+      }
+    ],
+    "2": [
+      {
+        "id": "lesson-food-045",
+        "sign": "주문하는 곳",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-food-046",
+        "sign": "음식 받는 곳",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-food-049",
+        "sign": "예약석",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-places-008",
+        "sign": "이비인후과",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-places-029",
+        "sign": "관광안내소",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-safety-003",
+        "sign": "관계자 외 출입 금지",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-safety-005",
+        "sign": "음식물 반입 금지",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-safety-008",
+        "sign": "취사 금지",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-safety-014",
+        "sign": "일방통행",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "lesson-safety-015",
+        "sign": "보행자 전용",
+        "difficulty": "advanced"
+      }
+    ]
+  }
+}

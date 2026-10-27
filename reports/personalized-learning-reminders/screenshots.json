@@ -1,0 +1,98 @@
+[
+  {
+    "file": "screenshots/01-onboarding-level-ko-390.jpg",
+    "width": 390,
+    "height": 843,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/02-advanced-first-390.jpg",
+    "width": 390,
+    "height": 843,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/03-preferences-ko-390.jpg",
+    "width": 390,
+    "height": 843,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/04-reminders-ko-390.jpg",
+    "width": 390,
+    "height": 843,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/05-reminders-ko-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/06-preferences-ja-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/07-reminders-ja-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/08-preferences-zh-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/09-reminders-zh-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/10-preferences-en-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/11-reminders-en-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/12-reminders-en-320-bottom.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/13-meaning-en-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/14-beginner-first-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/15-intermediate-first-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  },
+  {
+    "file": "screenshots/16-saved-en-320.jpg",
+    "width": 320,
+    "height": 568,
+    "source": "actual browser screenshot"
+  }
+]

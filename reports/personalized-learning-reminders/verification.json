@@ -1,0 +1,20 @@
+{
+  "sourceCommit": "5d39113b768508e82ec54caeb0e1d9b67b6356ef",
+  "tests": {
+    "pass": 91,
+    "fail": 0,
+    "nativeReminderTests": "mocked plugin, not Galaxy delivery"
+  },
+  "plugin": "@capacitor/local-notifications@8.3.1",
+  "apk": "C:/path/to/SignKorean\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk",
+  "apkBytes": 99992486,
+  "apkSha256": "ece179811871f708c90c15214301be6ae634ad8aac0ab932b7490025d44364aa",
+  "nativePluginPackaged": true,
+  "webSourcesMatchApk": true,
+  "mp3FilesPackaged": 20,
+  "exactAlarmPermissionPresent": false,
+  "notificationPermissionPresent": true,
+  "browserScreenshots": 16,
+  "galaxyTest": "NOT TESTED (no adb device connected)",
+  "speakerOutput": "NOT TESTED"
+}

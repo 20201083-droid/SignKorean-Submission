@@ -1,0 +1,21 @@
+{
+  "base": "66812c301b036ed47cb6194cdbe16b2b575649a7",
+  "active": 120,
+  "archived": 60,
+  "categories": {
+    "food": 20,
+    "transport": 20,
+    "shopping": 20,
+    "stays": 20,
+    "places": 20,
+    "safety": 20
+  },
+  "difficulty": {
+    "beginner": 34,
+    "intermediate": 61,
+    "advanced": 25
+  },
+  "deviceTts": 100,
+  "existingContentUnchangedExceptDifficulty": true,
+  "teachingTranslationsUnchanged": true
+}
