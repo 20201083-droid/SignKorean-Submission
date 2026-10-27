@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SignKorean 브랜드 자산 미리보기</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff9f6;color:#2c2528;font:14px/1.6 system-ui,sans-serif}header{padding:20px}h1{font-size:22px}p{color:#796d72}nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}button{border:1px solid #f2dce1;border-radius:12px;padding:12px;background:#fff0f1;color:#ab3153;min-height:48px;font:inherit;cursor:pointer}.preview{padding:20px}.icons{display:flex;flex-wrap:wrap;gap:20px;align-items:center}.tile{width:104px;height:104px;object-fit:cover}.rounded{border-radius:25px}.round{border-radius:50%}.adaptive{width:150px;height:150px;background:#fff0ec;border-radius:36px;position:relative}.adaptive img{width:100%;height:100%}.adaptive:after{content:"";position:absolute;width:61.1%;height:61.1%;border:1px dashed #ac4961;border-radius:50%;inset:19.45%}.caption{font-size:12px;margin-top:7px;max-width:150px}.stage{width:min(390px,100%);height:640px;margin:auto;border-radius:24px;overflow:hidden}.launch{background:#fff0ec url("../../assets/branding/launch-art.webp") center bottom/cover;text-align:center;padding:130px 12px 0;color:#a52c4f}.launch h2{font-size:34px;letter-spacing:-.055em;margin:0}.launch p{font-size:12px;color:#a52c4f}.system{background:#fff0ec;display:grid;place-items:center}.system img{width:240px;height:240px}section[hidden]{display:none}
+</style>
+<header><h1>SignKorean 브랜드 미리보기</h1><p>자산 검수용 브라우저 미리보기입니다. 갤럭시 런처·네이티브 시작 화면을 촬영한 이미지가 아닙니다.</p><nav><button data-view="icon">앱 아이콘</button><button data-view="launch">웹 초기 화면</button><button data-view="system">시스템 Splash 구성</button></nav></header>
+<main class="preview">
+<section id="icon"><div class="icons">
+<div><img class="tile rounded" src="../../assets/branding/icon-square.png" alt="둥근 사각형 한옥 간판 아이콘"><p class="caption">기존 런처 · 둥근 사각형 마스크 예시</p></div>
+<div><img class="tile round" src="../../assets/branding/icon-square.png" alt="원형 한옥 간판 아이콘"><p class="caption">원형 런처 리소스 예시</p></div>
+<div><div class="adaptive"><img src="../../assets/branding/icon-foreground.png" alt="안전 영역 안의 전경"></div><p class="caption">Adaptive 전경 · 점선은 중앙 66dp 안전 영역</p></div></div></section>
+<section id="launch" hidden><div class="stage launch"><h2>SignKorean</h2><p>Korean Signs, Real Korea</p></div><p>index.html의 초기 브랜드 일러스트와 동일한 자산. 앱 스크립트가 준비되면 즉시 온보딩 또는 홈으로 전환하며 별도 지연을 넣지 않습니다.</p></section>
+<section id="system" hidden><div class="stage system"><img src="../../assets/branding/icon-foreground.png" alt="단색 배경과 시스템 시작 로고"></div><p>Android 12+ 시스템 Splash: 단색 배경 + 로고. 실제 표시 크기·전환은 갤럭시에서 확인해야 합니다.</p></section>
+</main><script>document.querySelectorAll('button').forEach(b=>b.onclick=()=>document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==b.dataset.view));</script></html>

@@ -1,0 +1,30 @@
+{
+  "baseline": "f80cd546d020f7f164d7de48304527f924435f87",
+  "branch": "feature/photo-first-180",
+  "automatedTests": {
+    "pass": 68,
+    "fail": 0
+  },
+  "apk": {
+    "path": "android/app/build/outputs/apk/debug/app-debug.apk",
+    "bytes": 99619818,
+    "sha256": "f415e79d4f9c6ce1712c7512fd2f18cb8b3244f2add377f23dc74fbdb0ff1255",
+    "currentWebSourcesMatch": true,
+    "bundledTypecastMP3": 20,
+    "appId": "com.signkorean.app",
+    "versionCode": 1
+  },
+  "connectedAndroidDevices": 0,
+  "preserved": {
+    "active": 120,
+    "archived": 60,
+    "eachCategory": 20,
+    "nativeTtsRoutes": 100,
+    "languages": [
+      "en",
+      "ko",
+      "ja",
+      "zh-Hans"
+    ]
+  }
+}

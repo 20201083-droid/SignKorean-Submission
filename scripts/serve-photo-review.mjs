@@ -9,7 +9,7 @@ http.createServer(async(req,res)=>{
  try{
   const name=decodeURIComponent(new URL(req.url,'http://localhost').pathname).replace(/^\//,'')||'index.html';
   const path=resolve(root,name);
-  if(!path.startsWith(root+sep)||name.split('/').some(x=>x.startsWith('.'))||!(staticFiles.has(name)||name.startsWith('assets/')||name.startsWith('reports/photo-first-pilot/')||name.startsWith('reports/photo-first-120/')))throw Error('Not public');
+  if(!path.startsWith(root+sep)||name.split('/').some(x=>x.startsWith('.'))||!(staticFiles.has(name)||name.startsWith('assets/')||name.startsWith('reports/photo-first-pilot/')||name.startsWith('reports/photo-first-120/')||name.startsWith('reports/brand-ui-review/')))throw Error('Not public');
   const body=await readFile(path);res.writeHead(200,{'Content-Type':mime[extname(name)]||'text/plain; charset=utf-8','Cache-Control':'no-store'});res.end(body);
  }catch{res.writeHead(404);res.end('Not found');}
 }).listen(Number(process.env.SIGNKOREAN_REVIEW_PORT||8771),'127.0.0.1',()=>console.log('Local review server ready (loopback only).'));

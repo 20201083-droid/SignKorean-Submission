@@ -1,0 +1,280 @@
+{
+  "tool": "cua_repl browser screenshot",
+  "physicalDeviceCapture": false,
+  "testOrigins": [
+    "http://127.0.0.1:8773/",
+    "http://127.0.0.1:8774/"
+  ],
+  "viewportTargets": [
+    "390x844",
+    "320x568"
+  ],
+  "captures": [
+    {
+      "file": "screenshots/01-onboarding-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "2ce6c20adc2639b72bd292bbf8afc211a219841e6653829cfe44b9e62f2340e2"
+    },
+    {
+      "file": "screenshots/02-onboarding-level-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 844,
+      "sha256": "730218aacb9444c3b0e3730f05b7fa6b99c88df60430c56a645d75c5a623f55e"
+    },
+    {
+      "file": "screenshots/03-onboarding-interests-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "39795401cd4a152866e0c5d3de2a411984ac24f8ec41645d2b25d99c37ebd7d6"
+    },
+    {
+      "file": "screenshots/04-onboarding-practice-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "62230dfe00475bd6c0b31efabc3095c67010bbc8ab8c0311b000f0c2483b57cd"
+    },
+    {
+      "file": "screenshots/08-home-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "342147d6ab3e95027989475ed6c4cd5c4c372f235bf8e22985876a14eee0b180"
+    },
+    {
+      "file": "screenshots/10-preferences-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "3edd65dd11c6edeeb1a0229310f953235099ebc23fc772251aab879f2f936b31"
+    },
+    {
+      "file": "screenshots/11-home-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "633ec2523cd58109a222d5fa5f6ddc8e1022b7c91c9daedfef91e3fbb860dea5"
+    },
+    {
+      "file": "screenshots/12-saved-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "ec3c84e76d77f03d429f889c3f83c1b30f1c998cc21c3ed7f708bf066a105597"
+    },
+    {
+      "file": "screenshots/14-profile-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "6f0df69d0b8b2d82f74b5c2bb89f168010007cb15b6ce8a3b5916af42c4ec354"
+    },
+    {
+      "file": "screenshots/15-profile-ko-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "1ac5f8b78a50d61fba6b6ccdf3f3cb73a8a8d24df104e3028e58b72808c7864d"
+    },
+    {
+      "file": "screenshots/16-saved-ko-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "63e1960fc791d87728411224dd2ef9c20a6bd5394d948770179554bddc38ca08"
+    },
+    {
+      "file": "screenshots/17-home-ko-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "2a12f5bc68baa04fcbcc115d26cb3a47d5449dfc06acd6fda6df4517160490b5"
+    },
+    {
+      "file": "screenshots/18-learning-ko-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "18eb510460b1bc40d78b9675109bf3778bfe3af823fb3f32245ab2c12327b9e2"
+    },
+    {
+      "file": "screenshots/19-meaning-ko-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "69cbcd09c03591588c3e00b501f1516b2b631f521f65a3eac606464f3d542379"
+    },
+    {
+      "file": "screenshots/20-photo-zoom-ko-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "faff28743ec89f8d37b7538ad5a7a2d86ae82514354a6e74266a218cf9c7841c"
+    },
+    {
+      "file": "screenshots/22-summary-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "9767fd30e40f0d666b50fcef404e218dee1b8dea254acde022fb583adf798185"
+    },
+    {
+      "file": "screenshots/23-shopping-list-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "ebfc91aec885525022bcad459a8890c6e6b6abe3a3312176799ad034d3e08706"
+    },
+    {
+      "file": "screenshots/24-real-photo-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "5aec39de6f24d5207a510c44b07f12615e7eb451407f975c28e11f47cac3a73c"
+    },
+    {
+      "file": "screenshots/25-real-place-meaning-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "7b77a460d10344d52f42b479c4db1d2486bdbc5cc315230380d6bfcb8d1e67b2"
+    },
+    {
+      "file": "screenshots/26-saved-empty-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "6929cfddcb8c162e72c26b9b85a775096e16a80ab6759f53e72527f7c3a1b218"
+    },
+    {
+      "file": "screenshots/27-preferences-ja-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "bf7420c6b7c869e7c6ee36cee0e3e75e1db40a114674d13aba253021abec8f07"
+    },
+    {
+      "file": "screenshots/28-home-ja-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "a82301c7399c9ea73b24376cddb7f12f557a628bf36d3dd17028795baf37bb5e"
+    },
+    {
+      "file": "screenshots/29-meaning-ja-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "22f616a4c6942c3e7cb071973b8024a2a4617606bb84b81e98ea2b9ab553028b"
+    },
+    {
+      "file": "screenshots/30-voice-zh-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "9899d898282236904c04720d3cafd115d98b78c7efe298ec5e8a7f5b27360a1e"
+    },
+    {
+      "file": "screenshots/31-meaning-zh-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "c9fb93a68ac81d459ada171db97647979e9c65cb28eb8c90aaba68c7f7dc7943"
+    },
+    {
+      "file": "screenshots/32-home-zh-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 844,
+      "sha256": "792a215253bacf3ed87b3e259898f6646ab1c7c57ce1f16307e58bb8cd31b463"
+    },
+    {
+      "file": "screenshots/33-home-zh-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "c96b43badd5a6181a41444eaf5826a306043eff2bae4fcbed45b6080691e5871"
+    },
+    {
+      "file": "screenshots/34-food-list-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "e00903ca5f5d3e5707efbaee2e74cd103aded6493322bb468252379000bdeba1"
+    },
+    {
+      "file": "screenshots/35-gimbap-learning-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "25fabd18989907436ddb49e9bd5b2027e0f7445b84c14bea0fd4cd47e3627db5"
+    },
+    {
+      "file": "screenshots/36-gimbap-meaning-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 843,
+      "sha256": "c77ea73ef04fe9a586934ea6c3d4c9de3a91af9f6a747e66f03309cdfb1edcf8"
+    },
+    {
+      "file": "screenshots/37-onboarding-practice-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "9293e06409cf51cdf493b3dc0c547b24524fb9e6c24fed89044c20083ca571ff"
+    },
+    {
+      "file": "screenshots/38-onboarding-interests-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "028e9f3d0ba25f71b3a08a5f0aa1207fef9d6835962ddcb50a8e17163da1719b"
+    },
+    {
+      "file": "screenshots/39-needs-practice-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 844,
+      "sha256": "7427e8f19b00549a700c1063de0b045df0665bcf7eaa3f9bb8af71313dbc4666"
+    },
+    {
+      "file": "screenshots/40-categories-ko-390.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 390,
+      "height": 844,
+      "sha256": "bf743ed1d564952f039fd135f1ed63fd69fd44ac51b3ccd5f3421a2e5ffc7dff"
+    },
+    {
+      "file": "screenshots/41-categories-ko-320.jpg",
+      "kind": "actual_app_browser_capture",
+      "width": 320,
+      "height": 568,
+      "sha256": "a62eea37dfa06fe2ab00cb1222404ca712eebb502999af9c26d5a2a6faf06b2e"
+    },
+    {
+      "file": "screenshots/42-icon-asset-preview.jpg",
+      "kind": "brand_asset_preview",
+      "width": 390,
+      "height": 219,
+      "sha256": "96376ab6ce65c62d737a9d5bb27e7392ce4810228f93549b5ea77d61f6f68419"
+    },
+    {
+      "file": "screenshots/43-launch-art-preview.jpg",
+      "kind": "brand_asset_preview",
+      "width": 375,
+      "height": 1044,
+      "sha256": "42d8a178bc49340e6f60b37b76160ab22eeecbed9436d2036b7034974ac628f4"
+    },
+    {
+      "file": "screenshots/44-system-splash-preview.jpg",
+      "kind": "brand_asset_preview",
+      "width": 375,
+      "height": 1021,
+      "sha256": "fb37c3a8674f18c0830cca13d0f28c1c9e6b5b486d7d75cb269cfef039bf0a49"
+    }
+  ]
+}

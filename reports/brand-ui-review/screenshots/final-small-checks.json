@@ -1,0 +1,71 @@
+{
+  "profile": {
+    "height": 568,
+    "nav": [
+      {
+        "bottom": 556.0000190734863,
+        "height": 48.20000076293945,
+        "label": "학습"
+      },
+      {
+        "bottom": 556.0000190734863,
+        "height": 48.20000076293945,
+        "label": "저장"
+      },
+      {
+        "bottom": 556.0000190734863,
+        "height": 48.20000076293945,
+        "label": "프로필"
+      }
+    ],
+    "overflow": false,
+    "width": 320
+  },
+  "learning": {
+    "controls": [
+      {
+        "bottom": 552,
+        "height": 48
+      },
+      {
+        "bottom": 552,
+        "height": 48
+      },
+      {
+        "bottom": 552,
+        "height": 48
+      },
+      {
+        "bottom": 552,
+        "height": 48
+      }
+    ],
+    "height": 568,
+    "width": 320
+  },
+  "meaning": {
+    "content": {
+      "bottom": 488.00001525878906,
+      "height": 230.5124969482422,
+      "left": 16,
+      "right": 288.8000183105469,
+      "top": 257.4875183105469,
+      "width": 272.8000183105469,
+      "x": 16,
+      "y": 257.4875183105469
+    },
+    "footer": {
+      "bottom": 552,
+      "height": 52,
+      "left": 16,
+      "right": 288.8000183105469,
+      "top": 500,
+      "width": 272.8000183105469,
+      "x": 16,
+      "y": 500
+    },
+    "height": 568,
+    "scroll": "auto",
+    "width": 320
+  }
+}
