@@ -74,3 +74,18 @@ test('compact home uses six live counts, four existing destinations and truthful
   assert.deepEqual(h.data().saved,seed.saved);assert.deepEqual(h.data().events,seed.events);assert.deepEqual(h.data().due,seed.due);
  }
 });
+
+
+test('home, profile and favicon share the approved reference-02 web icon, not the legacy single-letter artwork',()=>{
+ const icon='assets/branding/icon-square.png';
+ assert.deepEqual(pngSize(icon),[256,256]);
+ // Pin the reviewed derivative artwork, not just an existing filename or dimensions.
+ assert.equal(createHash('sha256').update(read(icon)).digest('hex'),'a4e3fa4c9996d0942ef80f996fff5d8a697d7bc346a3cf1899da5c2b249fe57d');
+ assert.match(source('index.html'),/<link rel="icon" type="image\/png" href="assets\/branding\/icon-square.png">/);
+ const h=harness({onboardDone:true,level:2,saved:['takeout'],events:[],due:{}});
+ assert.match(h.app.innerHTML,/<img class="brand-symbol" src="assets\/branding\/icon-square.png"/);
+ h.click('profile');
+ assert.match(h.app.innerHTML,/<img class="profile-brand" src="assets\/branding\/icon-square.png"/);
+ assert.doesNotMatch(source('app.js'),/assets\/branding\/icon-foreground.png/);
+ assert.equal(h.data().level,2);assert.deepEqual(h.data().saved,['takeout']);
+});

@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-28",
+  "baselineCommit": "b9940430377f5b34cd4683d5c58532c88c42b1c1",
+  "officialMaster": "branding/SignKorean_app_icon_reference02_1024.png",
+  "masterSha256": "1ebb9bb187cfe50dea0d10f8177e340ec41d9a9aeb0e59c034d2354cc1dbe126",
+  "webIcon": "assets/branding/icon-square.png",
+  "webIconSize": [
+    256,
+    256
+  ],
+  "webIconBytes": 77024,
+  "webIconSha256": "a4e3fa4c9996d0942ef80f996fff5d8a697d7bc346a3cf1899da5c2b249fe57d",
+  "resize": "Complete source canvas, RGB, Lanczos, optimized PNG; no crop or generative editing",
+  "tests": {
+    "pass": 92,
+    "fail": 0
+  },
+  "browserScreenshots": 4,
+  "apkBytes": 99992486,
+  "apkSha256": "216c2deca81255a878e098e1dd45e9e389779213ad2ff157f9ea4dbe6a2ccc77",
+  "iconIncludedInApk": true,
+  "currentRuntimeSourcesMatchApk": true,
+  "remindersPluginIncluded": true,
+  "nativeLauncherAndSplashChanges": false,
+  "physicalGalaxyTest": "NOT TESTED (no adb device connected)",
+  "updateInstallation": "Package and signer unchanged; actual device update not tested"
+}
