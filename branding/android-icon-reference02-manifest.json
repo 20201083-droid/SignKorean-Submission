@@ -1,0 +1,182 @@
+{
+  "brandText": "SignKorean",
+  "textReview": "Visual review of master and transparent foreground; not automated OCR",
+  "reference": "branding/SignKorean_Reference_02_Overall.png",
+  "referenceCrop": [
+    16,
+    42,
+    222,
+    238
+  ],
+  "foregroundScale": 0.64,
+  "adaptiveCanvas": 432,
+  "safeRadius": 132.0,
+  "protectedSignPoints": [
+    [
+      216.0,
+      95.7312
+    ],
+    [
+      119.23200000000001,
+      160.704
+    ],
+    [
+      312.768,
+      160.704
+    ],
+    [
+      138.5856,
+      285.12
+    ],
+    [
+      293.4144,
+      285.12
+    ],
+    [
+      204.9408,
+      344.5632
+    ],
+    [
+      227.05920000000003,
+      344.5632
+    ]
+  ],
+  "outputs": [
+    {
+      "path": "branding/SignKorean_app_icon_reference02_1024.png",
+      "sha256": "1ebb9bb187cfe50dea0d10f8177e340ec41d9a9aeb0e59c034d2354cc1dbe126",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "sha256": "bf507b2fcae6a4934a92864dda127b9302b64796632e10c4af3a0740f5c2d210",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "sha256": "10d13531ad3bf16a3430deebad52b7cc5ce04c91272b9211994e9f9e07687cec",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+      "sha256": "442942494b02415f5318509805662fa0e359ec77b880ea80f023812f43015a3d",
+      "size": [
+        108,
+        108
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "sha256": "ba2348d3d46ba50bbdc1b164d8b739bf620baef6c36ea3801ae87ebd1c1dbd1e",
+      "size": [
+        72,
+        72
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "sha256": "19cc5d446765bd56ac5a23fa4ac0bb052bc8d699cc433c93351e9d2c367284b6",
+      "size": [
+        72,
+        72
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+      "sha256": "5b885bf47099c506788a88f2b25bcd26fbd949148b5deb35f6e183e39f43e316",
+      "size": [
+        162,
+        162
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "sha256": "653fdbd6d782092fc400e2b379b7f4f2804b0e5e1b3e728f998053aa9b3e7e01",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "sha256": "fc18948f54f30fce8ff71ec9f9ccafe4c3ef92b28effbf6f12773948a4e914a4",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+      "sha256": "edbea02cf0c320d9111b5aa71a807a64bd5f6021c3be3bb4a0e2037d2e6867c6",
+      "size": [
+        216,
+        216
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "sha256": "6e83ac5ab710d1ec527e279e039654e36be2f54e947802ad2245bd27aa53ce6b",
+      "size": [
+        144,
+        144
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "sha256": "e9a290098f8907d8c67b199470a84e74e48bfe76c6a3d75c5e5765805b3070c2",
+      "size": [
+        144,
+        144
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+      "sha256": "a1fea57210e7f71dbd1ac847fa435b2ceddac1e0e02309eebe0ab0dd0f4afb76",
+      "size": [
+        324,
+        324
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "sha256": "f1c743447bf705113ae375f7b95842893e05bbee452db30730caede61619e552",
+      "size": [
+        192,
+        192
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "sha256": "c8aa14a044d365aaeb34739293347df68bc33fb3533689982b68ad5134cef179",
+      "size": [
+        192,
+        192
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "sha256": "185e471127988eecb39e920720a4563d3ec5b7cb34a0620eca6f9e194b135f98",
+      "size": [
+        432,
+        432
+      ]
+    },
+    {
+      "path": "android/app/src/main/res/drawable-nodpi/brand_splash_logo.png",
+      "sha256": "185e471127988eecb39e920720a4563d3ec5b7cb34a0620eca6f9e194b135f98",
+      "size": [
+        432,
+        432
+      ]
+    }
+  ]
+}

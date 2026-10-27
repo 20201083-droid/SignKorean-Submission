@@ -1,0 +1,22 @@
+{
+  "baseline": "086dc5c",
+  "brandText": "SignKorean",
+  "tests": {
+    "pass": 68,
+    "fail": 0
+  },
+  "apkBytes": 99911285,
+  "apkSha256": "a8fba3d454d78b451cc9db91faecef4a405707271607c70d67c16179fd97d6e2",
+  "packagedIconPNGsVerified": 16,
+  "allIconPixelsMatchSource": true,
+  "appId": "com.signkorean.app",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "previousApkSignerSha256": "5144b3d8962dda38d2a5bea130f2f573d0275856fe062b7c28f8c333ae5385b6",
+  "newApkSignerSha256": "5144b3d8962dda38d2a5bea130f2f573d0275856fe062b7c28f8c333ae5385b6",
+  "sameSigner": true,
+  "webSourcesMatch": true,
+  "protectedUiAndContentUnchanged": true,
+  "connectedDevices": 0,
+  "physicalUpdateInstall": "NOT TESTED"
+}

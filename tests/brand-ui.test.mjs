@@ -3,14 +3,24 @@ import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {runInNewContext} from 'node:vm';
+import {createHash} from 'node:crypto';
 const root=resolve(import.meta.dirname,'..');
 const read=p=>readFileSync(resolve(root,p));
 const source=p=>read(p).toString('utf8');
 const pngSize=p=>{const b=read(p);assert.equal(b.subarray(1,4).toString(),'PNG');return [b.readUInt32BE(16),b.readUInt32BE(20)];};
 
 test('reviewed hanok artwork has complete adaptive and legacy launcher resources',()=>{
- assert.deepEqual(pngSize('assets/branding/icon-square.png'),[1024,1024]);
- assert.deepEqual(pngSize('assets/branding/icon-foreground.png'),[432,432]);
+ assert.deepEqual(pngSize('branding/SignKorean_app_icon_reference02_1024.png'),[1024,1024]);
+ const approved=JSON.parse(source('branding/android-icon-reference02-manifest.json'));
+ assert.equal(approved.brandText,'SignKorean');
+ assert.equal(approved.outputs.length,17);
+ for(const output of approved.outputs){
+  assert.deepEqual(pngSize(output.path),output.size);
+  assert.equal(createHash('sha256').update(read(output.path)).digest('hex'),output.sha256,output.path);
+ }
+ assert.equal(approved.adaptiveCanvas,432);
+ assert.equal(approved.safeRadius,132);
+ for(const [x,y]of approved.protectedSignPoints)assert.ok(Math.hypot(x-216,y-216)<132,'whole sign stays inside safe circle');
  for(const [density,size,foreground] of [['mdpi',48,108],['hdpi',72,162],['xhdpi',96,216],['xxhdpi',144,324],['xxxhdpi',192,432]]){
   const dir='android/app/src/main/res/mipmap-'+density+'/';
   for(const name of ['ic_launcher','ic_launcher_round'])assert.deepEqual(pngSize(dir+name+'.png'),[size,size]);
@@ -18,9 +28,9 @@ test('reviewed hanok artwork has complete adaptive and legacy launcher resources
  }
  for(const name of ['ic_launcher','ic_launcher_round']){
   const xml=source('android/app/src/main/res/mipmap-anydpi-v26/'+name+'.xml');
-  assert.match(xml,/@color\/ic_launcher_background/);assert.match(xml,/@mipmap\/ic_launcher_foreground/);
+  assert.match(xml,/@drawable\/ic_launcher_blush_background/);assert.match(xml,/@mipmap\/ic_launcher_foreground/);
  }
- assert.match(source('scripts/build-brand-assets.py'),/fit_symbol\(source, 432, .55\)/);
+ assert.match(source('android/app/src/main/res/drawable/ic_launcher_blush_background.xml'),/<gradient/);
  assert.match(source('android/app/src/main/AndroidManifest.xml'),/android:roundIcon="@mipmap\/ic_launcher_round"/);
  const appAttributes=source('android/app/src/main/AndroidManifest.xml').match(/<application\b([^>]+)>/s)[1].match(/\bandroid:\w+(?=\s*=)/g);
  assert.equal(new Set(appAttributes).size,appAttributes.length,'manifest application attributes must be unique');

@@ -1,0 +1,50 @@
+{
+  "generatedBy": "codex",
+  "tool": "built-in image_gen",
+  "date": "2026-10-27",
+  "scope": "Android launcher/adaptive icons and connected system Splash logo only",
+  "reference": "branding/SignKorean_Reference_02_Overall.png",
+  "referenceCrop": {
+    "path": "branding/reference-02-icon-crop.png",
+    "bounds": [
+      16,
+      42,
+      222,
+      238
+    ],
+    "size": [
+      206,
+      196
+    ],
+    "purpose": "Exact approved design reference; too small for a high-resolution launcher master"
+  },
+  "brandText": "SignKorean",
+  "sourceDimensions": [
+    1254,
+    1254
+  ],
+  "distributionMaster": "branding/SignKorean_app_icon_reference02_1024.png",
+  "assets": [
+    {
+      "path": "branding/android-icon-reference02-source.png",
+      "prompt": "Use case: logo-brand. Asset type: high-resolution Android launcher icon master. The attached crop is the exact approved icon reference, not a mood board. Reconstruct THIS same icon faithfully at 2048 x 2048, improving resolution and the clarity of the lettering only. Keep the complete traditional Korean wooden sign structure: small dark plum-brown hanok tiled roof with curled eaves and round roof finial; two timber uprights; a rectangular warm cream sign face in a coral wooden frame; the shallow dark wooden rectangular lower rail/tray beneath the face; a single centered wooden post extending downward. Keep the same front-facing composition, proportions, softly painted shading, warm pink/coral/cream palette, pale blush pink background with gently richer coral near the bottom, natural sparse cherry blossom flowers and branches around the sign. The sign face must say EXACTLY \"SignKorean\", one horizontal line, capital S and capital K, all other letters lowercase, in clean readable coral-red sans-serif lettering like the reference. Preserve the whole sign and its lower structure, not merely a roof. Do not replace the brand name with a Korean character or any other symbol. Do not redesign, add city landmarks, add text outside the sign, add a badge, or copy the surrounding reference sheet. Full-bleed square artwork with no external margins, no external drop shadow and no baked-in rounded-square clipping; Android applies its own shape mask. The central sign is surrounded by enough soft background to keep the roof, face and post away from clipping. Do not introduce the previous single-character '간' icon. Only the cropped attached image is the visual reference."
+    },
+    {
+      "path": "branding/android-icon-reference02-foreground.png",
+      "prompt": "Use case: background-extraction. Edit target: the attached approved high-resolution SignKorean hanok sign icon. Remove ONLY the pale pink/coral painted background and background watercolor washes, producing genuine transparent alpha. Preserve the entire wooden sign with the same roof, round finial, upright posts, cream rectangular face, lower shallow rectangular wooden rail/tray, and downward central post. Preserve EXACTLY the lettering \"SignKorean\", the font, color, spelling, placement and size. Preserve the foreground cherry blossom flowers, branches and loose petals around the sign. Keep the exact same square canvas size and all foreground objects at precisely the same positions and proportions as the input so it can be composited back over a pink background. Do not zoom, crop, move, redesign, or add anything. Transparent canvas, no baked-in checkerboard, no new border or shadow. The sign face itself stays solid cream, not transparent."
+    }
+  ],
+  "review": {
+    "method": "Visual inspection of generated master, transparent foreground, masks and small-size resource previews",
+    "text": "SignKorean",
+    "singleKoreanCharacterSubstitution": false,
+    "smallSizeLimit": "At 48 raster pixels the full word is small; physical Galaxy legibility remains untested."
+  },
+  "preserved": [
+    "Web UI and shared web icon assets",
+    "Full-screen startup illustration",
+    "120 active lessons and 60 archived lessons",
+    "Translations, pronunciation, history and bookmarks",
+    "Android package ID and signing configuration"
+  ]
+}
